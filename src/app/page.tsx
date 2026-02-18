@@ -1,10 +1,22 @@
+'use client';
+
 import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { PenSquare, Wand2, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { AnimatedShapes } from '@/components/animated-shapes';
+import { useToast } from '@/hooks/use-toast';
 
 export default function Home() {
+  const { toast } = useToast();
+
+  const handleComingSoonClick = () => {
+    toast({
+      title: 'Feature Coming Soon!',
+      description: 'The AI quiz generation feature is currently under development.',
+    });
+  };
+
   return (
     <main className="flex-1 w-full flex items-center justify-center p-4">
       <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl mx-auto">
@@ -33,7 +45,7 @@ export default function Home() {
                       </CardContent>
                   </Card>
 
-                  <Card className="opacity-50 pointer-events-none">
+                  <Card onClick={handleComingSoonClick} className="opacity-50 cursor-pointer">
                       <CardHeader>
                           <Wand2 className="h-8 w-8 mb-4 text-primary" />
                           <CardTitle>Generate with AI</CardTitle>
