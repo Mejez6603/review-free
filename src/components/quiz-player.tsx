@@ -33,6 +33,7 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
   const [shuffledQuestions, setShuffledQuestions] = useState<Question[]>([]);
   const [revealedAnswers, setRevealedAnswers] = useState(new Set<number>());
+  const [shuffledOptions, setShuffledOptions] = useState<{ text: string, originalIndex: number }[]>([]);
 
   const [username, setUsername] = useState('');
   const [isUsernamePromptOpen, setIsUsernamePromptOpen] = useState(false);
@@ -51,6 +52,19 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
 
 
   const currentQuestion = useMemo(() => shuffledQuestions[currentQuestionIndex], [currentQuestionIndex, shuffledQuestions]);
+
+  useEffect(() => {
+    if (currentQuestion && currentQuestion.type === 'multiple-choice') {
+        const optionsWithOriginalIndex = currentQuestion.options.map((option, index) => ({
+            text: option,
+            originalIndex: index,
+        }));
+        setShuffledOptions(optionsWithOriginalIndex.sort(() => Math.random() - 0.5));
+    } else {
+        setShuffledOptions([]);
+    }
+  }, [currentQuestion]);
+  
   const progress = useMemo(() => ((currentQuestionIndex) / shuffledQuestions.length) * 100, [currentQuestionIndex, shuffledQuestions.length]);
   const selectedAnswer = userAnswers[currentQuestionIndex];
   const isAnswerRevealed = revealedAnswers.has(currentQuestionIndex);
@@ -100,7 +114,7 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
     }
   };
 
-  if (isLoading) {
+  if (isLoading || !currentQuestion) {
     return (
         <Card className="w-full max-w-2xl">
             <CardHeader>
@@ -162,13 +176,13 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
           <h2 className="text-lg font-semibold mb-4">{currentQuestion.question}</h2>
           {currentQuestion.type === 'multiple-choice' && (
             <RadioGroup onValueChange={handleAnswerChange} value={selectedAnswer !== undefined ? String(selectedAnswer) : ''} className="space-y-2" disabled={isAnswerRevealed}>
-              {currentQuestion.options.map((option, index) => {
-                   const isCorrect = index === currentQuestion.correctAnswerIndex;
-                   const isUserSelection = selectedAnswer === index;
+              {shuffledOptions.map((option) => {
+                   const isCorrect = option.originalIndex === currentQuestion.correctAnswerIndex;
+                   const isUserSelection = selectedAnswer === option.originalIndex;
                    return (
                       <Label 
-                          key={index} 
-                          htmlFor={`option-${index}`} 
+                          key={option.originalIndex} 
+                          htmlFor={`option-${option.originalIndex}`} 
                           className={cn("flex items-center space-x-3 p-3 rounded-md border transition-colors",
                               !isAnswerRevealed && "cursor-pointer has-[div>button[data-state=checked]]:bg-accent has-[div>button[data-state=checked]]:border-primary",
                               isAnswerRevealed && "cursor-default",
@@ -177,8 +191,8 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
                               isAnswerRevealed && !isUserSelection && !isCorrect && "opacity-60"
                           )}
                       >
-                          <RadioGroupItem value={String(index)} id={`option-${index}`} />
-                          <span>{option}</span>
+                          <RadioGroupItem value={String(option.originalIndex)} id={`option-${option.originalIndex}`} />
+                          <span>{option.text}</span>
                           {isAnswerRevealed && isCorrect && <CheckCircle2 className="ml-auto h-5 w-5 text-green-600 dark:text-green-500" />}
                           {isAnswerRevealed && isUserSelection && !isCorrect && <XCircle className="ml-auto h-5 w-5 text-red-600 dark:text-red-500" />}
                       </Label>
