@@ -81,4 +81,19 @@
   body {
     @apply bg-background text-foreground;
   }
+  .markdown-content h1 { @apply text-3xl font-bold mb-4 mt-6 font-headline border-b pb-2; }
+  .markdown-content h2 { @apply text-2xl font-bold mb-3 mt-5 font-headline border-b pb-2; }
+  .markdown-content h3 { @apply text-xl font-semibold mb-2 mt-4 font-headline; }
+  .markdown-content p { @apply mb-4 leading-relaxed; }
+  .markdown-content ul { @apply list-disc pl-6 space-y-2 mb-4; }
+  .markdown-content ol { @apply list-decimal pl-6 space-y-2 mb-4; }
+  .markdown-content a { @apply text-primary hover:underline; }
+  .markdown-content strong { @apply font-bold; }
+  .markdown-content pre { @apply bg-muted p-4 rounded-md text-sm overflow-x-auto my-4; }
+  .markdown-content code { @apply font-code; }
+  .markdown-content code:not(pre > code) { @apply bg-muted text-sm font-mono px-1 py-0.5 rounded text-foreground; }
+  .markdown-content table { @apply w-full my-4 border-collapse border border-border; }
+  .markdown-content th { @apply border border-border px-4 py-2 text-left font-bold; }
+  .markdown-content td { @apply border border-border px-4 py-2; }
+  .dark .markdown-content code:not(pre > code) { @apply bg-muted/50 text-foreground; }
 }

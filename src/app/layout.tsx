@@ -3,6 +3,8 @@ import './globals.css';
 import { AppHeader } from '@/components/app-header';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
+import fs from 'fs';
+import path from 'path';
 
 export const metadata: Metadata = {
   title: 'Review Free',
@@ -14,6 +16,9 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const readmePath = path.join(process.cwd(), 'README.md');
+  const readmeContent = fs.readFileSync(readmePath, 'utf8');
+
   return (
     <html lang="en" className="h-full" suppressHydrationWarning>
       <head>
@@ -22,7 +27,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" />
       </head>
       <body className={cn("font-body antialiased flex flex-col min-h-svh", "bg-background")}>
-        <AppHeader />
+        <AppHeader readmeContent={readmeContent} />
         {children}
         <Toaster />
       </body>

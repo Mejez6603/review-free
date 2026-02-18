@@ -11,9 +11,10 @@ import {
 } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { CircleHelp } from 'lucide-react';
-import { AboutDialogContent } from './about-dialog-content';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 
-export function AboutButton() {
+export function AboutButton({ readmeContent }: { readmeContent: string }) {
   return (
     <Dialog>
       <DialogTrigger asChild>
@@ -30,7 +31,11 @@ export function AboutButton() {
           </DialogDescription>
         </DialogHeader>
         <ScrollArea className="h-[60vh] pr-4">
-          <AboutDialogContent />
+          <div className="markdown-content">
+            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                {readmeContent}
+            </ReactMarkdown>
+          </div>
         </ScrollArea>
       </DialogContent>
     </Dialog>
