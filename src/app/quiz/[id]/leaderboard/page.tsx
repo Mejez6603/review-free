@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { formatDistanceToNow } from 'date-fns';
 import { Trophy, Clock } from 'lucide-react';
-import { AnimatedShapes } from '@/components/animated-shapes';
+import { NewAnimatedShapes } from '@/components/new-animated-shapes';
 
 function formatTime(ms: number) {
   const seconds = (ms / 1000).toFixed(2);
@@ -26,12 +26,12 @@ export default async function LeaderboardPage({ params }: { params: { id: string
     });
 
     return (
-        <main className="flex-1 w-full flex items-center justify-center p-4 md:p-6">
-            <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl">
+        <main className="flex-1 w-full flex items-center p-4 md:p-6 overflow-hidden">
+            <div className="grid lg:grid-cols-[1fr_auto_1fr] items-center gap-8 w-full max-w-7xl mx-auto">
                 <div className="hidden lg:flex justify-center">
-                    <AnimatedShapes />
+                    <NewAnimatedShapes />
                 </div>
-                <div className="space-y-8 w-full">
+                <div className="space-y-8 w-full max-w-xl mx-auto">
                     <div className="text-center">
                         <h1 className="text-4xl font-bold tracking-tight font-headline">{quiz.title}</h1>
                         <p className="text-lg text-muted-foreground mt-2">Leaderboard & Entries</p>
@@ -102,6 +102,9 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                             </Table>
                         </CardContent>
                     </Card>
+                </div>
+                 <div className="hidden lg:flex justify-center">
+                    <NewAnimatedShapes />
                 </div>
             </div>
         </main>
