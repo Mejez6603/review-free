@@ -32,7 +32,6 @@ const quizSchema = z.object({
   trueFalseQuestions: z.array(trueFalseQuestionSchema),
 }).refine(data => data.multipleChoiceQuestions.length > 0 || data.trueFalseQuestions.length > 0, {
     message: 'A quiz must have at least one question.',
-    path: ['multipleChoiceQuestions'], // Show error on the first question field array
 });
 
 type QuizFormValues = z.infer<typeof quizSchema>;
@@ -273,7 +272,7 @@ export function ManualQuizForm() {
             </CardContent>
         </Card>
         
-        {formState.errors.multipleChoiceQuestions?.root && <p className="text-sm font-medium text-destructive">{formState.errors.multipleChoiceQuestions.root.message}</p>}
+        {formState.errors.root && <p className="text-sm font-medium text-destructive text-center mb-4">{formState.errors.root.message}</p>}
 
         <div className="flex justify-end">
           <Button type="submit" size="lg" disabled={isSubmitting}>
