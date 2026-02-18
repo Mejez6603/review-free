@@ -1,45 +1,52 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useIsMobile } from '@/hooks/use-mobile';
 
+// The Eye component's <g> element needs a className for the mouse move selector
 const Eye = ({ cx, cy }: { cx: number; cy: number; }) => {
   return (
     <g className="eye-group">
-        <circle cx={cx} cy={cy} r="3" fill="white" />
+        <circle cx={cx} cy={cy} r="6" fill="white" />
     </g>
   );
 };
 
-const NeutralEye = ({ x, y }: { x: number; y: number }) => (
-    <line x1={x} y1={y} x2={x + 6} y2={y} stroke="black" strokeWidth="2" />
+// Neutral mouth line
+const NeutralMouth = ({ x, y }: { x: number; y: number }) => (
+    <line x1={x} y1={y} x2={x + 12} y2={y} stroke="black" strokeWidth="2.5" />
 );
 
+// Smile path
 const Smile = ({ x, y }: { x: number, y: number }) => (
-    <path d={`M ${x} ${y} q 5 5 10 0`} stroke="black" strokeWidth="1.5" fill="none" />
+    <path d={`M ${x} ${y} q 8 8 16 0`} stroke="black" strokeWidth="2.5" fill="none" />
 );
 
+// Sad mouth path
+const SadMouth = ({ x, y }: { x: number, y: number }) => (
+    <path d={`M ${x} ${y} q 5 -6 10 0`} stroke="white" strokeWidth="2" fill="none" />
+);
 
 export const AnimatedShapes = () => {
-  const isMobile = useIsMobile();
 
   useEffect(() => {
-    if (isMobile) return;
-    
     const handleMouseMove = (event: MouseEvent) => {
       const eyes = document.querySelectorAll('.eye-group');
       eyes.forEach(eye => {
         const eyeElement = eye as HTMLElement;
         const rect = eyeElement.getBoundingClientRect();
+        // Center of the eye
         const anchorX = rect.left + rect.width / 2;
         const anchorY = rect.top + rect.height / 2;
         
+        // Angle between mouse and eye
         const angle = Math.atan2(event.clientY - anchorY, event.clientX - anchorX);
-        const maxMove = 2;
+        const maxMove = 3;
         
+        // Calculate the new position for the eye
         const x = Math.cos(angle) * maxMove;
         const y = Math.sin(angle) * maxMove;
 
+        // Apply transformation
         eyeElement.style.transform = `translate(${x}px, ${y}px)`;
         eyeElement.style.transition = 'transform 0.1s ease-out';
       });
@@ -49,44 +56,40 @@ export const AnimatedShapes = () => {
     return () => {
       window.removeEventListener('mousemove', handleMouseMove);
     };
-  }, [isMobile]);
-
-  if (isMobile) {
-    return null;
-  }
+  }, []);
 
   return (
-    <div className="fixed bottom-4 left-4 z-50 w-60 h-40 pointer-events-none">
-        <svg viewBox="0 0 160 100" className="w-full h-full">
-            {/* Orange Half Circle */}
-            <path d="M 10 100 A 50 50 0 0 1 110 100 Z" fill="#F97316" />
+    <div className="w-full max-w-md pointer-events-none">
+        <svg viewBox="0 0 250 220" className="w-full h-full">
+            {/* Orange Half Circle Character */}
+            <path d="M 10 220 A 110 110 0 0 1 230 220 Z" fill="#F97316" />
             <g>
-                <circle cx="50" cy="80" r="1.5" fill="black" />
-                <circle cx="70" cy="80" r="1.5" fill="black" />
-                <Smile x={58} y={85} />
+                <circle cx="90" cy="190" r="4" fill="black" />
+                <circle cx="150" cy="190" r="4" fill="black" />
+                <Smile x={112} y={200} />
             </g>
 
-            {/* Purple Rectangle */}
-            <rect x="30" y="0" width="50" height="70" fill="#6D28D9" />
+            {/* Purple Rectangle Character */}
+            <rect x="40" y="20" width="90" height="150" fill="#6D28D9" />
             <g>
-                <Eye cx={50} cy={15} />
-                <Eye cx={65} cy={15} />
-                <path d="M 55 22 q 2.5 -5 5 0" stroke="white" strokeWidth="1.5" fill="none" />
+                <Eye cx={70} cy={60} />
+                <Eye cx={100} cy={60} />
+                <SadMouth x={80} y={80} />
             </g>
 
-            {/* Black Rectangle */}
-            <rect x="65" y="25" width="40" height="65" fill="#1E293B" />
+            {/* Black Rectangle Character */}
+            <rect x="110" y="80" width="80" height="120" fill="#1E293B" />
              <g>
-                <Eye cx={80} cy={35} />
-                <Eye cx={95} cy={35} />
+                <circle cx="140" cy="110" r="5" fill="white" />
+                <circle cx="165" cy="110" r="5" fill="white" />
             </g>
 
-            {/* Yellow Rectangle */}
-            <rect x="100" y="45" width="30" height="55" rx="15" fill="#FBBF24" />
+            {/* Yellow Bean Character */}
+            <rect x="180" y="120" width="50" height="90" rx="25" fill="#FBBF24" />
             <g>
-                <circle cx={108} cy={55} r="1.5" fill="black" />
-                <circle cx={122} cy={55} r="1.5" fill="black" />
-                <NeutralEye x={112} y={62} />
+                <circle cx="195" cy="145" r="3" fill="black" />
+                <circle cx="215"cy="145" r="3" fill="black" />
+                <NeutralMouth x={200} y={160} />
             </g>
         </svg>
     </div>
