@@ -3,6 +3,7 @@
 import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
 import { addQuizEntry, saveQuiz, updateQuiz } from '@/lib/quiz-store';
 import { z } from 'zod';
+import { revalidatePath } from 'next/cache';
 
 export type FormState = {
   status: 'success' | 'error';
@@ -39,6 +40,8 @@ export async function createQuizAction(
       ...quizData,
       title: file.name,
     });
+
+    revalidatePath('/quizzes');
 
     return {
         status: 'success',
@@ -93,6 +96,8 @@ export async function createManualQuizAction(
             trueFalseQuestions: validatedData.trueFalseQuestions,
         });
 
+        revalidatePath('/quizzes');
+
         return {
             status: 'success',
             message: 'Quiz created successfully!',
@@ -136,6 +141,8 @@ export async function updateManualQuizAction(
         if (!updatedQuiz) {
             return { status: 'error', message: 'Quiz not found.' };
         }
+        
+        revalidatePath('/quizzes');
 
         return {
             status: 'success',
@@ -178,6 +185,7 @@ export async function saveQuizEntryAction(
             totalQuestions: validatedData.totalQuestions,
             timeTakenMs: validatedData.timeTakenMs,
         });
+        revalidatePath(`/quiz/${validatedData.quizId}/leaderboard`);
     } catch (error) {
         console.error('Error saving quiz entry:', error);
         // This is a fire-and-forget action, so we don't need to return an error to the client.
