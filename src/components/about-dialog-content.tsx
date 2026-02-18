@@ -36,11 +36,11 @@ export function AboutDialogContent() {
       <div>
         <h2 className="text-xl font-bold mb-2 font-headline">Technologies Used</h2>
         <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-          <li>Next.js - React framework for building server-side rendered and static web applications.</li>
-          <li>Genkit - Open-source framework to build AI-powered features.</li>
-          <li>Radix UI - Unstyled, accessible UI components.</li>
-          <li>Tailwind CSS - A utility-first CSS framework.</li>
-          <li>TypeScript - Typed superset of JavaScript.</li>
+          <li><a href="https://nextjs.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Next.js</a> - React framework for building server-side rendered and static web applications.</li>
+          <li><a href="https://firebase.google.com/docs/genkit" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Genkit</a> - Open-source framework to build AI-powered features.</li>
+          <li><a href="https://www.radix-ui.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Radix UI</a> - Unstyled, accessible UI components.</li>
+          <li><a href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Tailwind CSS</a> - A utility-first CSS framework.</li>
+          <li><a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">TypeScript</a> - Typed superset of JavaScript.</li>
         </ul>
       </div>
       
@@ -78,6 +78,59 @@ export function AboutDialogContent() {
             <li><strong>AI-Generated Quiz</strong>: Upload a file, and the app will automatically generate a quiz for you.</li>
             <li><strong>Manual Quiz</strong>: Create a quiz from scratch, adding your own questions and answers.</li>
         </ul>
+      </div>
+
+      <div>
+        <h2 className="text-xl font-bold mb-2 font-headline">Project Structure</h2>
+        <pre className="bg-muted p-4 rounded-md text-xs overflow-x-auto">
+          <code>
+{`.
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── (pages)
+│   ├── components/
+│   │   ├── ui/
+│   ├── lib/
+│   └── ai/
+├── package.json
+└── next.config.ts`}
+          </code>
+        </pre>
+      </div>
+
+      <div>
+        <h2 className="text-xl font-bold mb-2 font-headline">Changelog</h2>
+        <p className="text-muted-foreground">
+          All notable changes to this project will be documented in this file.
+        </p>
+      </div>
+
+      <div>
+        <h2 className="text-xl font-bold mb-2 font-headline">Troubleshooting</h2>
+        <p className="text-muted-foreground">
+            If you encounter any issues, please check the browser's developer console for errors or open an issue on GitHub.
+        </p>
+      </div>
+
+      <div>
+        <h2 className="text-xl font-bold mb-2 font-headline">Acknowledgments</h2>
+        <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
+            <li>Hat tip to anyone whose code was used</li>
+            <li>Inspiration</li>
+            <li>Nooby</li>
+            <li>DT</li>
+            <li>Firelink</li>
+            <li>SBBC PC</li>
+            <li>To my dog and cat</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 className="text-xl font-bold mb-2 font-headline">License</h2>
+        <p className="text-muted-foreground">
+            Distributed under the MIT License. See \`LICENSE\` for more information.
+        </p>
       </div>
     </div>
   );
