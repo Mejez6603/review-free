@@ -6,6 +6,8 @@ import { ListChecks, Pencil, Play, Users } from 'lucide-react';
 import { formatDistanceToNow } from 'date-fns';
 import { QuizCardActions } from '@/components/quiz-card-actions';
 
+export const dynamic = 'force-dynamic';
+
 export default async function QuizzesPage() {
     const quizzes = await getAllQuizzes();
 
