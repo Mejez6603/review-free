@@ -1,7 +1,12 @@
 import type { Quiz } from './types';
 
 // Simple in-memory store. In a real app, use a database (e.g., Firestore, Redis).
-const quizStore = new Map<string, Quiz>();
+// In development, we use a global variable to persist the store across hot reloads.
+declare global {
+  var quizStore: Map<string, Quiz> | undefined;
+}
+
+const quizStore = global.quizStore || (global.quizStore = new Map<string, Quiz>());
 
 // This is a server-only module.
 export async function getQuiz(id: string): Promise<Quiz | undefined> {
