@@ -11,16 +11,16 @@ export default function Home() {
       <div className="hidden lg:flex flex-col items-center justify-center bg-muted/30 p-8">
         <AnimatedShapes />
       </div>
-      <div className="flex flex-col items-center justify-center p-4">
-        <div className="w-full max-w-xl space-y-8">
-            <div className="text-center">
-                <h1 className="text-4xl font-bold tracking-tight font-headline">Create a New Quiz</h1>
-                <p className="text-lg text-muted-foreground mt-2">Choose how you'd like to build your quiz.</p>
+      <div className="flex flex-col items-center justify-center p-8 lg:p-16">
+        <div className="w-full max-w-xl space-y-10">
+            <div className="text-left">
+                <h1 className="text-4xl lg:text-5xl font-bold tracking-tight font-headline">Create a New Quiz</h1>
+                <p className="text-lg text-muted-foreground mt-4">Choose how you'd like to build your quiz.</p>
             </div>
             <div className="grid sm:grid-cols-2 gap-8">
                 <Card>
                     <CardHeader>
-                        <PenSquare className="h-10 w-10 mb-2 text-primary" />
+                        <PenSquare className="h-8 w-8 mb-4 text-primary" />
                         <CardTitle>Create Manually</CardTitle>
                         <CardDescription>Build your quiz question by question, with full control over the content.</CardDescription>
                     </CardHeader>
@@ -39,7 +39,7 @@ export default function Home() {
                         <div tabIndex={0}> {/* Wrapper for disabled element */}
                             <Card className="opacity-50 cursor-not-allowed">
                             <CardHeader>
-                                <Wand2 className="h-10 w-10 mb-2 text-primary" />
+                                <Wand2 className="h-8 w-8 mb-4 text-primary" />
                                 <CardTitle>Generate with AI</CardTitle>
                                 <CardDescription>Upload a document, and let our AI create a quiz for you in seconds.</CardDescription>
                             </CardHeader>
