@@ -13,7 +13,7 @@ const Eye = ({ cx, cy }: { cx: number; cy: number; }) => {
 
 // Neutral mouth line
 const NeutralMouth = ({ x, y }: { x: number; y: number }) => (
-    <line x1={x} y1={y} x2={x + 12} y2={y} stroke="black" strokeWidth="2.5" />
+    <line x1={x} y1={y} x2={x + 14} y2={y} stroke="black" strokeWidth="2.5" />
 );
 
 // Smile path
@@ -23,7 +23,8 @@ const Smile = ({ x, y }: { x: number, y: number }) => (
 
 // Sad mouth path
 const SadMouth = ({ x, y }: { x: number, y: number }) => (
-    <path d={`M ${x} ${y} q 5 -6 10 0`} stroke="white" strokeWidth="2" fill="none" />
+    // An upward curve for a sad face
+    <path d={`M ${x} ${y} q 8 -8 16 0`} stroke="white" strokeWidth="2.5" fill="none" />
 );
 
 export const AnimatedShapes = () => {
@@ -62,34 +63,34 @@ export const AnimatedShapes = () => {
     <div className="w-full max-w-md pointer-events-none">
         <svg viewBox="0 0 250 220" className="w-full h-full">
             {/* Purple Rectangle Character (back left) */}
-            <rect x="40" y="20" width="90" height="150" fill="#6D28D9" />
+            <rect x="40" y="10" width="90" height="160" fill="#6D28D9" />
             <g>
                 <Eye cx={70} cy={60} />
                 <Eye cx={100} cy={60} />
-                <SadMouth x={80} y={80} />
+                <SadMouth x={77} y={90} />
             </g>
 
             {/* Black Rectangle Character (back right) */}
-            <rect x="110" y="80" width="80" height="120" fill="#1E293B" />
+            <rect x="115" y="90" width="85" height="90" fill="#1E293B" />
              <g>
-                <circle cx="140" cy="110" r="5" fill="white" />
-                <circle cx="165" cy="110" r="5" fill="white" />
+                <circle cx="140" cy="120" r="5" fill="white" />
+                <circle cx="165" cy="120" r="5" fill="white" />
             </g>
             
             {/* Orange Half Circle Character (in front of rectangles) */}
             <path d="M 10 220 A 110 110 0 0 1 230 220 Z" fill="#F97316" />
             <g>
-                <circle cx="90" cy="190" r="4" fill="black" />
-                <circle cx="150" cy="190" r="4" fill="black" />
-                <Smile x={112} y={200} />
+                <circle cx="90" cy="180" r="5" fill="black" />
+                <circle cx="150" cy="180" r="5" fill="black" />
+                <Smile x={112} y={195} />
             </g>
             
             {/* Yellow Circle Character (front right) */}
-            <circle cx="205" cy="180" r="30" fill="#D9E927" />
+            <circle cx="205" cy="175" r="30" fill="#D9E927" />
             <g>
-                <circle cx="195" cy="175" r="3" fill="black" />
-                <circle cx="215" cy="175" r="3" fill="black" />
-                <NeutralMouth x={200} y={190} />
+                <circle cx="195" cy="172" r="4" fill="black" />
+                <circle cx="215" cy="172" r="4" fill="black" />
+                <NeutralMouth x={198} y={185} />
             </g>
         </svg>
     </div>
