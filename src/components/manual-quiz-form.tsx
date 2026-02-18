@@ -12,7 +12,7 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { createManualQuizAction } from '@/app/actions';
 import { useRouter } from 'next/navigation';
 import { useToast } from '@/hooks/use-toast';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 
 const multipleChoiceQuestionSchema = z.object({
@@ -36,6 +36,8 @@ const quizSchema = z.object({
 });
 
 type QuizFormValues = z.infer<typeof quizSchema>;
+
+const LOCAL_STORAGE_KEY = 'manualQuizFormData';
 
 export function ManualQuizForm() {
   const router = useRouter();
@@ -61,6 +63,29 @@ export function ManualQuizForm() {
     name: "trueFalseQuestions",
   });
 
+  // Load from localStorage on initial render
+  useEffect(() => {
+    const savedDataString = localStorage.getItem(LOCAL_STORAGE_KEY);
+    if (savedDataString) {
+        try {
+            const savedData = JSON.parse(savedDataString);
+            form.reset(savedData);
+        } catch (e) {
+            console.error("Failed to parse saved form data", e);
+            localStorage.removeItem(LOCAL_STORAGE_KEY);
+        }
+    }
+  }, [form]);
+
+  // Watch for form changes and save to localStorage
+  const watchedData = form.watch();
+  useEffect(() => {
+    if (!form.formState.isSubmitting) {
+        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(watchedData));
+    }
+  }, [watchedData, form.formState.isSubmitting]);
+
+
   const onSubmit = async (data: QuizFormValues) => {
     setIsSubmitting(true);
     try {
@@ -70,6 +95,7 @@ export function ManualQuizForm() {
           title: "Success!",
           description: "Your quiz has been created.",
         });
+        localStorage.removeItem(LOCAL_STORAGE_KEY);
         router.push(`/quiz/${result.quizId}`);
       } else {
         toast({
