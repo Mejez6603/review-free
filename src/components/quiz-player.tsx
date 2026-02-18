@@ -22,7 +22,7 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
   const [shuffledQuestions, setShuffledQuestions] = useState<Question[]>([]);
-  const [isAnswerRevealed, setIsAnswerRevealed] = useState(false);
+  const [revealedAnswers, setRevealedAnswers] = useState(new Set<number>());
 
   useEffect(() => {
     // Shuffle questions once on mount for a varied experience
@@ -32,6 +32,7 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const currentQuestion = useMemo(() => shuffledQuestions[currentQuestionIndex], [currentQuestionIndex, shuffledQuestions]);
   const progress = useMemo(() => ((currentQuestionIndex) / shuffledQuestions.length) * 100, [currentQuestionIndex, shuffledQuestions.length]);
   const selectedAnswer = userAnswers[currentQuestionIndex];
+  const isAnswerRevealed = revealedAnswers.has(currentQuestionIndex);
 
   const handleAnswerChange = (value: string) => {
     if (isAnswerRevealed) return; // Don't allow changing answer after reveal
@@ -52,9 +53,8 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const goToNext = () => {
     if (!isAnswerRevealed) {
       if (selectedAnswer === undefined) return;
-      setIsAnswerRevealed(true);
+      setRevealedAnswers(prev => new Set(prev).add(currentQuestionIndex));
     } else {
-      setIsAnswerRevealed(false);
       if (currentQuestionIndex < shuffledQuestions.length - 1) {
         setCurrentQuestionIndex(prev => prev + 1);
       } else {
@@ -67,7 +67,6 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
 
   const goToPrevious = () => {
     if (currentQuestionIndex > 0) {
-      setIsAnswerRevealed(false);
       setCurrentQuestionIndex(prev => prev - 1);
     }
   };
@@ -169,7 +168,8 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
         </Button>
         <Button onClick={goToNext} disabled={selectedAnswer === undefined}>
           {currentQuestionIndex === shuffledQuestions.length - 1 ? (isAnswerRevealed ? 'Finish' : 'Next') : 'Next'}
-          {currentQuestionIndex < shuffledQuestions.length - 1 && <ArrowRight className="ml-2 h-4 w-4" />}
+          {currentQuestionIndex < shuffledQuestions.length - 1 && !isAnswerRevealed && <ArrowRight className="ml-2 h-4 w-4" />}
+           {currentQuestionIndex < shuffledQuestions.length - 1 && isAnswerRevealed && <ArrowRight className="ml-2 h-4 w-4" />}
         </Button>
       </CardFooter>
     </Card>
