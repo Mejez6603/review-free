@@ -47,6 +47,24 @@ To get a local copy up and running, follow these simple steps.
     npm run dev
     ```
 
+## Deployment with Vercel
+
+Follow these steps to deploy your application to Vercel.
+
+### 1. Push to GitHub
+
+Create a new repository on [GitHub](https://github.com/new) and push your code to it.
+
+### 2. Set Up Vercel
+
+1.  Create an account on [Vercel](https://vercel.com/signup).
+2.  From your Vercel dashboard, click "Add New..." -> "Project".
+3.  Import the GitHub repository you just created.
+4.  In the "Configure Project" screen, expand the "Environment Variables" section. Add a new variable:
+    -   **Name**: `GEMINI_API_KEY`
+    -   **Value**: Your Google AI API key. You can get one from [Google AI Studio](https://aistudio.google.com/app/apikey).
+5.  Click "Deploy". Vercel will automatically detect that this is a Next.js project, build it, and deploy it.
+
 ## Usage
 
 You can start by creating a quiz in one of two ways:
