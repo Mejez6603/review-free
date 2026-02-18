@@ -115,7 +115,7 @@ export function ManualQuizForm({ initialData }: ManualQuizFormProps) {
         if (!isEditMode) {
             localStorage.removeItem(LOCAL_STORAGE_KEY);
         }
-        router.push(`/quiz/${result.quizId}`);
+        router.push('/quizzes');
       } else {
         toast({
           variant: 'destructive',

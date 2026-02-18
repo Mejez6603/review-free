@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { PenSquare, Wand2, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 import { AnimatedShapes } from '@/components/animated-shapes';
 
 export default function Home() {
@@ -34,29 +33,20 @@ export default function Home() {
                       </CardContent>
                   </Card>
 
-                  <TooltipProvider>
-                      <Tooltip>
-                          <TooltipTrigger asChild>
-                          <div tabIndex={0}> {/* Wrapper for disabled element */}
-                              <Card className="opacity-50 cursor-not-allowed">
-                              <CardHeader>
-                                  <Wand2 className="h-8 w-8 mb-4 text-primary" />
-                                  <CardTitle>Generate with AI</CardTitle>
-                                  <CardDescription>Upload a document, and let our AI create a quiz for you in seconds.</CardDescription>
-                              </CardHeader>
-                              <CardContent>
-                                  <Button disabled>
-                                  Generate Quiz <ArrowRight className="ml-2" />
-                                  </Button>
-                              </CardContent>
-                              </Card>
-                          </div>
-                          </TooltipTrigger>
-                          <TooltipContent>
-                          <p>This feature is temporarily disabled.</p>
-                          </TooltipContent>
-                      </Tooltip>
-                  </TooltipProvider>
+                  <Card>
+                      <CardHeader>
+                          <Wand2 className="h-8 w-8 mb-4 text-primary" />
+                          <CardTitle>Generate with AI</CardTitle>
+                          <CardDescription>Upload a document, and let our AI create a quiz for you in seconds.</CardDescription>
+                      </CardHeader>
+                      <CardContent>
+                          <Button asChild>
+                            <Link href="/quiz/new/ai">
+                                Generate Quiz <ArrowRight className="ml-2" />
+                            </Link>
+                          </Button>
+                      </CardContent>
+                  </Card>
               </div>
           </div>
         </div>

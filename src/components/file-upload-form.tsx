@@ -43,7 +43,7 @@ export function FileUploadForm() {
             const result = await createQuizAction(formData);
 
             if (result.status === 'success' && result.quizId) {
-                router.push(`/quiz/${result.quizId}`);
+                router.push('/quizzes');
             } else {
                 toast({
                     variant: 'destructive',
@@ -65,7 +65,7 @@ export function FileUploadForm() {
     return (
         <Card className="w-full max-w-lg mx-auto">
             <CardHeader>
-                <CardTitle className="text-2xl font-headline">Create a New Quiz</CardTitle>
+                <CardTitle className="text-2xl font-headline">Generate Quiz with AI</CardTitle>
                 <CardDescription>Upload a document and we'll generate a quiz for you.</CardDescription>
             </CardHeader>
             <CardContent>
