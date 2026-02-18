@@ -15,22 +15,34 @@ export function AppHeader() {
     document.documentElement.classList.remove('dark');
     setTheme('light');
 
-    // Initialize audio and play on mount
-    if (typeof window !== 'undefined') {
-      if (!audioRef.current) {
-        audioRef.current = new Audio('/music/000001.mp3');
-        audioRef.current.loop = true;
+    // Initialize audio but don't play it yet
+    if (typeof window !== 'undefined' && !audioRef.current) {
+      audioRef.current = new Audio('/music/000001.mp3');
+      audioRef.current.loop = true;
+    }
+
+    const playAudioOnFirstInteraction = () => {
+      if (audioRef.current && audioRef.current.paused) {
         audioRef.current.play().catch((error) => {
-          console.error('Audio autoplay was prevented:', error);
+          console.error('Audio play on interaction failed:', error);
         });
       }
-    }
+      // Remove the listener so it only runs once
+      window.removeEventListener('click', playAudioOnFirstInteraction);
+      window.removeEventListener('keydown', playAudioOnFirstInteraction);
+    };
+
+    // Add listeners for the first user interaction
+    window.addEventListener('click', playAudioOnFirstInteraction);
+    window.addEventListener('keydown', playAudioOnFirstInteraction);
 
     return () => {
       if (audioRef.current) {
         audioRef.current.pause();
         audioRef.current = null;
       }
+      window.removeEventListener('click', playAudioOnFirstInteraction);
+      window.removeEventListener('keydown', playAudioOnFirstInteraction);
     };
   }, []);
 
