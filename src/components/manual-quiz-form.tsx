@@ -169,19 +169,24 @@ export function ManualQuizForm() {
                             }}>
                                 <PlusCircle className="mr-2 h-4 w-4"/> Add Option
                             </Button>
-                             <Button type="button" variant="outline" size="sm" onClick={() => {
-                                 const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
-                                 if (options.length > 2) {
-                                     options.pop();
-                                     form.setValue(`multipleChoiceQuestions.${index}.options`, options);
-                                 }
-                            }}>
+                             <Button
+                                type="button"
+                                variant="outline"
+                                size="sm"
+                                disabled={(form.watch(`multipleChoiceQuestions.${index}.options`) || []).length <= 2}
+                                onClick={() => {
+                                    const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
+                                    if (options.length > 2) {
+                                        options.pop();
+                                        form.setValue(`multipleChoiceQuestions.${index}.options`, options);
+                                    }
+                                }}>
                                 <Trash2 className="mr-2 h-4 w-4"/> Remove Last Option
                             </Button>
                         </div>
                     </div>
                 ))}
-                 <Button type="button" variant="secondary" onClick={() => appendMc({ question: '', options: ['', ''], correctAnswerIndex: 0 })}>
+                 <Button type="button" variant="secondary" onClick={() => appendMc({ question: '', options: [''], correctAnswerIndex: 0 })}>
                     <PlusCircle className="mr-2 h-4 w-4"/> Add Multiple Choice Question
                 </Button>
             </CardContent>
