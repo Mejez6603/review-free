@@ -52,14 +52,16 @@ export function ManualQuizForm() {
       trueFalseQuestions: [],
     },
   });
+  const { control, handleSubmit, reset, watch, formState, getValues, setValue } = form;
+
 
   const { fields: mcFields, append: appendMc, remove: removeMc } = useFieldArray({
-    control: form.control,
+    control: control,
     name: "multipleChoiceQuestions",
   });
 
   const { fields: tfFields, append: appendTf, remove: removeTf } = useFieldArray({
-    control: form.control,
+    control: control,
     name: "trueFalseQuestions",
   });
 
@@ -69,21 +71,21 @@ export function ManualQuizForm() {
     if (savedDataString) {
         try {
             const savedData = JSON.parse(savedDataString);
-            form.reset(savedData);
+            reset(savedData);
         } catch (e) {
             console.error("Failed to parse saved form data", e);
             localStorage.removeItem(LOCAL_STORAGE_KEY);
         }
     }
-  }, [form]);
+  }, [reset]);
 
   // Watch for form changes and save to localStorage
-  const watchedData = form.watch();
+  const watchedData = watch();
   useEffect(() => {
-    if (!form.formState.isSubmitting) {
+    if (!formState.isSubmitting) {
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(watchedData));
     }
-  }, [watchedData, form.formState.isSubmitting]);
+  }, [watchedData, formState.isSubmitting]);
 
 
   const onSubmit = async (data: QuizFormValues) => {
@@ -117,11 +119,11 @@ export function ManualQuizForm() {
 
   return (
     <Form {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+      <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
         <Card>
           <CardContent className="pt-6">
             <FormField
-              control={form.control}
+              control={control}
               name="title"
               render={({ field }) => (
                 <FormItem>
@@ -149,7 +151,7 @@ export function ManualQuizForm() {
                             <Trash2 className="h-4 w-4" />
                         </Button>
                         <FormField
-                            control={form.control}
+                            control={control}
                             name={`multipleChoiceQuestions.${index}.question`}
                             render={({ field }) => (
                                 <FormItem>
@@ -160,18 +162,18 @@ export function ManualQuizForm() {
                             )}
                         />
                         <FormField
-                            control={form.control}
+                            control={control}
                             name={`multipleChoiceQuestions.${index}.correctAnswerIndex`}
                             render={({ field }) => (
                                 <FormItem>
                                     <FormLabel>Options (select the correct one)</FormLabel>
                                      <FormControl>
                                         <RadioGroup onValueChange={value => field.onChange(parseInt(value))} defaultValue={String(field.value)} className="space-y-2">
-                                            {form.watch(`multipleChoiceQuestions.${index}.options`, []).map((_, optionIndex) => (
+                                            {watch(`multipleChoiceQuestions.${index}.options`, []).map((_, optionIndex) => (
                                                 <div key={optionIndex} className="flex items-center gap-2">
                                                     <RadioGroupItem value={String(optionIndex)} id={`mc-${index}-option-${optionIndex}`} />
                                                     <FormField
-                                                        control={form.control}
+                                                        control={control}
                                                         name={`multipleChoiceQuestions.${index}.options.${optionIndex}`}
                                                         render={({ field: optionField }) => (
                                                             <FormItem className="flex-1">
@@ -190,8 +192,8 @@ export function ManualQuizForm() {
                         />
                          <div className="flex gap-2">
                             <Button type="button" variant="outline" size="sm" onClick={() => {
-                                 const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
-                                 form.setValue(`multipleChoiceQuestions.${index}.options`, [...options, '']);
+                                 const options = getValues(`multipleChoiceQuestions.${index}.options`) || [];
+                                 setValue(`multipleChoiceQuestions.${index}.options`, [...options, '']);
                             }}>
                                 <PlusCircle className="mr-2 h-4 w-4"/> Add Option
                             </Button>
@@ -199,12 +201,12 @@ export function ManualQuizForm() {
                                 type="button"
                                 variant="outline"
                                 size="sm"
-                                disabled={(form.watch(`multipleChoiceQuestions.${index}.options`) || []).length <= 2}
+                                disabled={(watch(`multipleChoiceQuestions.${index}.options`) || []).length <= 2}
                                 onClick={() => {
-                                    const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
+                                    const options = getValues(`multipleChoiceQuestions.${index}.options`) || [];
                                     if (options.length > 2) {
                                         options.pop();
-                                        form.setValue(`multipleChoiceQuestions.${index}.options`, options);
+                                        setValue(`multipleChoiceQuestions.${index}.options`, options);
                                     }
                                 }}>
                                 <Trash2 className="mr-2 h-4 w-4"/> Remove Last Option
@@ -231,7 +233,7 @@ export function ManualQuizForm() {
                             <Trash2 className="h-4 w-4" />
                         </Button>
                         <FormField
-                            control={form.control}
+                            control={control}
                             name={`trueFalseQuestions.${index}.question`}
                             render={({ field }) => (
                                 <FormItem>
@@ -242,7 +244,7 @@ export function ManualQuizForm() {
                             )}
                         />
                         <FormField
-                            control={form.control}
+                            control={control}
                             name={`trueFalseQuestions.${index}.correctAnswer`}
                             render={({ field }) => (
                                 <FormItem>
@@ -271,7 +273,7 @@ export function ManualQuizForm() {
             </CardContent>
         </Card>
         
-        {form.formState.errors.multipleChoiceQuestions?.root && <p className="text-sm font-medium text-destructive">{form.formState.errors.multipleChoiceQuestions.root.message}</p>}
+        {formState.errors.multipleChoiceQuestions?.root && <p className="text-sm font-medium text-destructive">{formState.errors.multipleChoiceQuestions.root.message}</p>}
 
         <div className="flex justify-end">
           <Button type="submit" size="lg" disabled={isSubmitting}>
