@@ -10,116 +10,45 @@ export const metadata: Metadata = {
 };
 
 // Embed README content directly to avoid filesystem access on the server
-const readmeContent = `# Review Free
+const readmeContent = `# Review Free: Your Personal AI Quiz Generator
 
-## Overview
+## What is Review Free?
 
-Review Free is a web application that allows users to generate quizzes from uploaded files. It's built with Next.js and uses AI to automatically create questions.
+Review Free is a modern web application designed to revolutionize your study and review sessions. Have you ever wished you could quickly test your knowledge on a document, a presentation, or lecture notes? Review Free makes this possible. By simply uploading a file, you can leverage the power of Artificial Intelligence to instantly generate an interactive quiz. This tool is perfect for students, educators, and professionals who need an efficient way to reinforce learning and assess comprehension.
 
-## Features
+Our platform is built for ease of use, allowing you to go from document to interactive quiz in just a few clicks. You also have the flexibility to create quizzes manually, giving you complete control over the questions and answers.
 
-- **File Upload**: Upload files in various formats (pptx, docx, excel, pdf).
-- **AI-Powered Quiz Generation**: Automatically creates multiple-choice and true/false questions from the uploaded content.
-- **Manual Quiz Creation**: Build your quiz question by question, with full control over the content.
-- **Interactive Quiz Taking**: A user-friendly interface for taking quizzes.
-- **Score Tracking**: Get immediate feedback on your answers and track your scores.
-- **Review Mode**: Review your answers and see the correct solutions.
-- **Quiz Sharing**: Share quizzes with others via a link.
-- **Temporary Storage**: Quizzes are available for one week and then automatically deleted.
+## Core Features
 
-## Technologies Used
+-   **AI-Powered Quiz Generation**: This is the heart of Review Free. Upload your study materials in various formats (\`.pptx\`, \`.docx\`, \`.xlsx\`, \`.pdf\`), and our advanced AI will analyze the content and automatically create a set of relevant multiple-choice and true/false questions. It saves you hours of work and helps you focus on what's important: learning.
 
-- [Next.js](https://nextjs.org/) - React framework for building server-side rendered and static web applications.
-- [Genkit](https://firebase.google.com/docs/genkit) - Open-source framework to build AI-powered features.
-- [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible UI components.
-- [Tailwind CSS](https://tailwindcss.com/) - A utility-first CSS framework.
-- [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript.
+-   **Manual Quiz Creation & Editing**: For those who prefer a hands-on approach, our intuitive editor allows you to build quizzes from scratch. You can write your own questions, define multiple-choice options, set the correct answers, and craft true/false statements. You can also edit any quiz, whether it was created manually or by the AI.
 
-## Getting Started
+-   **Interactive & Engaging Quiz Experience**: Taking a quiz is designed to be a smooth and engaging experience. Our clean interface provides instant feedback, showing you which answers were correct and which were not. This immediate reinforcement helps solidify your knowledge.
 
-To get a local copy up and running, follow these simple steps.
+-   **Performance Tracking & Leaderboards**: See how you stack up! After completing a quiz, you'll see your score and a summary of your performance. For every quiz, there's a leaderboard that ranks all participants by score and speed, adding a fun, competitive edge to your study sessions.
 
-### Prerequisites
+-   **Review Mode**: Learning from your mistakes is crucial. The results page includes a detailed review section where you can go through each question, see your answer, and check the correct answer.
 
-- Node.js
-- npm
+-   **Easy Sharing**: Want to challenge your friends or share a quiz with your students? Every quiz has a unique link that you can easily copy and share.
 
-### Installation
+-   **Temporary by Design**: To keep things fresh and focused, all quizzes and their results are automatically deleted after one week. This ensures that the platform remains clutter-free and encourages timely review.
 
-1. Clone the repo
-   \`\`\`sh
-   git clone https://github.com/your_username_/Project-Name.git
-   \`\`\`
-2. Install NPM packages
-   \`\`\`sh
-   npm install
-   \`\`\`
-3. Run the development server
-    \`\`\`sh
-    npm run dev
-    \`\`\`
+## The Technology Behind Review Free
 
-## Deployment with Vercel
+Review Free is built using a stack of modern, powerful, and scalable technologies:
 
-Follow these steps to deploy your application to Vercel.
+-   **Next.js**: The application is built with the Next.js React framework, enabling a fast, server-rendered user experience. We use the latest App Router for optimized performance and a clean project structure.
 
-### 1. Push to GitHub
+-   **Genkit (with Google's Gemini AI)**: The AI magic is powered by Genkit, an open-source framework from Google that helps us integrate powerful generative AI models like Gemini. This is what reads your documents and creates the quiz questions.
 
-Create a new repository on [GitHub](https://github.com/new) and push your code to it.
+-   **Firebase Firestore**: To ensure your quizzes are saved and accessible anywhere, we use Firebase Firestore as our database. It's a scalable, real-time NoSQL database that works seamlessly with our serverless Vercel deployment.
 
-### 2. Set Up Vercel
+-   **ShadCN UI & Tailwind CSS**: The user interface is crafted with ShadCN UI, a set of beautifully designed and accessible components, and styled with Tailwind CSS, a utility-first CSS framework that allows for rapid and consistent design.
 
-1.  Create an account on [Vercel](https://vercel.com/signup).
-2.  From your Vercel dashboard, click "Add New..." -> "Project".
-3.  Import the GitHub repository you just created.
-4.  In the "Configure Project" screen, expand the "Environment Variables" section. Add a new variable:
-    -   **Name**: \`GEMINI_API_KEY\`
-    -   **Value**: Your Google AI API key. You can get one from [Google AI Studio](https://aistudio.google.com/app/apikey).
-5.  Click "Deploy". Vercel will automatically detect that this is a Next.js project, build it, and deploy it.
+-   **TypeScript**: The entire codebase is written in TypeScript, which helps us write safer, more maintainable code by adding static types to JavaScript.
 
-## Usage
-
-You can start by creating a quiz in one of two ways:
-1.  **AI-Generated Quiz**: Upload a file, and the app will automatically generate a quiz for you.
-2.  **Manual Quiz**: Create a quiz from scratch, adding your own questions and answers.
-
-## Project Structure
-
-\`\`\`
-.
-├── public/
-├── src/
-│   ├── app/
-│   │   ├── (pages)
-│   ├── components/
-│   │   ├── ui/
-│   ├── lib/
-│   └── ai/
-├── package.json
-└── next.config.ts
-\`\`\`
-
-## Changelog
-
-All notable changes to this project will be documented in this file.
-
-## Troubleshooting
-
-If you encounter any issues, please check the browser's developer console for errors or open an issue on GitHub.
-
-## Acknowledgments
-
-- Hat tip to anyone whose code was used
-- Inspiration
-- Nooby
-- DT
-- Firelink
-- SBBC PC
-- To my dog and cat
-
-## License
-
-Distributed under the MIT License. See \`LICENSE\` for more information.
+-   **Vercel**: The application is deployed on Vercel, a platform optimized for hosting Next.js applications. It provides automatic deployments, global CDN, and serverless functions to run our backend logic.
 `;
 
 
