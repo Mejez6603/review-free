@@ -8,6 +8,11 @@ export async function getQuiz(id: string): Promise<Quiz | undefined> {
     return quizStore.get(id);
 }
 
+export async function getAllQuizzes(): Promise<Quiz[]> {
+    // Return quizzes sorted by most recently created
+    return Array.from(quizStore.values()).sort((a, b) => b.createdAt - a.createdAt);
+}
+
 export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt'>): Promise<Quiz> {
     const id = crypto.randomUUID();
     const quiz: Quiz = {

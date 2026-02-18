@@ -1,0 +1,61 @@
+import Link from 'next/link';
+import { getAllQuizzes } from '@/lib/quiz-store';
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { ListChecks } from 'lucide-react';
+import { formatDistanceToNow } from 'date-fns';
+
+export default async function QuizzesPage() {
+    const quizzes = await getAllQuizzes();
+
+    return (
+        <main className="flex-1 p-4 md:p-6">
+            <div className="flex items-center justify-between mb-8">
+                <h1 className="text-4xl font-bold tracking-tight font-headline">My Quizzes</h1>
+                <Button asChild>
+                    <Link href="/">Create New Quiz</Link>
+                </Button>
+            </div>
+            
+            {quizzes.length === 0 ? (
+                 <div className="flex flex-1 items-center justify-center rounded-lg border border-dashed shadow-sm h-[400px]">
+                    <div className="flex flex-col items-center gap-1 text-center">
+                        <ListChecks className="h-12 w-12 text-muted-foreground" />
+                        <h3 className="text-2xl font-bold tracking-tight">You have no quizzes</h3>
+                        <p className="text-sm text-muted-foreground">Get started by creating a new quiz.</p>
+                        <Button className="mt-4" asChild>
+                            <Link href="/">Create a Quiz</Link>
+                        </Button>
+                    </div>
+                </div>
+            ) : (
+                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                    {quizzes.map((quiz) => (
+                        <Card key={quiz.id} className="flex flex-col">
+                            <CardHeader>
+                                <CardTitle className="truncate">{quiz.title}</CardTitle>
+                                <CardDescription>
+                                    Created {formatDistanceToNow(quiz.createdAt, { addSuffix: true })}
+                                </CardDescription>
+                            </CardHeader>
+                            <CardContent className="flex-grow">
+                                <p className="text-sm text-muted-foreground">
+                                    {quiz.multipleChoiceQuestions.length} Multiple Choice
+                                    <br />
+                                    {quiz.trueFalseQuestions.length} True/False
+                                </p>
+                            </CardContent>
+                            <CardFooter>
+                                <Button asChild className="w-full">
+                                    <Link href={`/quiz/${quiz.id}`}>
+                                        Start Quiz
+                                    </Link>
+                                </Button>
+                            </CardFooter>
+                        </Card>
+                    ))}
+                </div>
+            )}
+        </main>
+    );
+}
