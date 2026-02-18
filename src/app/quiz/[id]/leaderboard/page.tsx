@@ -6,6 +6,7 @@ import { formatDistanceToNow } from 'date-fns';
 import { Trophy, Clock } from 'lucide-react';
 import { NewAnimatedShapes } from '@/components/new-animated-shapes';
 import { AnimatedShapes } from '@/components/animated-shapes';
+import { ScrollArea } from '@/components/ui/scroll-area';
 
 function formatTime(ms: number) {
   const seconds = (ms / 1000).toFixed(2);
@@ -44,30 +45,32 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                             <CardDescription>Top scores for this quiz.</CardDescription>
                         </CardHeader>
                         <CardContent>
-                            <Table>
-                                <TableHeader>
-                                    <TableRow>
-                                        <TableHead className="w-[50px]">Rank</TableHead>
-                                        <TableHead>Username</TableHead>
-                                        <TableHead className="text-right">Score</TableHead>
-                                        <TableHead className="text-right">Time</TableHead>
-                                    </TableRow>
-                                </TableHeader>
-                                <TableBody>
-                                    {leaderboard.length > 0 ? leaderboard.map((entry, index) => (
-                                        <TableRow key={entry.id}>
-                                            <TableCell className="font-medium">{index + 1}</TableCell>
-                                            <TableCell>{entry.username}</TableCell>
-                                            <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
-                                            <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>
-                                        </TableRow>
-                                    )) : (
+                            <ScrollArea className="h-[300px]">
+                                <Table>
+                                    <TableHeader>
                                         <TableRow>
-                                            <TableCell colSpan={4} className="text-center text-muted-foreground">No entries yet. Be the first to take the quiz!</TableCell>
+                                            <TableHead className="w-[50px]">Rank</TableHead>
+                                            <TableHead>Username</TableHead>
+                                            <TableHead className="text-right">Score</TableHead>
+                                            <TableHead className="text-right">Time</TableHead>
                                         </TableRow>
-                                    )}
-                                </TableBody>
-                            </Table>
+                                    </TableHeader>
+                                    <TableBody>
+                                        {leaderboard.length > 0 ? leaderboard.map((entry, index) => (
+                                            <TableRow key={entry.id}>
+                                                <TableCell className="font-medium">{index + 1}</TableCell>
+                                                <TableCell>{entry.username}</TableCell>
+                                                <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
+                                                <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>
+                                            </TableRow>
+                                        )) : (
+                                            <TableRow>
+                                                <TableCell colSpan={4} className="text-center text-muted-foreground">No entries yet. Be the first to take the quiz!</TableCell>
+                                            </TableRow>
+                                        )}
+                                    </TableBody>
+                                </Table>
+                            </ScrollArea>
                         </CardContent>
                     </Card>
 
@@ -77,30 +80,32 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                             <CardDescription>A log of every completed quiz attempt.</CardDescription>
                         </CardHeader>
                         <CardContent>
-                             <Table>
-                                <TableHeader>
-                                    <TableRow>
-                                        <TableHead>Username</TableHead>
-                                        <TableHead>Date</TableHead>
-                                        <TableHead className="text-right">Score</TableHead>
-                                        <TableHead className="text-right">Time</TableHead>
-                                    </TableRow>
-                                </TableHeader>
-                                <TableBody>
-                                    {quiz.entries.length > 0 ? [...quiz.entries].sort((a,b) => b.completedAt - a.completedAt).map((entry) => (
-                                        <TableRow key={entry.id}>
-                                            <TableCell>{entry.username}</TableCell>
-                                            <TableCell>{formatDistanceToNow(entry.completedAt, { addSuffix: true })}</TableCell>
-                                            <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
-                                            <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>
+                            <ScrollArea className="h-[300px]">
+                                 <Table>
+                                    <TableHeader>
+                                        <TableRow>
+                                            <TableHead>Username</TableHead>
+                                            <TableHead>Date</TableHead>
+                                            <TableHead className="text-right">Score</TableHead>
+                                            <TableHead className="text-right">Time</TableHead>
                                         </TableRow>
-                                    )) : (
-                                         <TableRow>
-                                            <TableCell colSpan={4} className="text-center text-muted-foreground">No entries yet.</TableCell>
-                                        </TableRow>
-                                    )}
-                                </TableBody>
-                            </Table>
+                                    </TableHeader>
+                                    <TableBody>
+                                        {quiz.entries.length > 0 ? [...quiz.entries].sort((a,b) => b.completedAt - a.completedAt).map((entry) => (
+                                            <TableRow key={entry.id}>
+                                                <TableCell>{entry.username}</TableCell>
+                                                <TableCell>{formatDistanceToNow(entry.completedAt, { addSuffix: true })}</TableCell>
+                                                <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
+                                                <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>
+                                            </TableRow>
+                                        )) : (
+                                             <TableRow>
+                                                <TableCell colSpan={4} className="text-center text-muted-foreground">No entries yet.</TableCell>
+                                            </TableRow>
+                                        )}
+                                    </TableBody>
+                                </Table>
+                            </ScrollArea>
                         </CardContent>
                     </Card>
                 </div>
