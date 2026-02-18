@@ -6,7 +6,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
-import { useTransition } from 'react';
+import { useTransition, FormEvent } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { useRouter } from 'next/navigation';
 
@@ -33,7 +33,10 @@ export function FileUploadForm() {
     const { toast } = useToast();
     const [isPending, startTransition] = useTransition();
 
-    const formAction = async (formData: FormData) => {
+    const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+        event.preventDefault();
+        const formData = new FormData(event.currentTarget);
+
         startTransition(async () => {
             const result = await createQuizAction(formData);
 
@@ -56,7 +59,7 @@ export function FileUploadForm() {
                 <CardDescription>Upload a document and we'll generate a quiz for you.</CardDescription>
             </CardHeader>
             <CardContent>
-                <form action={formAction} className="space-y-4">
+                <form onSubmit={handleSubmit} className="space-y-4">
                     <div className="space-y-2">
                         <Label htmlFor="file-upload">Study Document</Label>
                         <Input 
