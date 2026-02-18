@@ -3,6 +3,7 @@
 import type { Question, UserAnswers } from '@/lib/types';
 import { useState, useEffect, useMemo, useRef } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
@@ -153,10 +154,16 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                     <div className="w-full md:w-1/2 space-y-4 text-center md:text-left">
                         <div className="text-5xl font-bold font-headline">{scorePercentage}%</div>
                         <div className="text-muted-foreground">You answered {score} out of {questions.length} questions correctly.</div>
-                        <div className="flex justify-center md:justify-start gap-2 pt-4">
+                        <div className="flex flex-wrap justify-center md:justify-start gap-2 pt-4">
                             <Button onClick={handleTryAgain}>
                                 <RefreshCw className="mr-2 h-4 w-4" />
                                 Try Again
+                            </Button>
+                            <Button variant="secondary" asChild>
+                                <Link href={`/quiz/${quizId}/leaderboard`}>
+                                    <Trophy className="mr-2 h-4 w-4" />
+                                    Leaderboard
+                                </Link>
                             </Button>
                             <Button variant="secondary" onClick={handleShare}>
                                 <Clipboard className="mr-2 h-4 w-4" />
