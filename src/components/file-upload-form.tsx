@@ -52,7 +52,9 @@ export function FileUploadForm() {
         }
     }, [state, router, toast]);
 
-    const handleSubmit = (formData: FormData) => {
+    const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+        event.preventDefault();
+        const formData = new FormData(event.currentTarget);
         startTransition(async () => {
             const result = await createQuizAction(state, formData);
             setState(result);
@@ -69,7 +71,7 @@ export function FileUploadForm() {
                 <CardDescription>Upload a document and we'll generate a quiz for you.</CardDescription>
             </CardHeader>
             <CardContent>
-                <form action={handleSubmit} ref={formRef} className="space-y-4">
+                <form onSubmit={handleSubmit} ref={formRef} className="space-y-4">
                     <div className="space-y-2">
                         <Label htmlFor="file-upload">Study Document</Label>
                         <Input 
