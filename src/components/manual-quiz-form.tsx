@@ -1,0 +1,254 @@
+'use client';
+
+import { useForm, useFieldArray } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { z } from 'zod';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { PlusCircle, Trash2, Loader2 } from 'lucide-react';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
+import { createManualQuizAction } from '@/app/actions';
+import { useRouter } from 'next/navigation';
+import { useToast } from '@/hooks/use-toast';
+import { useState } from 'react';
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
+
+const multipleChoiceQuestionSchema = z.object({
+  question: z.string().min(1, 'Question is required.'),
+  options: z.array(z.string().min(1, 'Option cannot be empty.')).min(2, 'At least two options are required.'),
+  correctAnswerIndex: z.coerce.number().int(),
+});
+
+const trueFalseQuestionSchema = z.object({
+  question: z.string().min(1, 'Question is required.'),
+  correctAnswer: z.boolean(),
+});
+
+const quizSchema = z.object({
+  title: z.string().min(1, 'Quiz title is required.'),
+  multipleChoiceQuestions: z.array(multipleChoiceQuestionSchema),
+  trueFalseQuestions: z.array(trueFalseQuestionSchema),
+}).refine(data => data.multipleChoiceQuestions.length > 0 || data.trueFalseQuestions.length > 0, {
+    message: 'A quiz must have at least one question.',
+    path: ['multipleChoiceQuestions'], // Show error on the first question field array
+});
+
+type QuizFormValues = z.infer<typeof quizSchema>;
+
+export function ManualQuizForm() {
+  const router = useRouter();
+  const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  
+  const form = useForm<QuizFormValues>({
+    resolver: zodResolver(quizSchema),
+    defaultValues: {
+      title: '',
+      multipleChoiceQuestions: [],
+      trueFalseQuestions: [],
+    },
+  });
+
+  const { fields: mcFields, append: appendMc, remove: removeMc } = useFieldArray({
+    control: form.control,
+    name: "multipleChoiceQuestions",
+  });
+
+  const { fields: tfFields, append: appendTf, remove: removeTf } = useFieldArray({
+    control: form.control,
+    name: "trueFalseQuestions",
+  });
+
+  const onSubmit = async (data: QuizFormValues) => {
+    setIsSubmitting(true);
+    try {
+      const result = await createManualQuizAction(data);
+      if (result.status === 'success' && result.quizId) {
+        toast({
+          title: "Success!",
+          description: "Your quiz has been created.",
+        });
+        router.push(`/quiz/${result.quizId}`);
+      } else {
+        toast({
+          variant: 'destructive',
+          title: 'Error',
+          description: result.message,
+        });
+      }
+    } catch (error) {
+      toast({
+        variant: 'destructive',
+        title: 'An unexpected error occurred.',
+        description: 'Please try again later.',
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  return (
+    <Form {...form}>
+      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
+        <Card>
+          <CardContent className="pt-6">
+            <FormField
+              control={form.control}
+              name="title"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel className="text-lg">Quiz Title</FormLabel>
+                  <FormControl>
+                    <Input placeholder="e.g. American History Chapter 5" {...field} />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
+          </CardContent>
+        </Card>
+
+        {/* Multiple Choice Questions */}
+        <Card>
+            <CardHeader>
+                <CardTitle>Multiple Choice Questions</CardTitle>
+                <CardDescription>Add questions with several options.</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-6">
+                {mcFields.map((field, index) => (
+                    <div key={field.id} className="p-4 border rounded-lg space-y-4 relative">
+                        <Button variant="ghost" size="icon" className="absolute top-2 right-2" onClick={() => removeMc(index)}>
+                            <Trash2 className="h-4 w-4" />
+                        </Button>
+                        <FormField
+                            control={form.control}
+                            name={`multipleChoiceQuestions.${index}.question`}
+                            render={({ field }) => (
+                                <FormItem>
+                                    <FormLabel>Question {index + 1}</FormLabel>
+                                    <FormControl><Input placeholder="What is the capital of France?" {...field} /></FormControl>
+                                    <FormMessage />
+                                </FormItem>
+                            )}
+                        />
+                        <FormField
+                            control={form.control}
+                            name={`multipleChoiceQuestions.${index}.correctAnswerIndex`}
+                            render={({ field }) => (
+                                <FormItem>
+                                    <FormLabel>Options (select the correct one)</FormLabel>
+                                     <FormControl>
+                                        <RadioGroup onValueChange={value => field.onChange(parseInt(value))} defaultValue={String(field.value)} className="space-y-2">
+                                            {form.watch(`multipleChoiceQuestions.${index}.options`, []).map((_, optionIndex) => (
+                                                <div key={optionIndex} className="flex items-center gap-2">
+                                                    <RadioGroupItem value={String(optionIndex)} id={`mc-${index}-option-${optionIndex}`} />
+                                                    <FormField
+                                                        control={form.control}
+                                                        name={`multipleChoiceQuestions.${index}.options.${optionIndex}`}
+                                                        render={({ field: optionField }) => (
+                                                            <FormItem className="flex-1">
+                                                                <FormControl><Input placeholder={`Option ${optionIndex + 1}`} {...optionField} /></FormControl>
+                                                                <FormMessage />
+                                                            </FormItem>
+                                                        )}
+                                                    />
+                                                </div>
+                                            ))}
+                                        </RadioGroup>
+                                    </FormControl>
+                                    <FormMessage />
+                                </FormItem>
+                            )}
+                        />
+                         <div className="flex gap-2">
+                            <Button type="button" variant="outline" size="sm" onClick={() => {
+                                 const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
+                                 form.setValue(`multipleChoiceQuestions.${index}.options`, [...options, '']);
+                            }}>
+                                <PlusCircle className="mr-2 h-4 w-4"/> Add Option
+                            </Button>
+                             <Button type="button" variant="outline" size="sm" onClick={() => {
+                                 const options = form.getValues(`multipleChoiceQuestions.${index}.options`) || [];
+                                 if (options.length > 2) {
+                                     options.pop();
+                                     form.setValue(`multipleChoiceQuestions.${index}.options`, options);
+                                 }
+                            }}>
+                                <Trash2 className="mr-2 h-4 w-4"/> Remove Last Option
+                            </Button>
+                        </div>
+                    </div>
+                ))}
+                 <Button type="button" variant="secondary" onClick={() => appendMc({ question: '', options: ['', ''], correctAnswerIndex: 0 })}>
+                    <PlusCircle className="mr-2 h-4 w-4"/> Add Multiple Choice Question
+                </Button>
+            </CardContent>
+        </Card>
+
+        {/* True/False Questions */}
+        <Card>
+            <CardHeader>
+                <CardTitle>True/False Questions</CardTitle>
+                <CardDescription>Add simple true or false questions.</CardDescription>
+            </CardHeader>
+            <CardContent className="space-y-6">
+                {tfFields.map((field, index) => (
+                    <div key={field.id} className="p-4 border rounded-lg space-y-4 relative">
+                        <Button variant="ghost" size="icon" className="absolute top-2 right-2" onClick={() => removeTf(index)}>
+                            <Trash2 className="h-4 w-4" />
+                        </Button>
+                        <FormField
+                            control={form.control}
+                            name={`trueFalseQuestions.${index}.question`}
+                            render={({ field }) => (
+                                <FormItem>
+                                    <FormLabel>Question {index + 1}</FormLabel>
+                                    <FormControl><Input placeholder="The sky is green." {...field} /></FormControl>
+                                    <FormMessage />
+                                </FormItem>
+                            )}
+                        />
+                        <FormField
+                            control={form.control}
+                            name={`trueFalseQuestions.${index}.correctAnswer`}
+                            render={({ field }) => (
+                                <FormItem>
+                                    <FormLabel>Correct Answer</FormLabel>
+                                    <FormControl>
+                                        <RadioGroup onValueChange={value => field.onChange(value === 'true')} defaultValue={String(field.value)} className="flex gap-4">
+                                            <FormItem className="flex items-center space-x-2">
+                                                <FormControl><RadioGroupItem value="true" id={`tf-${index}-true`} /></FormControl>
+                                                <Label htmlFor={`tf-${index}-true`}>True</Label>
+                                            </FormItem>
+                                            <FormItem className="flex items-center space-x-2">
+                                                <FormControl><RadioGroupItem value="false" id={`tf-${index}-false`} /></FormControl>
+                                                <Label htmlFor={`tf-${index}-false`}>False</Label>
+                                            </FormItem>
+                                        </RadioGroup>
+                                    </FormControl>
+                                    <FormMessage />
+                                </FormItem>
+                            )}
+                        />
+                    </div>
+                ))}
+                <Button type="button" variant="secondary" onClick={() => appendTf({ question: '', correctAnswer: true })}>
+                     <PlusCircle className="mr-2 h-4 w-4"/> Add True/False Question
+                </Button>
+            </CardContent>
+        </Card>
+        
+        {form.formState.errors.multipleChoiceQuestions?.root && <p className="text-sm font-medium text-destructive">{form.formState.errors.multipleChoiceQuestions.root.message}</p>}
+
+        <div className="flex justify-end">
+          <Button type="submit" size="lg" disabled={isSubmitting}>
+            {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+            Create Quiz
+          </Button>
+        </div>
+      </form>
+    </Form>
+  );
+}

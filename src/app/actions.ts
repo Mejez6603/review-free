@@ -2,6 +2,7 @@
 
 import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
 import { saveQuiz } from '@/lib/quiz-store';
+import { z } from 'zod';
 
 export type FormState = {
   status: 'success' | 'error';
@@ -53,4 +54,57 @@ export async function createQuizAction(
         message: `Failed to create quiz. The AI model may be busy or an error occurred. (${errorMessage})`,
     };
   }
+}
+
+
+// Zod schemas for validation
+const multipleChoiceQuestionSchema = z.object({
+  question: z.string().min(1, 'Question is required.'),
+  options: z.array(z.string().min(1, 'Option cannot be empty.')).min(2, 'At least two options are required.'),
+  correctAnswerIndex: z.coerce.number().int(),
+});
+
+const trueFalseQuestionSchema = z.object({
+  question: z.string().min(1, 'Question is required.'),
+  correctAnswer: z.boolean(),
+});
+
+const manualQuizSchema = z.object({
+  title: z.string().min(1, 'Quiz title is required.'),
+  multipleChoiceQuestions: z.array(multipleChoiceQuestionSchema),
+  trueFalseQuestions: z.array(trueFalseQuestionSchema),
+});
+
+
+export async function createManualQuizAction(
+  data: z.infer<typeof manualQuizSchema>
+): Promise<FormState> {
+    try {
+        const validatedData = manualQuizSchema.parse(data);
+        const newQuiz = await saveQuiz({
+            title: validatedData.title,
+            multipleChoiceQuestions: validatedData.multipleChoiceQuestions,
+            trueFalseQuestions: validatedData.trueFalseQuestions,
+        });
+
+        return {
+            status: 'success',
+            message: 'Quiz created successfully!',
+            quizId: newQuiz.id,
+        };
+
+    } catch (error) {
+        console.error('Error in createManualQuizAction:', error);
+        if (error instanceof z.ZodError) {
+            return {
+                status: 'error',
+                message: error.errors.map(e => `${e.path.join('.')}: ${e.message}`).join(', '),
+            };
+        }
+        const errorMessage = error instanceof Error ? error.message : 'An unknown error occurred while creating the quiz.';
+        return {
+            status: 'error',
+            message: errorMessage,
+        };
+    }
 }
