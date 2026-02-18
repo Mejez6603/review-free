@@ -1,13 +1,13 @@
 'use client';
 
-import { useFormStatus, useFormState } from 'react-dom';
+import { useFormStatus } from 'react-dom';
 import { createQuizAction, type CreateQuizActionState } from '@/app/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useActionState } from 'react';
 import { useRouter } from 'next/navigation';
 import { useToast } from '@/hooks/use-toast';
 
@@ -39,7 +39,7 @@ export function FileUploadForm() {
     const formRef = useRef<HTMLFormElement>(null);
     const router = useRouter();
     const { toast } = useToast();
-    const [state, formAction] = useFormState(createQuizAction, initialState);
+    const [state, formAction] = useActionState(createQuizAction, initialState);
 
     useEffect(() => {
         if (state.status === 'success' && state.quizId) {
