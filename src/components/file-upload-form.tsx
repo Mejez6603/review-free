@@ -6,14 +6,13 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
-import { useTransition, FormEvent } from 'react';
-import { useToast } from '@/hooks/use-toast';
-import { useRouter } from 'next/navigation';
+import { useFormStatus } from 'react-dom';
 
-function SubmitButton({ isPending }: { isPending: boolean }) {
+function SubmitButton() {
+    const { pending } = useFormStatus();
     return (
-        <Button type="submit" disabled={isPending} className="w-full">
-            {isPending ? (
+        <Button type="submit" disabled={pending} className="w-full">
+            {pending ? (
                 <>
                     <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                     Generating Quiz...
@@ -29,29 +28,6 @@ function SubmitButton({ isPending }: { isPending: boolean }) {
 }
 
 export function FileUploadForm() {
-    const router = useRouter();
-    const { toast } = useToast();
-    const [isPending, startTransition] = useTransition();
-
-    const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
-        event.preventDefault();
-        const formData = new FormData(event.currentTarget);
-
-        startTransition(async () => {
-            const result = await createQuizAction(formData);
-
-            if ('error' in result && result.error) {
-                toast({
-                    variant: 'destructive',
-                    title: 'Quiz Creation Failed',
-                    description: result.error,
-                });
-            } else if ('quizId' in result && result.quizId) {
-                router.push(`/quiz/${result.quizId}`);
-            }
-        });
-    };
-
     return (
         <Card className="w-full max-w-lg mx-auto">
             <CardHeader>
@@ -59,7 +35,7 @@ export function FileUploadForm() {
                 <CardDescription>Upload a document and we'll generate a quiz for you.</CardDescription>
             </CardHeader>
             <CardContent>
-                <form onSubmit={handleSubmit} className="space-y-4">
+                <form action={createQuizAction} className="space-y-4">
                     <div className="space-y-2">
                         <Label htmlFor="file-upload">Study Document</Label>
                         <Input 
@@ -72,7 +48,7 @@ export function FileUploadForm() {
                         />
                         <p className="text-sm text-muted-foreground">Supported formats: .pptx, .docx, .xlsx, .pdf</p>
                     </div>
-                    <SubmitButton isPending={isPending} />
+                    <SubmitButton />
                 </form>
             </CardContent>
         </Card>
