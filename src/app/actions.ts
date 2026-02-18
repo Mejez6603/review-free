@@ -4,14 +4,14 @@ import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
 import { saveQuiz } from '@/lib/quiz-store';
 
 export type FormState = {
-  status: 'idle' | 'success' | 'error';
+  status: 'success' | 'error';
   message: string;
   quizId?: string;
 };
 
-// This action returns a state object and does not redirect itself.
+// This action is designed to be called from a client-side handler.
+// It takes FormData and returns a state object.
 export async function createQuizAction(
-  previousState: FormState,
   formData: FormData
 ): Promise<FormState> {
   const file = formData.get('file') as File;
