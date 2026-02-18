@@ -31,3 +31,18 @@ export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt'>): Promis
     // For this demo, we'll just let it live in memory until the server restarts.
     return quiz;
 }
+
+export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'createdAt' | 'createdAt'>): Promise<Quiz | undefined> {
+    const existingQuiz = await getQuiz(id);
+    if (!existingQuiz) {
+        return undefined;
+    }
+    const updatedQuiz: Quiz = {
+        ...existingQuiz,
+        ...quizData,
+        id: existingQuiz.id,
+        createdAt: existingQuiz.createdAt,
+    };
+    quizStore.set(id, updatedQuiz);
+    return updatedQuiz;
+}

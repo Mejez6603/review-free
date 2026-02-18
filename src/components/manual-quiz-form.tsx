@@ -9,11 +9,12 @@ import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { PlusCircle, Trash2, Loader2 } from 'lucide-react';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
-import { createManualQuizAction } from '@/app/actions';
+import { createManualQuizAction, updateManualQuizAction } from '@/app/actions';
 import { useRouter } from 'next/navigation';
 import { useToast } from '@/hooks/use-toast';
 import { useState, useEffect } from 'react';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage, FormDescription } from '@/components/ui/form';
+import type { Quiz } from '@/lib/types';
 
 const multipleChoiceQuestionSchema = z.object({
   question: z.string().min(1, 'Question is required.'),
@@ -39,14 +40,23 @@ type QuizFormValues = z.infer<typeof quizSchema>;
 
 const LOCAL_STORAGE_KEY = 'manualQuizFormData';
 
-export function ManualQuizForm() {
+type ManualQuizFormProps = {
+  initialData?: Quiz;
+};
+
+export function ManualQuizForm({ initialData }: ManualQuizFormProps) {
   const router = useRouter();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const isEditMode = !!initialData;
   
   const form = useForm<QuizFormValues>({
     resolver: zodResolver(quizSchema),
-    defaultValues: {
+    defaultValues: isEditMode ? {
+      title: initialData.title,
+      multipleChoiceQuestions: initialData.multipleChoiceQuestions,
+      trueFalseQuestions: initialData.trueFalseQuestions,
+    } : {
       title: '',
       multipleChoiceQuestions: [],
       trueFalseQuestions: [],
@@ -67,37 +77,44 @@ export function ManualQuizForm() {
 
   // Load from localStorage on initial render
   useEffect(() => {
-    const savedDataString = localStorage.getItem(LOCAL_STORAGE_KEY);
-    if (savedDataString) {
-        try {
-            const savedData = JSON.parse(savedDataString);
-            reset(savedData);
-        } catch (e) {
-            console.error("Failed to parse saved form data", e);
-            localStorage.removeItem(LOCAL_STORAGE_KEY);
+    if (!isEditMode) {
+        const savedDataString = localStorage.getItem(LOCAL_STORAGE_KEY);
+        if (savedDataString) {
+            try {
+                const savedData = JSON.parse(savedDataString);
+                reset(savedData);
+            } catch (e) {
+                console.error("Failed to parse saved form data", e);
+                localStorage.removeItem(LOCAL_STORAGE_KEY);
+            }
         }
     }
-  }, [reset]);
+  }, [reset, isEditMode]);
 
   // Watch for form changes and save to localStorage
   const watchedData = watch();
   useEffect(() => {
-    if (!formState.isSubmitting) {
+    if (!formState.isSubmitting && !isEditMode) {
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(watchedData));
     }
-  }, [watchedData, formState.isSubmitting]);
+  }, [watchedData, formState.isSubmitting, isEditMode]);
 
 
   const onSubmit = async (data: QuizFormValues) => {
     setIsSubmitting(true);
     try {
-      const result = await createManualQuizAction(data);
+      const result = isEditMode && initialData
+        ? await updateManualQuizAction(initialData.id, data)
+        : await createManualQuizAction(data);
+
       if (result.status === 'success' && result.quizId) {
         toast({
           title: "Success!",
-          description: "Your quiz has been created.",
+          description: isEditMode ? "Your quiz has been updated." : "Your quiz has been created.",
         });
-        localStorage.removeItem(LOCAL_STORAGE_KEY);
+        if (!isEditMode) {
+            localStorage.removeItem(LOCAL_STORAGE_KEY);
+        }
         router.push(`/quiz/${result.quizId}`);
       } else {
         toast({
@@ -280,7 +297,7 @@ export function ManualQuizForm() {
         <div className="flex justify-end">
           <Button type="submit" size="lg" disabled={isSubmitting}>
             {isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-            Create Quiz
+            {isEditMode ? 'Update Quiz' : 'Create Quiz'}
           </Button>
         </div>
       </form>

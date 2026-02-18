@@ -1,7 +1,7 @@
 'use server';
 
 import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
-import { saveQuiz } from '@/lib/quiz-store';
+import { saveQuiz, updateQuiz } from '@/lib/quiz-store';
 import { z } from 'zod';
 
 export type FormState = {
@@ -81,6 +81,12 @@ export async function createManualQuizAction(
 ): Promise<FormState> {
     try {
         const validatedData = manualQuizSchema.parse(data);
+        if (validatedData.multipleChoiceQuestions.length === 0 && validatedData.trueFalseQuestions.length === 0) {
+            return {
+                status: 'error',
+                message: 'A quiz must have at least one question.',
+            };
+        }
         const newQuiz = await saveQuiz({
             title: validatedData.title,
             multipleChoiceQuestions: validatedData.multipleChoiceQuestions,
@@ -102,6 +108,50 @@ export async function createManualQuizAction(
             };
         }
         const errorMessage = error instanceof Error ? error.message : 'An unknown error occurred while creating the quiz.';
+        return {
+            status: 'error',
+            message: errorMessage,
+        };
+    }
+}
+
+export async function updateManualQuizAction(
+  quizId: string,
+  data: z.infer<typeof manualQuizSchema>
+): Promise<FormState> {
+    try {
+        const validatedData = manualQuizSchema.parse(data);
+         if (validatedData.multipleChoiceQuestions.length === 0 && validatedData.trueFalseQuestions.length === 0) {
+            return {
+                status: 'error',
+                message: 'A quiz must have at least one question.',
+            };
+        }
+        const updatedQuiz = await updateQuiz(quizId, {
+            title: validatedData.title,
+            multipleChoiceQuestions: validatedData.multipleChoiceQuestions,
+            trueFalseQuestions: validatedData.trueFalseQuestions,
+        });
+
+        if (!updatedQuiz) {
+            return { status: 'error', message: 'Quiz not found.' };
+        }
+
+        return {
+            status: 'success',
+            message: 'Quiz updated successfully!',
+            quizId: updatedQuiz.id,
+        };
+
+    } catch (error) {
+        console.error('Error in updateManualQuizAction:', error);
+        if (error instanceof z.ZodError) {
+            return {
+                status: 'error',
+                message: error.errors.map(e => `${e.path.join('.')}: ${e.message}`).join(', '),
+            };
+        }
+        const errorMessage = error instanceof Error ? error.message : 'An unknown error occurred while updating the quiz.';
         return {
             status: 'error',
             message: errorMessage,

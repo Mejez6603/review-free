@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { getAllQuizzes } from '@/lib/quiz-store';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ListChecks } from 'lucide-react';
+import { ListChecks, Pencil, Eye } from 'lucide-react';
 import { formatDistanceToNow } from 'date-fns';
 
 export default async function QuizzesPage() {
@@ -45,10 +45,17 @@ export default async function QuizzesPage() {
                                     {quiz.trueFalseQuestions.length} True/False
                                 </p>
                             </CardContent>
-                            <CardFooter>
-                                <Button asChild className="w-full">
+                            <CardFooter className="grid grid-cols-2 gap-2">
+                                <Button asChild variant="outline">
+                                    <Link href={`/quiz/${quiz.id}/edit`}>
+                                        <Pencil className="mr-2 h-4 w-4" />
+                                        Edit
+                                    </Link>
+                                </Button>
+                                <Button asChild>
                                     <Link href={`/quiz/${quiz.id}`}>
-                                        Start Quiz
+                                        <Eye className="mr-2 h-4 w-4" />
+                                        View Quiz
                                     </Link>
                                 </Button>
                             </CardFooter>
