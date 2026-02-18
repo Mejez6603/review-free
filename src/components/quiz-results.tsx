@@ -32,6 +32,12 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
     const [isLoaded, setIsLoaded] = useState(false);
 
     useEffect(() => {
+        // This check prevents the effect from re-running if results are already loaded,
+        // which was causing a redirect because the localStorage data had been cleared.
+        if (isLoaded) {
+            return;
+        }
+
         const answersStr = localStorage.getItem(`quiz_answers_${quizId}`);
         const questionsStr = localStorage.getItem(`quiz_questions_${quizId}`);
         const username = localStorage.getItem(`quiz_username_${quizId}`);
@@ -86,7 +92,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
             // If no results, maybe user refreshed. Redirect to quiz start.
             router.replace(`/quiz/${quizId}`);
         }
-    }, [quizId, router]);
+    }, [quizId, router, isLoaded]);
 
     const handleShare = () => {
         const url = `${window.location.origin}/quiz/${quizId}`;
