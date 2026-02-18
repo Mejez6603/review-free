@@ -80,16 +80,6 @@ export const NewAnimatedShapes = () => {
           </g>
         </g>
 
-        {/* Teal Rounded Triangle */}
-        <g>
-          <path d="M 40 160 C 30 160 30 160 30 150 L 80 50 C 85 40 95 40 100 50 L 150 150 C 150 160 150 160 140 160 Z" fill="#49AEA9" />
-          <g className="face-group-new">
-            <BlinkingEye cx={75} cy={120} r={5} color="white" />
-            <BlinkingEye cx={105} cy={120} r={5} color="white" />
-            <Smile x={83} y={135} w={14} h={7} color="white" />
-          </g>
-        </g>
-        
         {/* Green Square */}
         <g>
           <rect x="130" y="100" width="90" height="90" rx="10" fill="#AAD03A" />
@@ -100,6 +90,16 @@ export const NewAnimatedShapes = () => {
           </g>
         </g>
 
+        {/* Teal Rounded Triangle */}
+        <g>
+          <path d="M 40 160 C 30 160 30 160 30 150 L 80 50 C 85 40 95 40 100 50 L 150 150 C 150 160 150 160 140 160 Z" fill="#49AEA9" />
+          <g className="face-group-new">
+            <BlinkingEye cx={75} cy={120} r={5} color="white" />
+            <BlinkingEye cx={105} cy={120} r={5} color="white" />
+            <Smile x={83} y={135} w={14} h={7} color="white" />
+          </g>
+        </g>
+        
         {/* Yellow Rectangle */}
         <g>
           <rect x="50" y="170" width="160" height="50" rx="25" fill="#FDC24A" />
