@@ -1,13 +1,12 @@
 'use client';
 
-import { createQuizAction, type CreateQuizActionState } from '@/app/actions';
+import { createQuizAction } from '@/app/actions';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
-import { useEffect, useRef, useState, useTransition } from 'react';
-import { useRouter } from 'next/navigation';
+import { useTransition } from 'react';
 import { useToast } from '@/hooks/use-toast';
 
 function SubmitButton({ isPending }: { isPending: boolean }) {
@@ -28,38 +27,24 @@ function SubmitButton({ isPending }: { isPending: boolean }) {
     );
 }
 
-const initialState: CreateQuizActionState = {
-    status: 'idle',
-    message: '',
-};
-
 export function FileUploadForm() {
-    const formRef = useRef<HTMLFormElement>(null);
-    const router = useRouter();
     const { toast } = useToast();
-    const [state, setState] = useState<CreateQuizActionState>(initialState);
     const [isPending, startTransition] = useTransition();
 
-    useEffect(() => {
-        if (state.status === 'success' && state.quizId) {
-            router.push(`/quiz/${state.quizId}`);
-        } else if (state.status === 'error') {
-            toast({
-                variant: 'destructive',
-                title: 'Quiz Creation Failed',
-                description: state.message,
-            });
-        }
-    }, [state, router, toast]);
-
-    const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
-        event.preventDefault();
-        const formData = new FormData(event.currentTarget);
+    // The form's `action` prop will call the server action directly.
+    // `startTransition` is used to track the pending state.
+    // Errors thrown by the server action will be caught here.
+    const formAction = async (formData: FormData) => {
         startTransition(async () => {
-            const result = await createQuizAction(state, formData);
-            setState(result);
-            if (result.status === 'success' && result.quizId) {
-                formRef.current?.reset();
+            try {
+                await createQuizAction(formData);
+                // A successful action will redirect on the server, so we won't reach here.
+            } catch (error) {
+                toast({
+                    variant: 'destructive',
+                    title: 'Quiz Creation Failed',
+                    description: error instanceof Error ? error.message : 'An unknown error occurred.',
+                });
             }
         });
     };
@@ -71,7 +56,7 @@ export function FileUploadForm() {
                 <CardDescription>Upload a document and we'll generate a quiz for you.</CardDescription>
             </CardHeader>
             <CardContent>
-                <form onSubmit={handleSubmit} ref={formRef} className="space-y-4">
+                <form action={formAction} className="space-y-4">
                     <div className="space-y-2">
                         <Label htmlFor="file-upload">Study Document</Label>
                         <Input 
