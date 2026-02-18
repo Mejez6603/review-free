@@ -1,14 +1,2 @@
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /quizzes/{quizId} {
-      // Allow anyone to read any quiz.
-      allow read: if true;
-      
-      // Allow anyone to create, update, or delete quizzes.
-      // WARNING: For a production app, you should lock this down.
-      // For example, you might only allow authenticated users to write.
-      allow write: if true; 
-    }
-  }
-}
+// This file is no longer used. A local JSON file is being used for storage instead.
+// Note: This local storage approach will not work when deployed to a read-only filesystem like Vercel.
