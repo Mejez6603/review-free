@@ -33,9 +33,10 @@ const BlinkingEye = ({ cx, cy, r = 5, color = "white" }: { cx: number; cy: numbe
   return <circle cx={cx} cy={cy} r={r} fill={color} />;
 };
 
-const Smile = ({ x, y, color = "white" }: { x: number; y: number; color?: string; }) => (
-  <path d={`M ${x} ${y} q 8 8 16 0`} stroke={color} strokeWidth="2.5" fill="none" />
+const Smile = ({ x, y, w = 16, h = 8, color = "white" }: { x: number; y: number; w?: number; h?:number; color?: string; }) => (
+  <path d={`M ${x} ${y} q ${w/2} ${h} ${w} 0`} stroke={color} strokeWidth="2.5" fill="none" />
 );
+
 
 export const NewAnimatedShapes = () => {
   useEffect(() => {
@@ -68,44 +69,34 @@ export const NewAnimatedShapes = () => {
 
   return (
     <div className="w-full max-w-sm">
-        <svg viewBox="0 0 280 250" className="w-full h-full">
-            {/* Blue Rectangle */}
+        <svg viewBox="0 0 280 220" className="w-full h-full">
+            {/* Green Hexagon (bottom layer) */}
             <g>
-                <rect x="30" y="20" width="90" height="210" rx="15" fill="#4FC3F7" />
+                <path d="M180 95 L230 65 L280 95 L280 155 L230 185 L180 155 Z" fill="#8BC34A" />
                 <g className="face-group-new">
-                    <BlinkingEye cx={60} cy={50} r={6} color="white" />
-                    <BlinkingEye cx={90} cy={50} r={6} color="white" />
-                    <Smile x={67} y={65} color="white" />
+                    <BlinkingEye cx={215} cy={120} r={7} color="black" />
+                    <BlinkingEye cx={245} cy={120} r={7} color="black" />
+                    <Smile x={222} y={133} color="black" />
                 </g>
             </g>
 
-            {/* Pink Rhombus */}
+            {/* Pink Rhombus (middle layer) */}
             <g>
                 <path d="M160 50 L220 110 L160 170 L100 110 Z" fill="#F06292" />
                 <g className="face-group-new">
-                    <BlinkingEye cx={145} cy={105} r={5} color="white" />
-                    <BlinkingEye cx={175} cy={105} r={5} color="white" />
+                    <BlinkingEye cx={145} cy={105} r={7} color="white" />
+                    <BlinkingEye cx={175} cy={105} r={7} color="white" />
                     <Smile x={152} y={118} color="white" />
                 </g>
             </g>
 
-            {/* Green Hexagon */}
+            {/* Blue Rectangle (top layer) */}
             <g>
-                <path d="M180 95 L230 65 L280 95 L280 155 L230 185 L180 155 Z" fill="#81C784" />
+                <rect x="10" y="10" width="160" height="200" rx="20" fill="#4FC3F7" />
                 <g className="face-group-new">
-                    <BlinkingEye cx={215} cy={120} r={5} color="black" />
-                    <BlinkingEye cx={245} cy={120} r={5} color="black" />
-                    <Smile x={222} y={133} color="black" />
-                </g>
-            </g>
-            
-            {/* Yellow Capsule */}
-            <g>
-                <rect x="70" y="190" width="150" height="50" rx="25" fill="#FFD54F" />
-                 <g className="face-group-new">
-                    <BlinkingEye cx={130} cy={215} r={5} color="black" />
-                    <BlinkingEye cx={160} cy={215} r={5} color="black" />
-                    <Smile x={137} y={225} color="black" />
+                    <BlinkingEye cx={70} cy={80} r={10} color="white" />
+                    <BlinkingEye cx={110} cy={80} r={10} color="white" />
+                    <Smile x={78} y={105} w={24} h={12} color="white" />
                 </g>
             </g>
         </svg>
