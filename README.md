@@ -1,5 +1,92 @@
-# Firebase Studio
+# Review Free
 
-This is a NextJS starter in Firebase Studio.
+## Overview
 
-To get started, take a look at src/app/page.tsx.
+Review Free is a web application that allows users to generate quizzes from uploaded files. It's built with Next.js and uses AI to automatically create questions.
+
+## Features
+
+- **File Upload**: Upload files in various formats (pptx, docx, excel, pdf).
+- **AI-Powered Quiz Generation**: Automatically creates multiple-choice and true/false questions from the uploaded content.
+- **Manual Quiz Creation**: Build your quiz question by question, with full control over the content.
+- **Interactive Quiz Taking**: A user-friendly interface for taking quizzes.
+- **Score Tracking**: Get immediate feedback on your answers and track your scores.
+- **Review Mode**: Review your answers and see the correct solutions.
+- **Quiz Sharing**: Share quizzes with others via a link.
+- **Temporary Storage**: Quizzes are available for one week and then automatically deleted.
+
+## Technologies Used
+
+- [Next.js](https://nextjs.org/) - React framework for building server-side rendered and static web applications.
+- [Genkit](https://firebase.google.com/docs/genkit) - Open-source framework to build AI-powered features.
+- [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible UI components.
+- [Tailwind CSS](https://tailwindcss.com/) - A utility-first CSS framework.
+- [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript.
+
+## Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repo
+   ```sh
+   git clone https://github.com/your_username_/Project-Name.git
+   ```
+2. Install NPM packages
+   ```sh
+   npm install
+   ```
+3. Run the development server
+    ```sh
+    npm run dev
+    ```
+
+## Usage
+
+You can start by creating a quiz in one of two ways:
+1.  **AI-Generated Quiz**: Upload a file, and the app will automatically generate a quiz for you.
+2.  **Manual Quiz**: Create a quiz from scratch, adding your own questions and answers.
+
+## Project Structure
+
+```
+.
+├── public/
+├── src/
+│   ├── app/
+│   │   ├── (pages)
+│   ├── components/
+│   │   ├── ui/
+│   ├── lib/
+│   └── ai/
+├── package.json
+└── next.config.ts
+```
+
+## Changelog
+
+All notable changes to this project will be documented in this file.
+
+## Troubleshooting
+
+If you encounter any issues, please check the browser's developer console for errors or open an issue on GitHub.
+
+## Acknowledgments
+
+- Hat tip to anyone whose code was used
+- Inspiration
+- Nooby
+- DT
+- Firelink
+- SBBC PC
+- To my dog and cat
+
+## License
+
+Distributed under the MIT License. See `LICENSE` for more information.

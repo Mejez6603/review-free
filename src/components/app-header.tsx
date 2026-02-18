@@ -1,50 +1,69 @@
 'use client';
 
 import Link from 'next/link';
-import { BookOpenText, Moon, Sun, Volume2, VolumeX } from 'lucide-react';
+import { BookOpenText, Moon, Sun, Volume1, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useEffect, useRef, useState } from 'react';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { Slider } from '@/components/ui/slider';
+
 
 export function AppHeader() {
   const [theme, setTheme] = useState('light');
-  const [isMuted, setIsMuted] = useState(false);
+  const [volume, setVolume] = useState(0.25);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
+  // Effect to initialize and clean up the audio element
   useEffect(() => {
-    // Set initial theme to light
     document.documentElement.classList.remove('dark');
     setTheme('light');
 
-    // Initialize audio but don't play it yet
     if (typeof window !== 'undefined' && !audioRef.current) {
       audioRef.current = new Audio('/music/000001.mp3');
       audioRef.current.loop = true;
     }
+    
+    const audio = audioRef.current;
+    if(!audio) return;
 
     const playAudioOnFirstInteraction = () => {
-      if (audioRef.current && audioRef.current.paused) {
-        audioRef.current.play().catch((error) => {
+      if (audio.paused) {
+        audio.volume = 0;
+        audio.play().catch((error) => {
           console.error('Audio play on interaction failed:', error);
         });
+
+        const initialTargetVolume = 0.25; 
+        const fadeAudioIn = setInterval(() => {
+          if (audio.volume < initialTargetVolume - 0.02) {
+            audio.volume = parseFloat((audio.volume + 0.02).toFixed(2));
+          } else {
+            audio.volume = initialTargetVolume;
+            setVolume(initialTargetVolume); // Sync state with initial play volume
+            clearInterval(fadeAudioIn);
+          }
+        }, 80);
       }
-      // Remove the listener so it only runs once
       window.removeEventListener('click', playAudioOnFirstInteraction);
       window.removeEventListener('keydown', playAudioOnFirstInteraction);
     };
 
-    // Add listeners for the first user interaction
     window.addEventListener('click', playAudioOnFirstInteraction);
     window.addEventListener('keydown', playAudioOnFirstInteraction);
 
     return () => {
-      if (audioRef.current) {
-        audioRef.current.pause();
-        audioRef.current = null;
-      }
+      if(audio) audio.pause();
       window.removeEventListener('click', playAudioOnFirstInteraction);
       window.removeEventListener('keydown', playAudioOnFirstInteraction);
     };
   }, []);
+
+  // Separate effect to sync React state with audio element volume
+  useEffect(() => {
+    if(audioRef.current) {
+      audioRef.current.volume = volume;
+    }
+  }, [volume]);
 
   const toggleTheme = () => {
     setTheme((prevTheme) => {
@@ -58,18 +77,14 @@ export function AppHeader() {
     });
   };
 
-  const toggleMute = () => {
-    if (audioRef.current) {
-      const newMutedState = !audioRef.current.muted;
-      audioRef.current.muted = newMutedState;
-      setIsMuted(newMutedState);
+  const handleVolumeChange = (value: number[]) => {
+    setVolume(value[0] / 100);
+  };
 
-      if (!newMutedState && audioRef.current.paused) {
-        audioRef.current.play().catch((error) => {
-          console.error('Failed to play audio on unmute:', error);
-        });
-      }
-    }
+  const VolumeIcon = () => {
+    if (volume === 0) return <VolumeX className="h-5 w-5" />;
+    if (volume > 0 && volume <= 0.5) return <Volume1 className="h-5 w-5" />;
+    return <Volume2 className="h-5 w-5" />;
   };
 
   return (
@@ -92,14 +107,22 @@ export function AppHeader() {
                 <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
                 <span className="sr-only">Toggle theme</span>
             </Button>
-            <Button variant="ghost" size="icon" onClick={toggleMute}>
-                {isMuted ? (
-                    <VolumeX className="h-5 w-5" />
-                ) : (
-                    <Volume2 className="h-5 w-5" />
-                )}
-                <span className="sr-only">Toggle music</span>
-            </Button>
+            <Popover>
+                <PopoverTrigger asChild>
+                    <Button variant="ghost" size="icon">
+                        <VolumeIcon />
+                        <span className="sr-only">Adjust volume</span>
+                    </Button>
+                </PopoverTrigger>
+                <PopoverContent className="w-48 p-2">
+                    <Slider
+                        value={[volume * 100]}
+                        max={100}
+                        step={1}
+                        onValueChange={handleVolumeChange}
+                     />
+                </PopoverContent>
+            </Popover>
         </div>
       </div>
     </header>
