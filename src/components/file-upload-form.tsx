@@ -8,6 +8,7 @@ import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
 import { useTransition } from 'react';
 import { useToast } from '@/hooks/use-toast';
+import { useRouter } from 'next/navigation';
 
 function SubmitButton({ isPending }: { isPending: boolean }) {
     return (
@@ -28,23 +29,22 @@ function SubmitButton({ isPending }: { isPending: boolean }) {
 }
 
 export function FileUploadForm() {
+    const router = useRouter();
     const { toast } = useToast();
     const [isPending, startTransition] = useTransition();
 
-    // The form's `action` prop will call the server action directly.
-    // `startTransition` is used to track the pending state.
-    // Errors thrown by the server action will be caught here.
     const formAction = async (formData: FormData) => {
         startTransition(async () => {
-            try {
-                await createQuizAction(formData);
-                // A successful action will redirect on the server, so we won't reach here.
-            } catch (error) {
+            const result = await createQuizAction(formData);
+
+            if ('error' in result && result.error) {
                 toast({
                     variant: 'destructive',
                     title: 'Quiz Creation Failed',
-                    description: error instanceof Error ? error.message : 'An unknown error occurred.',
+                    description: result.error,
                 });
+            } else if ('quizId' in result && result.quizId) {
+                router.push(`/quiz/${result.quizId}`);
             }
         });
     };
