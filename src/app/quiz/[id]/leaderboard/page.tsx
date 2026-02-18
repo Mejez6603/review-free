@@ -29,11 +29,13 @@ export default async function LeaderboardPage({ params }: { params: { id: string
 
     return (
         <main className="flex-1 w-full flex items-center p-4 md:p-6 overflow-hidden">
-            <div className="grid lg:grid-cols-[1fr_auto_1fr] items-center gap-8 w-full max-w-7xl mx-auto">
-                <div className="hidden lg:flex justify-center">
-                    <NewAnimatedShapes />
+            <div className="grid lg:grid-cols-[1fr_minmax(0,1024px)_1fr] items-center gap-x-0 w-full mx-auto">
+                <div className="hidden lg:flex justify-end w-full h-full">
+                    <div className="w-[400px] h-[400px] -mr-24">
+                        <NewAnimatedShapes />
+                    </div>
                 </div>
-                <div className="w-full">
+                <div className="w-full z-10">
                     <div className="text-center mb-8">
                         <h1 className="text-4xl font-bold tracking-tight font-headline">{quiz.title}</h1>
                         <p className="text-lg text-muted-foreground mt-2">Leaderboard & Entries</p>
@@ -111,8 +113,10 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                         </Card>
                     </div>
                 </div>
-                 <div className="hidden lg:flex justify-center">
-                    <AnimatedShapes />
+                 <div className="hidden lg:flex justify-start w-full h-full">
+                    <div className="w-[400px] h-[400px] -ml-24">
+                        <AnimatedShapes />
+                    </div>
                 </div>
             </div>
         </main>

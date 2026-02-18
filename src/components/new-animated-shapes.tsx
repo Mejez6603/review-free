@@ -68,7 +68,7 @@ export const NewAnimatedShapes = () => {
   }, []);
 
   return (
-    <div className="w-full max-w-sm">
+    <div className="w-full">
       <svg viewBox="0 0 250 250" className="w-full h-full">
         {/* Purple Trapezoid */}
         <g>

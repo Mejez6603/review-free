@@ -95,7 +95,7 @@ export const AnimatedShapes = () => {
   }, []);
 
   return (
-    <div className="w-full max-w-md cursor-pointer">
+    <div className="w-full cursor-pointer">
         <svg viewBox="0 0 260 250" className="w-full h-full">
             {/* Purple Rectangle Character */}
             <g onClick={() => handleCharacterClick('purple')}>
