@@ -7,7 +7,7 @@ import { AnimatedShapes } from '@/components/animated-shapes';
 export default function Home() {
   return (
     <main className="flex-1 w-full flex items-center justify-center p-4">
-      <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl">
+      <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl mx-auto">
         <div className="hidden lg:flex justify-center">
           <AnimatedShapes />
         </div>
@@ -33,17 +33,15 @@ export default function Home() {
                       </CardContent>
                   </Card>
 
-                  <Card>
+                  <Card className="opacity-50 pointer-events-none">
                       <CardHeader>
                           <Wand2 className="h-8 w-8 mb-4 text-primary" />
                           <CardTitle>Generate with AI</CardTitle>
                           <CardDescription>Upload a document, and let our AI create a quiz for you in seconds.</CardDescription>
                       </CardHeader>
                       <CardContent>
-                          <Button asChild>
-                            <Link href="/quiz/new/ai">
-                                Generate Quiz <ArrowRight className="ml-2" />
-                            </Link>
+                          <Button disabled>
+                              Generate Quiz <ArrowRight className="ml-2" />
                           </Button>
                       </CardContent>
                   </Card>
