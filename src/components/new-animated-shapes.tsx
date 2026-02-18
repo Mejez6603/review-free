@@ -72,7 +72,7 @@ export const NewAnimatedShapes = () => {
       <svg viewBox="0 0 250 250" className="w-full h-full">
         {/* Purple Trapezoid */}
         <g>
-          <path d="M110 30 L220 30 L250 130 L80 130 Z" fill="#7B4369" />
+          <path d="M110 30 L220 30 L250 130 L80 130 Z" fill="#A855F7" />
           <g className="face-group-new">
             <BlinkingEye cx={150} cy={75} r={6} color="white" />
             <BlinkingEye cx={180} cy={75} r={6} color="white" />
@@ -82,7 +82,7 @@ export const NewAnimatedShapes = () => {
 
         {/* Green Square */}
         <g>
-          <rect x="130" y="100" width="90" height="90" rx="10" fill="#AAD03A" />
+          <rect x="130" y="100" width="90" height="90" rx="10" fill="#84CC16" />
           <g className="face-group-new">
             <BlinkingEye cx={160} cy={145} r={5} color="black" />
             <BlinkingEye cx={190} cy={145} r={5} color="black" />
@@ -92,7 +92,7 @@ export const NewAnimatedShapes = () => {
 
         {/* Teal Rounded Triangle */}
         <g>
-          <path d="M 40 160 C 30 160 30 160 30 150 L 80 50 C 85 40 95 40 100 50 L 150 150 C 150 160 150 160 140 160 Z" fill="#49AEA9" />
+          <path d="M 40 160 C 30 160 30 160 30 150 L 80 50 C 85 40 95 40 100 50 L 150 150 C 150 160 150 160 140 160 Z" fill="#2DD4BF" />
           <g className="face-group-new">
             <BlinkingEye cx={75} cy={120} r={5} color="white" />
             <BlinkingEye cx={105} cy={120} r={5} color="white" />
@@ -102,7 +102,7 @@ export const NewAnimatedShapes = () => {
         
         {/* Yellow Rectangle */}
         <g>
-          <rect x="50" y="170" width="160" height="50" rx="25" fill="#FDC24A" />
+          <rect x="50" y="170" width="160" height="50" rx="25" fill="#FACC15" />
           <g className="face-group-new">
             <BlinkingEye cx={110} cy={195} r={5} color="black" />
             <BlinkingEye cx={140} cy={195} r={5} color="black" />

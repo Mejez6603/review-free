@@ -31,7 +31,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
         <main className="flex-1 w-full flex items-center p-4 md:p-6 overflow-hidden">
             <div className="grid lg:grid-cols-[1fr_minmax(0,1024px)_1fr] items-center gap-x-0 w-full mx-auto">
                 <div className="hidden lg:flex justify-end w-full h-full">
-                    <div className="w-[600px] h-[600px] -mr-24">
+                    <div className="w-[600px] h-[600px] -mr-32">
                         <NewAnimatedShapes />
                     </div>
                 </div>
@@ -114,7 +114,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                     </div>
                 </div>
                  <div className="hidden lg:flex justify-start w-full h-full">
-                    <div className="w-[500px] h-[500px] -ml-40">
+                    <div className="w-[500px] h-[500px] -ml-32">
                         <AnimatedShapes />
                     </div>
                 </div>
