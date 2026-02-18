@@ -13,7 +13,7 @@ import { createManualQuizAction } from '@/app/actions';
 import { useRouter } from 'next/navigation';
 import { useToast } from '@/hooks/use-toast';
 import { useState, useEffect } from 'react';
-import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage, FormDescription } from '@/components/ui/form';
 
 const multipleChoiceQuestionSchema = z.object({
   question: z.string().min(1, 'Question is required.'),
@@ -32,6 +32,7 @@ const quizSchema = z.object({
   trueFalseQuestions: z.array(trueFalseQuestionSchema),
 }).refine(data => data.multipleChoiceQuestions.length > 0 || data.trueFalseQuestions.length > 0, {
     message: 'A quiz must have at least one question.',
+    path: ['root'],
 });
 
 type QuizFormValues = z.infer<typeof quizSchema>;
@@ -165,9 +166,10 @@ export function ManualQuizForm() {
                             name={`multipleChoiceQuestions.${index}.correctAnswerIndex`}
                             render={({ field }) => (
                                 <FormItem>
-                                    <FormLabel>Options (select the correct one)</FormLabel>
+                                    <FormLabel>Options/Choices (select the correct one)</FormLabel>
+                                    <FormDescription>Add at least two choices and select the correct answer.</FormDescription>
                                      <FormControl>
-                                        <RadioGroup onValueChange={value => field.onChange(parseInt(value))} defaultValue={String(field.value)} className="space-y-2">
+                                        <RadioGroup onValueChange={value => field.onChange(parseInt(value))} defaultValue={String(field.value)} className="space-y-2 pt-2">
                                             {watch(`multipleChoiceQuestions.${index}.options`, []).map((_, optionIndex) => (
                                                 <div key={optionIndex} className="flex items-center gap-2">
                                                     <RadioGroupItem value={String(optionIndex)} id={`mc-${index}-option-${optionIndex}`} />
@@ -189,6 +191,7 @@ export function ManualQuizForm() {
                                 </FormItem>
                             )}
                         />
+                        {formState.errors.multipleChoiceQuestions?.[index]?.options?.message && <p className="text-sm font-medium text-destructive">{formState.errors.multipleChoiceQuestions?.[index]?.options?.message}</p>}
                          <div className="flex gap-2">
                             <Button type="button" variant="outline" size="sm" onClick={() => {
                                  const options = getValues(`multipleChoiceQuestions.${index}.options`) || [];
