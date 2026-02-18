@@ -94,7 +94,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                                             </TableRow>
                                         </TableHeader>
                                         <TableBody>
-                                            {quiz.entries.length > 0 ? [...quiz.entries].sort((a,b) => b.completedAt - a.completedAt).map((entry) => (
+                                            {quiz.entries.length > 0 ? [...quiz.entries].sort((a,b) => b.completedAt.getTime() - a.completedAt.getTime()).map((entry) => (
                                                 <TableRow key={entry.id}>
                                                     <TableCell>{entry.username}</TableCell>
                                                     <TableCell>{formatDistanceToNow(entry.completedAt, { addSuffix: true })}</TableCell>

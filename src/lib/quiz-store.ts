@@ -14,13 +14,33 @@ export async function getQuiz(id: string): Promise<Quiz | undefined> {
 
     if (docSnap.exists()) {
         const data = docSnap.data();
+        
+        const createdAtRaw = data.createdAt;
+        const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
+
         const entriesCollection = collection(docRef, 'entries');
         const entriesSnap = await getDocs(entriesCollection);
-        const entries = entriesSnap.docs.map(entryDoc => ({ id: entryDoc.id, ...entryDoc.data() } as QuizEntry));
+        const entries = entriesSnap.docs.map(entryDoc => {
+            const entryData = entryDoc.data();
+            const completedAtRaw = entryData.completedAt;
+            const completedAt = completedAtRaw?.toDate ? completedAtRaw.toDate() : new Date(completedAtRaw || 0);
+
+            return { 
+                id: entryDoc.id,
+                username: entryData.username || 'Anonymous',
+                score: entryData.score ?? 0,
+                totalQuestions: entryData.totalQuestions ?? 0,
+                timeTakenMs: entryData.timeTakenMs ?? 0,
+                completedAt: completedAt,
+             } as QuizEntry
+        });
         
         return { 
             id: docSnap.id, 
-            ...data,
+            title: data.title || 'Untitled Quiz',
+            multipleChoiceQuestions: data.multipleChoiceQuestions || [],
+            trueFalseQuestions: data.trueFalseQuestions || [],
+            createdAt: createdAt,
             entries
         } as Quiz;
     } else {
@@ -33,8 +53,19 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
     const snapshot = await getDocs(q);
     const quizzes: Quiz[] = [];
     for (const doc of snapshot.docs) {
+        const data = doc.data();
+        const createdAtRaw = data.createdAt;
+        const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
+
         // We are not fetching entries for the list view to save reads.
-        quizzes.push({ id: doc.id, ...doc.data(), entries: [] } as Quiz);
+        quizzes.push({ 
+            id: doc.id,
+            title: data.title || 'Untitled Quiz',
+            multipleChoiceQuestions: data.multipleChoiceQuestions || [],
+            trueFalseQuestions: data.trueFalseQuestions || [],
+            createdAt: createdAt,
+            entries: [] 
+        } as Quiz);
     }
     return quizzes;
 }
@@ -42,7 +73,7 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
 export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz> {
     const newQuizData = {
         ...quizData,
-        createdAt: Date.now(),
+        createdAt: new Date(),
     };
     const docRef = await addDoc(quizzesCollection, newQuizData);
     return {
@@ -63,14 +94,16 @@ export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'create
     // We only update the core quiz data, not entries or createdAt.
     await updateDoc(docRef, quizData);
     
-    const updatedQuizData = { 
-        ...docSnap.data(),
-        ...quizData 
-    } as Omit<Quiz, 'id' | 'entries'>;
+    const data = docSnap.data();
+    const createdAtRaw = data.createdAt;
+    const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
 
     return {
-        ...updatedQuizData,
-        id,
+        id: id,
+        title: quizData.title || data.title || 'Untitled Quiz',
+        multipleChoiceQuestions: quizData.multipleChoiceQuestions || data.multipleChoiceQuestions || [],
+        trueFalseQuestions: quizData.trueFalseQuestions || data.trueFalseQuestions || [],
+        createdAt: createdAt,
         entries: [], // Not returning entries on update for efficiency
     };
 }
@@ -81,7 +114,7 @@ export async function addQuizEntry(quizId: string, entryData: Omit<QuizEntry, 'i
     
     const newEntry = {
         ...entryData,
-        completedAt: Date.now(),
+        completedAt: new Date(),
     };
 
     await addDoc(entriesCollection, newEntry);

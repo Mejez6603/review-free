@@ -6,13 +6,13 @@ export type QuizEntry = {
     score: number;
     totalQuestions: number;
     timeTakenMs: number;
-    completedAt: number;
+    completedAt: Date;
 };
 
 export type Quiz = GenerateQuizFromFileOutput & {
   id: string;
   title: string;
-  createdAt: number;
+  createdAt: Date;
   entries: QuizEntry[];
 };
 
