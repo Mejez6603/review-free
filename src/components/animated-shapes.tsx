@@ -63,18 +63,18 @@ export const AnimatedShapes = () => {
     <div className="w-full max-w-md pointer-events-none">
         <svg viewBox="0 0 250 220" className="w-full h-full">
             {/* Purple Rectangle Character (back left) */}
-            <rect x="40" y="10" width="90" height="160" fill="#6D28D9" />
+            <rect x="80" y="10" width="90" height="160" fill="#6D28D9" />
             <g>
-                <Eye cx={70} cy={60} />
-                <Eye cx={100} cy={60} />
-                <SadMouth x={77} y={90} />
+                <Eye cx={105} cy={60} />
+                <Eye cx={130} cy={60} />
+                <SadMouth x={110} y={85} />
             </g>
 
             {/* Black Rectangle Character (back right) */}
-            <rect x="115" y="90" width="85" height="90" fill="#1E293B" />
+            <rect x="150" y="50" width="80" height="160" fill="#1E293B" />
              <g>
-                <circle cx="140" cy="120" r="5" fill="white" />
-                <circle cx="165" cy="120" r="5" fill="white" />
+                <circle cx="170" cy="120" r="5" fill="white" />
+                <circle cx="195" cy="120" r="5" fill="white" />
             </g>
             
             {/* Orange Half Circle Character (in front of rectangles) */}
@@ -86,11 +86,11 @@ export const AnimatedShapes = () => {
             </g>
             
             {/* Yellow Circle Character (front right) */}
-            <circle cx="205" cy="175" r="30" fill="#D9E927" />
+            <circle cx="205" cy="190" r="35" fill="#D9E927" />
             <g>
-                <circle cx="195" cy="172" r="4" fill="black" />
-                <circle cx="215" cy="172" r="4" fill="black" />
-                <NeutralMouth x={198} y={185} />
+                <circle cx="195" cy="187" r="4" fill="black" />
+                <circle cx="215" cy="187" r="4" fill="black" />
+                <NeutralMouth x={198} y={200} />
             </g>
         </svg>
     </div>
