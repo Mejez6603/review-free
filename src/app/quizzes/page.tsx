@@ -43,9 +43,9 @@ export default async function QuizzesPage() {
                             </CardHeader>
                             <CardContent className="flex-grow">
                                 <p className="text-sm text-muted-foreground">
-                                    {quiz.multipleChoiceQuestions.length} Multiple Choice
+                                    {(quiz.multipleChoiceQuestions || []).length} Multiple Choice
                                     <br />
-                                    {quiz.trueFalseQuestions.length} True/False
+                                    {(quiz.trueFalseQuestions || []).length} True/False
                                 </p>
                             </CardContent>
                             <CardFooter className="grid grid-cols-2 gap-2">
