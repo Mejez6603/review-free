@@ -20,7 +20,11 @@ export function AppHeader({ readmeContent }: { readmeContent: string }) {
     setTheme('light');
 
     if (typeof window !== 'undefined' && !audioRef.current) {
-      audioRef.current = new Audio('/music/000001.mp3');
+      const audio = new Audio('/music/000001.mp3');
+       audio.addEventListener('error', (e) => {
+          console.error('Error loading audio file. Make sure the file exists at public/music/000001.mp3 and was pushed to your Git repository.', e);
+      });
+      audioRef.current = audio;
       audioRef.current.loop = true;
     }
     
