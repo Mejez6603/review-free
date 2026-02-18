@@ -3,12 +3,13 @@ import { initializeApp, getApps, getApp } from 'firebase/app';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyDlCuTlbirVTJBv8lhoQIsq3eG5_PFKJYs",
+  authDomain: "review-free.firebaseapp.com",
+  projectId: "review-free",
+  storageBucket: "review-free.firebasestorage.app",
+  messagingSenderId: "95633708854",
+  appId: "1:95633708854:web:8692d2d393f481e3718597",
+  measurementId: "G-70WPPX80CV"
 };
 
 // Initialize Firebase
