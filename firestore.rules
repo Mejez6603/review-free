@@ -1,2 +1,17 @@
-// This file is no longer used. A local JSON file is being used for storage instead.
-// Note: This local storage approach will not work when deployed to a read-only filesystem like Vercel.
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Allow public read access to quizzes and their entries
+    match /quizzes/{quizId} {
+      allow read: if true;
+      allow write: if true; // In production, restrict this to authenticated users
+      
+      match /entries/{entryId} {
+        allow read: if true;
+        allow write: if true; // In production, restrict this to authenticated users
+      }
+    }
+  }
+}
