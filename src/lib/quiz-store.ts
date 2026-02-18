@@ -2,9 +2,25 @@ import { db } from './firebase';
 import { collection, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, query, orderBy } from 'firebase/firestore';
 import type { Quiz, QuizEntry } from './types';
 
-// IMPORTANT: This implementation now uses Firebase Firestore.
-// You must have a Firebase project set up and the configuration
-// filled out in src/lib/firebase.ts for this to work.
+// A robust function to parse date values from Firestore
+function parseFirestoreDate(rawDate: any): Date {
+    if (!rawDate) return new Date(0); // Default to epoch if null/undefined
+    // Handle Firestore Timestamp
+    if (rawDate.toDate && typeof rawDate.toDate === 'function') {
+        return rawDate.toDate();
+    }
+    // Handle JS Date object
+    if (rawDate instanceof Date) {
+        return rawDate;
+    }
+    // Handle ISO strings or numbers
+    const parsedDate = new Date(rawDate);
+    if (!isNaN(parsedDate.getTime())) {
+        return parsedDate;
+    }
+    // Fallback for any other format
+    return new Date(0);
+}
 
 const quizzesCollection = collection(db, 'quizzes');
 
@@ -15,15 +31,13 @@ export async function getQuiz(id: string): Promise<Quiz | undefined> {
     if (docSnap.exists()) {
         const data = docSnap.data();
         
-        const createdAtRaw = data.createdAt;
-        const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
+        const createdAt = parseFirestoreDate(data.createdAt);
 
         const entriesCollection = collection(docRef, 'entries');
         const entriesSnap = await getDocs(entriesCollection);
         const entries = entriesSnap.docs.map(entryDoc => {
             const entryData = entryDoc.data();
-            const completedAtRaw = entryData.completedAt;
-            const completedAt = completedAtRaw?.toDate ? completedAtRaw.toDate() : new Date(completedAtRaw || 0);
+            const completedAt = parseFirestoreDate(entryData.completedAt);
 
             return { 
                 id: entryDoc.id,
@@ -53,19 +67,21 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
     const snapshot = await getDocs(q);
     const quizzes: Quiz[] = [];
     for (const doc of snapshot.docs) {
-        const data = doc.data();
-        const createdAtRaw = data.createdAt;
-        const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
+        try {
+            const data = doc.data();
+            const createdAt = parseFirestoreDate(data.createdAt);
 
-        // We are not fetching entries for the list view to save reads.
-        quizzes.push({ 
-            id: doc.id,
-            title: data.title || 'Untitled Quiz',
-            multipleChoiceQuestions: data.multipleChoiceQuestions || [],
-            trueFalseQuestions: data.trueFalseQuestions || [],
-            createdAt: createdAt,
-            entries: [] 
-        } as Quiz);
+            quizzes.push({ 
+                id: doc.id,
+                title: data.title || 'Untitled Quiz',
+                multipleChoiceQuestions: data.multipleChoiceQuestions || [],
+                trueFalseQuestions: data.trueFalseQuestions || [],
+                createdAt: createdAt,
+                entries: [] 
+            } as Quiz);
+        } catch (error) {
+            console.error(`[App Prototyper] Failed to process quiz document ${doc.id}. Skipping.`, error);
+        }
     }
     return quizzes;
 }
@@ -95,8 +111,7 @@ export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'create
     await updateDoc(docRef, quizData);
     
     const data = docSnap.data();
-    const createdAtRaw = data.createdAt;
-    const createdAt = createdAtRaw?.toDate ? createdAtRaw.toDate() : new Date(createdAtRaw || 0);
+    const createdAt = parseFirestoreDate(data.createdAt);
 
     return {
         id: id,

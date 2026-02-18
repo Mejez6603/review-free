@@ -33,44 +33,55 @@ export default async function QuizzesPage() {
                 </div>
             ) : (
                 <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                    {quizzes.map((quiz) => (
-                        <Card key={quiz.id} className="flex flex-col">
-                            <CardHeader>
-                                <CardTitle className="truncate">{quiz.title}</CardTitle>
-                                <CardDescription>
-                                    Created {formatDistanceToNow(quiz.createdAt, { addSuffix: true })}
-                                </CardDescription>
-                            </CardHeader>
-                            <CardContent className="flex-grow">
-                                <p className="text-sm text-muted-foreground">
-                                    {(quiz.multipleChoiceQuestions || []).length} Multiple Choice
-                                    <br />
-                                    {(quiz.trueFalseQuestions || []).length} True/False
-                                </p>
-                            </CardContent>
-                            <CardFooter className="grid grid-cols-2 gap-2">
-                                <Button asChild>
-                                    <Link href={`/quiz/${quiz.id}`}>
-                                        <Play className="mr-2 h-4 w-4" />
-                                        Take Quiz
-                                    </Link>
-                                </Button>
-                                <Button asChild variant="outline">
-                                    <Link href={`/quiz/${quiz.id}/edit`}>
-                                        <Pencil className="mr-2 h-4 w-4" />
-                                        Edit
-                                    </Link>
-                                </Button>
-                                <Button asChild variant="secondary">
-                                    <Link href={`/quiz/${quiz.id}/leaderboard`}>
-                                        <Users className="mr-2 h-4 w-4" />
-                                        Entries
-                                    </Link>
-                                </Button>
-                                <QuizCardActions quizId={quiz.id} />
-                            </CardFooter>
-                        </Card>
-                    ))}
+                    {quizzes.map((quiz) => {
+                        let createdAtText: string;
+                        try {
+                            // Defensive date formatting to prevent render crashes
+                            createdAtText = formatDistanceToNow(quiz.createdAt, { addSuffix: true });
+                        } catch (error) {
+                            console.error(`Could not format date for quiz ${quiz.id}`, error);
+                            createdAtText = "a while ago";
+                        }
+
+                        return (
+                            <Card key={quiz.id} className="flex flex-col">
+                                <CardHeader>
+                                    <CardTitle className="truncate">{quiz.title}</CardTitle>
+                                    <CardDescription>
+                                        Created {createdAtText}
+                                    </CardDescription>
+                                </CardHeader>
+                                <CardContent className="flex-grow">
+                                    <p className="text-sm text-muted-foreground">
+                                        {(quiz.multipleChoiceQuestions || []).length} Multiple Choice
+                                        <br />
+                                        {(quiz.trueFalseQuestions || []).length} True/False
+                                    </p>
+                                </CardContent>
+                                <CardFooter className="grid grid-cols-2 gap-2">
+                                    <Button asChild>
+                                        <Link href={`/quiz/${quiz.id}`}>
+                                            <Play className="mr-2 h-4 w-4" />
+                                            Take Quiz
+                                        </Link>
+                                    </Button>
+                                    <Button asChild variant="outline">
+                                        <Link href={`/quiz/${quiz.id}/edit`}>
+                                            <Pencil className="mr-2 h-4 w-4" />
+                                            Edit
+                                        </Link>
+                                    </Button>
+                                    <Button asChild variant="secondary">
+                                        <Link href={`/quiz/${quiz.id}/leaderboard`}>
+                                            <Users className="mr-2 h-4 w-4" />
+                                            Entries
+                                        </Link>
+                                    </Button>
+                                    <QuizCardActions quizId={quiz.id} />
+                                </CardFooter>
+                            </Card>
+                        );
+                    })}
                 </div>
             )}
         </main>
