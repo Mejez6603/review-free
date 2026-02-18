@@ -20,7 +20,7 @@ export function AppHeader({ readmeContent }: { readmeContent: string }) {
     setTheme('light');
 
     if (typeof window !== 'undefined' && !audioRef.current) {
-      audioRef.current = new Audio('public/music/000001.mp3');
+      audioRef.current = new Audio('/music/000001.mp3');
       audioRef.current.loop = true;
     }
     
