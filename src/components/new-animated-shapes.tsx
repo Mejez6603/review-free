@@ -69,47 +69,47 @@ export const NewAnimatedShapes = () => {
 
   return (
     <div className="w-full max-w-sm">
-        <svg viewBox="0 0 280 220" className="w-full h-full">
-            {/* Purple Trapezoid (back layer) */}
-            <g>
-                <path d="M180 95 L280 95 L260 185 L160 185 Z" fill="#7E57C2" />
-                <g className="face-group-new">
-                    <BlinkingEye cx={205} cy={135} r={7} color="white" />
-                    <BlinkingEye cx={235} cy={135} r={7} color="white" />
-                    <Smile x={212} y={150} color="white" />
-                </g>
-            </g>
+      <svg viewBox="0 0 250 250" className="w-full h-full">
+        {/* Purple Trapezoid */}
+        <g>
+          <path d="M110 30 L220 30 L250 130 L80 130 Z" fill="#7B4369" />
+          <g className="face-group-new">
+            <BlinkingEye cx={150} cy={75} r={6} color="white" />
+            <BlinkingEye cx={180} cy={75} r={6} color="white" />
+            <Smile x={158} y={90} w={14} h={7} color="white" />
+          </g>
+        </g>
 
-            {/* Green Square (middle layer) */}
-            <g>
-                <rect x="100" y="50" width="120" height="120" rx="15" fill="#8BC34A" />
-                <g className="face-group-new">
-                    <BlinkingEye cx={145} cy={105} r={7} color="black" />
-                    <BlinkingEye cx={175} cy={105} r={7} color="black" />
-                    <Smile x={152} y={118} color="black" />
-                </g>
-            </g>
-            
-            {/* Yellow Rectangle (front layer) */}
-            <g>
-                <rect x="10" y="10" width="160" height="200" rx="20" fill="#FFCA28" />
-                <g className="face-group-new">
-                    <BlinkingEye cx={70} cy={80} r={10} color="black" />
-                    <BlinkingEye cx={110} cy={80} r={10} color="black" />
-                    <Smile x={78} y={105} w={24} h={12} color="black" />
-                </g>
-            </g>
-            
-            {/* Blue Triangle (peeking from top) */}
-            <g>
-                <path d="M150 10 L200 60 L100 60 Z" fill="#4FC3F7" />
-                <g className="face-group-new">
-                    <BlinkingEye cx={140} cy={45} r={4} color="white" />
-                    <BlinkingEye cx={160} cy={45} r={4} color="white" />
-                    <Smile x={145} y={50} w={8} h={4} color="white" />
-                </g>
-            </g>
-        </svg>
+        {/* Teal Rounded Triangle */}
+        <g>
+          <path d="M 40 160 C 30 160 30 160 30 150 L 80 50 C 85 40 95 40 100 50 L 150 150 C 150 160 150 160 140 160 Z" fill="#49AEA9" />
+          <g className="face-group-new">
+            <BlinkingEye cx={75} cy={120} r={5} color="white" />
+            <BlinkingEye cx={105} cy={120} r={5} color="white" />
+            <Smile x={83} y={135} w={14} h={7} color="white" />
+          </g>
+        </g>
+        
+        {/* Green Square */}
+        <g>
+          <rect x="130" y="100" width="90" height="90" rx="10" fill="#AAD03A" />
+          <g className="face-group-new">
+            <BlinkingEye cx={160} cy={145} r={5} color="black" />
+            <BlinkingEye cx={190} cy={145} r={5} color="black" />
+            <Smile x={168} y={160} w={14} h={7} color="black" />
+          </g>
+        </g>
+
+        {/* Yellow Rectangle */}
+        <g>
+          <rect x="50" y="170" width="160" height="50" rx="25" fill="#FDC24A" />
+          <g className="face-group-new">
+            <BlinkingEye cx={110} cy={195} r={5} color="black" />
+            <BlinkingEye cx={140} cy={195} r={5} color="black" />
+            <Smile x={118} y={205} w={14} h={7} color="black" />
+          </g>
+        </g>
+      </svg>
     </div>
   );
 };

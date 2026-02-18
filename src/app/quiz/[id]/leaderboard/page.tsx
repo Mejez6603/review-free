@@ -5,6 +5,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { formatDistanceToNow } from 'date-fns';
 import { Trophy, Clock } from 'lucide-react';
 import { NewAnimatedShapes } from '@/components/new-animated-shapes';
+import { AnimatedShapes } from '@/components/animated-shapes';
 
 function formatTime(ms: number) {
   const seconds = (ms / 1000).toFixed(2);
@@ -104,7 +105,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                     </Card>
                 </div>
                  <div className="hidden lg:flex justify-center">
-                    <NewAnimatedShapes />
+                    <AnimatedShapes />
                 </div>
             </div>
         </main>
