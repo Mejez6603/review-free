@@ -3,6 +3,7 @@ import './globals.css';
 import { AppHeader } from '@/components/app-header';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
+import { AnimatedShapes } from '@/components/animated-shapes';
 
 export const metadata: Metadata = {
   title: 'Review Free',
@@ -25,6 +26,7 @@ export default function RootLayout({
         <AppHeader />
         {children}
         <Toaster />
+        <AnimatedShapes />
       </body>
     </html>
   );
