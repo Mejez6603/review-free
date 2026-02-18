@@ -1,7 +1,7 @@
 'use client';
 
 import type { Question, UserAnswers } from '@/lib/types';
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -29,14 +29,16 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
     const [score, setScore] = useState(0);
     const [questions, setQuestions] = useState<Question[]>([]);
     const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
-    const [isLoaded, setIsLoaded] = useState(false);
+    const [isLoading, setIsLoading] = useState(true);
+    const effectRan = useRef(false);
 
     useEffect(() => {
-        // This check prevents the effect from re-running if results are already loaded,
-        // which was causing a redirect because the localStorage data had been cleared.
-        if (isLoaded) {
+        // In React 18's Strict Mode, effects run twice in development.
+        // We use a ref to ensure this "process results" effect only runs once.
+        if (effectRan.current === true) {
             return;
         }
+        effectRan.current = true;
 
         const answersStr = localStorage.getItem(`quiz_answers_${quizId}`);
         const questionsStr = localStorage.getItem(`quiz_questions_${quizId}`);
@@ -86,13 +88,13 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                 console.error("Failed to parse quiz results from localStorage", error);
                 router.replace(`/quiz/${quizId}`);
             } finally {
-                setIsLoaded(true);
+                setIsLoading(false);
             }
         } else {
             // If no results, maybe user refreshed. Redirect to quiz start.
             router.replace(`/quiz/${quizId}`);
         }
-    }, [quizId, router, isLoaded]);
+    }, [quizId, router]);
 
     const handleShare = () => {
         const url = `${window.location.origin}/quiz/${quizId}`;
@@ -123,7 +125,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
         incorrect: { label: "Incorrect", color: "hsl(var(--chart-2))" },
     } satisfies ChartConfig;
 
-    if (!isLoaded) {
+    if (isLoading) {
         return <div className="flex justify-center items-center h-full"><Loader2 className="h-8 w-8 animate-spin" /></div>;
     }
 
