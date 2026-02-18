@@ -16,6 +16,7 @@ import {
   type ChartConfig,
 } from "@/components/ui/chart";
 import { PieChart, Pie, Cell } from "recharts";
+import { saveQuizEntryAction } from '@/app/actions';
 
 type QuizResultsProps = {
     quizId: string;
@@ -33,8 +34,10 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
     useEffect(() => {
         const answersStr = localStorage.getItem(`quiz_answers_${quizId}`);
         const questionsStr = localStorage.getItem(`quiz_questions_${quizId}`);
+        const username = localStorage.getItem(`quiz_username_${quizId}`);
+        const startTimeStr = localStorage.getItem(`quiz_startTime_${quizId}`);
 
-        if (answersStr && questionsStr) {
+        if (answersStr && questionsStr && username && startTimeStr) {
             try {
                 const answers = JSON.parse(answersStr);
                 const storedQuestions = JSON.parse(questionsStr);
@@ -55,6 +58,24 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                     }
                 });
                 setScore(correctCount);
+
+                const startTime = parseInt(startTimeStr, 10);
+                const timeTakenMs = Date.now() - startTime;
+
+                saveQuizEntryAction({
+                    quizId,
+                    username,
+                    score: correctCount,
+                    totalQuestions: storedQuestions.length,
+                    timeTakenMs,
+                });
+
+                // Clean up local storage
+                localStorage.removeItem(`quiz_answers_${quizId}`);
+                localStorage.removeItem(`quiz_questions_${quizId}`);
+                localStorage.removeItem(`quiz_username_${quizId}`);
+                localStorage.removeItem(`quiz_startTime_${quizId}`);
+
             } catch (error) {
                 console.error("Failed to parse quiz results from localStorage", error);
                 router.replace(`/quiz/${quizId}`);
@@ -77,8 +98,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
     };
 
     const handleTryAgain = () => {
-        localStorage.removeItem(`quiz_answers_${quizId}`);
-        localStorage.removeItem(`quiz_questions_${quizId}`);
+        // Data is already cleared, so just redirect to start the quiz again
         router.push(`/quiz/${quizId}`);
     };
 

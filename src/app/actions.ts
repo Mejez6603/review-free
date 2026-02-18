@@ -1,7 +1,7 @@
 'use server';
 
 import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
-import { saveQuiz, updateQuiz } from '@/lib/quiz-store';
+import { addQuizEntry, saveQuiz, updateQuiz } from '@/lib/quiz-store';
 import { z } from 'zod';
 
 export type FormState = {
@@ -156,5 +156,30 @@ export async function updateManualQuizAction(
             status: 'error',
             message: errorMessage,
         };
+    }
+}
+
+const quizEntrySchema = z.object({
+    quizId: z.string(),
+    username: z.string().min(1, 'Username is required.'),
+    score: z.number().int(),
+    totalQuestions: z.number().int(),
+    timeTakenMs: z.number().int(),
+});
+
+export async function saveQuizEntryAction(
+    data: z.infer<typeof quizEntrySchema>
+) {
+    try {
+        const validatedData = quizEntrySchema.parse(data);
+        await addQuizEntry(validatedData.quizId, {
+            username: validatedData.username,
+            score: validatedData.score,
+            totalQuestions: validatedData.totalQuestions,
+            timeTakenMs: validatedData.timeTakenMs,
+        });
+    } catch (error) {
+        console.error('Error saving quiz entry:', error);
+        // This is a fire-and-forget action, so we don't need to return an error to the client.
     }
 }

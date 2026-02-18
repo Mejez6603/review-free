@@ -1,4 +1,4 @@
-import type { Quiz } from './types';
+import type { Quiz, QuizEntry } from './types';
 
 // Simple in-memory store. In a real app, use a database (e.g., Firestore, Redis).
 // In development, we use a global variable to persist the store across hot reloads.
@@ -18,12 +18,13 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
     return Array.from(quizStore.values()).sort((a, b) => b.createdAt - a.createdAt);
 }
 
-export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt'>): Promise<Quiz> {
+export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz> {
     const id = crypto.randomUUID();
     const quiz: Quiz = {
         ...quizData,
         id,
         createdAt: Date.now(),
+        entries: [],
     };
     quizStore.set(id, quiz);
 
@@ -32,7 +33,7 @@ export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt'>): Promis
     return quiz;
 }
 
-export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'createdAt' | 'createdAt'>): Promise<Quiz | undefined> {
+export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz | undefined> {
     const existingQuiz = await getQuiz(id);
     if (!existingQuiz) {
         return undefined;
@@ -45,4 +46,20 @@ export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'create
     };
     quizStore.set(id, updatedQuiz);
     return updatedQuiz;
+}
+
+
+export async function addQuizEntry(quizId: string, entryData: Omit<QuizEntry, 'id' | 'completedAt'>): Promise<Quiz | undefined> {
+    const quiz = await getQuiz(quizId);
+    if (!quiz) {
+        return undefined;
+    }
+    const newEntry: QuizEntry = {
+        ...entryData,
+        id: crypto.randomUUID(),
+        completedAt: Date.now(),
+    };
+    quiz.entries.push(newEntry);
+    quizStore.set(quizId, quiz);
+    return quiz;
 }

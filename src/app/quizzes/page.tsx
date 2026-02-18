@@ -2,8 +2,9 @@ import Link from 'next/link';
 import { getAllQuizzes } from '@/lib/quiz-store';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ListChecks, Pencil, Eye } from 'lucide-react';
+import { ListChecks, Pencil, Play, Users } from 'lucide-react';
 import { formatDistanceToNow } from 'date-fns';
+import { QuizCardActions } from '@/components/quiz-card-actions';
 
 export default async function QuizzesPage() {
     const quizzes = await getAllQuizzes();
@@ -46,18 +47,25 @@ export default async function QuizzesPage() {
                                 </p>
                             </CardContent>
                             <CardFooter className="grid grid-cols-2 gap-2">
+                                <Button asChild>
+                                    <Link href={`/quiz/${quiz.id}`}>
+                                        <Play className="mr-2 h-4 w-4" />
+                                        Take Quiz
+                                    </Link>
+                                </Button>
                                 <Button asChild variant="outline">
                                     <Link href={`/quiz/${quiz.id}/edit`}>
                                         <Pencil className="mr-2 h-4 w-4" />
                                         Edit
                                     </Link>
                                 </Button>
-                                <Button asChild>
-                                    <Link href={`/quiz/${quiz.id}`}>
-                                        <Eye className="mr-2 h-4 w-4" />
-                                        View Quiz
+                                <Button asChild variant="secondary">
+                                    <Link href={`/quiz/${quiz.id}/leaderboard`}>
+                                        <Users className="mr-2 h-4 w-4" />
+                                        Entries
                                     </Link>
                                 </Button>
+                                <QuizCardActions quizId={quiz.id} />
                             </CardFooter>
                         </Card>
                     ))}
