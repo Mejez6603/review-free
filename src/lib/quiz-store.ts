@@ -1,65 +1,76 @@
+import { collection, addDoc, getDocs, getDoc, doc, updateDoc, query, orderBy, serverTimestamp, Timestamp, arrayUnion } from 'firebase/firestore';
+import { db } from './firebase'; // Import the firestore instance
 import type { Quiz, QuizEntry } from './types';
 
-// Simple in-memory store. In a real app, use a database (e.g., Firestore, Redis).
-// In development, we use a global variable to persist the store across hot reloads.
-declare global {
-  var quizStore: Map<string, Quiz> | undefined;
+const quizzesCollection = collection(db, 'quizzes');
+
+function quizFromDoc(docSnapshot: any): Quiz {
+    const data = docSnapshot.data();
+    return {
+        id: docSnapshot.id,
+        title: data.title,
+        multipleChoiceQuestions: data.multipleChoiceQuestions || [],
+        trueFalseQuestions: data.trueFalseQuestions || [],
+        createdAt: (data.createdAt as Timestamp)?.toMillis() || Date.now(),
+        // Firestore Timestamps in arrays need to be converted
+        entries: (data.entries || []).map((e: any) => ({
+            ...e,
+            completedAt: (e.completedAt as Timestamp)?.toMillis() || e.completedAt || Date.now(),
+        })),
+    };
 }
 
-const quizStore = global.quizStore || (global.quizStore = new Map<string, Quiz>());
 
-// This is a server-only module.
 export async function getQuiz(id: string): Promise<Quiz | undefined> {
-    return quizStore.get(id);
+    const docRef = doc(db, 'quizzes', id);
+    const docSnap = await getDoc(docRef);
+    if (docSnap.exists()) {
+        return quizFromDoc(docSnap);
+    }
+    return undefined;
 }
 
 export async function getAllQuizzes(): Promise<Quiz[]> {
-    // Return quizzes sorted by most recently created
-    return Array.from(quizStore.values()).sort((a, b) => b.createdAt - a.createdAt);
+    const q = query(quizzesCollection, orderBy('createdAt', 'desc'));
+    const querySnapshot = await getDocs(q);
+    return querySnapshot.docs.map(quizFromDoc);
 }
 
 export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz> {
-    const id = crypto.randomUUID();
-    const quiz: Quiz = {
+    const newQuizData = {
         ...quizData,
-        id,
-        createdAt: Date.now(),
+        createdAt: serverTimestamp(),
         entries: [],
     };
-    quizStore.set(id, quiz);
-
-    // In a real app with a DB that has TTL, you'd set the expiry here.
-    // For this demo, we'll just let it live in memory until the server restarts.
-    return quiz;
+    const docRef = await addDoc(quizzesCollection, newQuizData);
+    
+    // Fetch the document to get the server-generated timestamp
+    const newDoc = await getDoc(docRef);
+    return quizFromDoc(newDoc);
 }
 
 export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz | undefined> {
-    const existingQuiz = await getQuiz(id);
-    if (!existingQuiz) {
-        return undefined;
-    }
-    const updatedQuiz: Quiz = {
-        ...existingQuiz,
-        ...quizData,
-        id: existingQuiz.id,
-        createdAt: existingQuiz.createdAt,
-    };
-    quizStore.set(id, updatedQuiz);
-    return updatedQuiz;
+    const docRef = doc(db, 'quizzes', id);
+    await updateDoc(docRef, {
+        title: quizData.title,
+        multipleChoiceQuestions: quizData.multipleChoiceQuestions,
+        trueFalseQuestions: quizData.trueFalseQuestions,
+    });
+    return getQuiz(id);
 }
 
 
-export async function addQuizEntry(quizId: string, entryData: Omit<QuizEntry, 'id' | 'completedAt'>): Promise<Quiz | undefined> {
-    const quiz = await getQuiz(quizId);
-    if (!quiz) {
-        return undefined;
-    }
-    const newEntry: QuizEntry = {
+export async function addQuizEntry(quizId: string, entryData: Omit<QuizEntry, 'id' | 'completedAt'>): Promise<void> {
+    const quizRef = doc(db, 'quizzes', quizId);
+    
+    const newEntry = {
         ...entryData,
         id: crypto.randomUUID(),
-        completedAt: Date.now(),
+        completedAt: serverTimestamp(),
     };
-    quiz.entries.push(newEntry);
-    quizStore.set(quizId, quiz);
-    return quiz;
+
+    // Atomically add a new entry to the "entries" array field.
+    await updateDoc(quizRef, {
+        entries: arrayUnion(newEntry)
+    });
 }
