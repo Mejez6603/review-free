@@ -1,0 +1,17 @@
+import { getQuiz } from '@/lib/quiz-store';
+import { notFound } from 'next/navigation';
+import { QuizResults } from '@/components/quiz-results';
+
+export default async function ResultsPage({ params }: { params: { id: string } }) {
+    const quiz = await getQuiz(params.id);
+
+    if (!quiz) {
+        notFound();
+    }
+
+    return (
+        <main className="flex-1 p-4 md:p-6 bg-background">
+            <QuizResults quizId={quiz.id} quizTitle={quiz.title} />
+        </main>
+    );
+}

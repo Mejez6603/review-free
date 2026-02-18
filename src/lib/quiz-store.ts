@@ -1,0 +1,23 @@
+import type { Quiz } from './types';
+
+// Simple in-memory store. In a real app, use a database (e.g., Firestore, Redis).
+const quizStore = new Map<string, Quiz>();
+
+// This is a server-only module.
+export async function getQuiz(id: string): Promise<Quiz | undefined> {
+    return quizStore.get(id);
+}
+
+export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt'>): Promise<Quiz> {
+    const id = crypto.randomUUID();
+    const quiz: Quiz = {
+        ...quizData,
+        id,
+        createdAt: Date.now(),
+    };
+    quizStore.set(id, quiz);
+
+    // In a real app with a DB that has TTL, you'd set the expiry here.
+    // For this demo, we'll just let it live in memory until the server restarts.
+    return quiz;
+}
