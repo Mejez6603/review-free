@@ -61,15 +61,7 @@ export const AnimatedShapes = () => {
   return (
     <div className="w-full max-w-md pointer-events-none">
         <svg viewBox="0 0 250 220" className="w-full h-full">
-            {/* Orange Half Circle Character */}
-            <path d="M 10 220 A 110 110 0 0 1 230 220 Z" fill="#F97316" />
-            <g>
-                <circle cx="90" cy="190" r="4" fill="black" />
-                <circle cx="150" cy="190" r="4" fill="black" />
-                <Smile x={112} y={200} />
-            </g>
-
-            {/* Purple Rectangle Character */}
+            {/* Purple Rectangle Character (back left) */}
             <rect x="40" y="20" width="90" height="150" fill="#6D28D9" />
             <g>
                 <Eye cx={70} cy={60} />
@@ -77,19 +69,27 @@ export const AnimatedShapes = () => {
                 <SadMouth x={80} y={80} />
             </g>
 
-            {/* Black Rectangle Character */}
+            {/* Black Rectangle Character (back right) */}
             <rect x="110" y="80" width="80" height="120" fill="#1E293B" />
              <g>
                 <circle cx="140" cy="110" r="5" fill="white" />
                 <circle cx="165" cy="110" r="5" fill="white" />
             </g>
-
-            {/* Yellow Bean Character */}
-            <rect x="180" y="120" width="50" height="90" rx="25" fill="#FBBF24" />
+            
+            {/* Orange Half Circle Character (in front of rectangles) */}
+            <path d="M 10 220 A 110 110 0 0 1 230 220 Z" fill="#F97316" />
             <g>
-                <circle cx="195" cy="145" r="3" fill="black" />
-                <circle cx="215"cy="145" r="3" fill="black" />
-                <NeutralMouth x={200} y={160} />
+                <circle cx="90" cy="190" r="4" fill="black" />
+                <circle cx="150" cy="190" r="4" fill="black" />
+                <Smile x={112} y={200} />
+            </g>
+            
+            {/* Yellow Circle Character (front right) */}
+            <circle cx="205" cy="180" r="30" fill="#D9E927" />
+            <g>
+                <circle cx="195" cy="175" r="3" fill="black" />
+                <circle cx="215" cy="175" r="3" fill="black" />
+                <NeutralMouth x={200} y={190} />
             </g>
         </svg>
     </div>
