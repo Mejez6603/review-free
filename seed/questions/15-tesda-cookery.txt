@@ -1,0 +1,104 @@
+@title TESDA: Cookery NC II
+@subject TESDA
+@tags practice, cooking, food safety, NC II
+
+M|What does the French term mise en place mean?|Everything prepared and in its place before cooking|Serving food at the table|Cooking in deep fat|Cleaning after service
+M|What temperature range is commonly called the food temperature danger zone?|5 to 60 degrees Celsius|Minus 18 to 0 degrees Celsius|75 to 100 degrees Celsius|120 to 180 degrees Celsius
+M|What is the recommended safe internal temperature commonly given for cooked poultry?|74 degrees Celsius|45 degrees Celsius|55 degrees Celsius|60 degrees Celsius
+M|What temperature is commonly recommended for freezer storage?|Minus 18 degrees Celsius or colder|0 degrees Celsius|4 degrees Celsius|10 degrees Celsius
+M|Which is a safe way to thaw frozen meat?|In the refrigerator|On the kitchen counter overnight|In warm standing water all day|Under direct sunlight
+M|What is the transfer of harmful organisms from one food or surface to another called?|Cross-contamination|Caramelization|Emulsification|Gelatinization
+M|Where should raw meat be stored in a refrigerator with ready-to-eat food?|Below the ready-to-eat food|Above the ready-to-eat food|Beside it uncovered|On top of salads
+M|What does FIFO mean in stock rotation?|First in, first out|Food in, food out|Freeze it, fry it over|Final inventory, first order
+M|What does HACCP stand for?|Hazard Analysis and Critical Control Points|Health And Cooking Control Program|Hygiene Assessment of Cooked and Cold Products|Hazard Alert for Chefs and Cooking Personnel
+M|What is the first principle of HACCP?|Conduct a hazard analysis|Set up record keeping|Establish corrective actions|Verify the system
+M|In a common color-coding system, which chopping board is used for raw red meat?|Red|Green|Blue|Yellow
+M|In a common color-coding system, which chopping board is used for fruits and vegetables?|Green|Red|Blue|Yellow
+M|In a common color-coding system, which chopping board is used for raw fish and seafood?|Blue|Red|Green|White
+M|In a common color-coding system, which chopping board is used for raw poultry?|Yellow|Green|Blue|Brown
+M|What should a food handler do right after using the toilet?|Wash hands thoroughly with soap and water|Wipe hands on the apron|Put on gloves without washing|Rinse fingertips only
+M|What should a cook with diarrhea and vomiting do?|Report it and not handle food|Work faster to finish early|Wear two pairs of gloves and continue|Keep it private and cook
+M|What should you do if a small pan of oil catches fire?|Cover it with a metal lid and turn off the heat if safe|Pour water on it|Carry it outside|Fan the flames
+M|Which fire extinguisher class label is designed for commercial cooking oils and fats?|Class K or F|Class A only|Class D|Water mist for paper only
+M|What is the safest way to pass a knife to another person?|Set it down so they can pick it up by the handle|Toss it gently|Point the blade toward them|Slide it fast across the counter
+M|Why is a sharp knife generally safer than a dull one?|It needs less force and is less likely to slip|It cannot cut skin|It never needs a cutting board|It is lighter
+M|Which knife is the general all-purpose kitchen knife for chopping and slicing?|Chef's knife|Paring knife|Bread knife|Cleaver for bones only
+M|Which small knife is suited for peeling and trimming?|Paring knife|Chef's knife|Carving knife|Bread knife
+M|Which knife with a serrated edge is best for slicing bread?|Bread knife|Boning knife|Paring knife|Cleaver
+M|Which cut produces thin matchstick strips?|Julienne|Brunoise|Chiffonade|Concasse
+M|Which cut produces very small dice, usually made from julienne strips?|Brunoise|Batonnet|Rondelle|Wedge
+M|Which cut makes fine ribbons of leafy herbs or vegetables?|Chiffonade|Macedoine|Paysanne|Tourne
+M|What is the standard mirepoix ratio of onion to carrot to celery by weight?|2:1:1|1:1:1|1:2:1|3:3:1
+M|What is a mixture of fat and flour cooked together to thicken liquids?|Roux|Slurry|Liaison|Marinade
+M|What is a mixture of starch and cold liquid used for thickening?|Slurry|Roux|Beurre blanc|Brine
+M|What is a thickening mixture of egg yolks and cream?|Liaison|Roux|Slurry|Gastrique
+M|Which is the milk-based mother sauce thickened with white roux?|Béchamel|Velouté|Espagnole|Hollandaise
+M|Which mother sauce is made from white stock thickened with roux?|Velouté|Béchamel|Tomato sauce|Hollandaise
+M|Which mother sauce is based on brown stock and brown roux?|Espagnole|Velouté|Béchamel|Mayonnaise
+M|Which mother sauce is an emulsion of egg yolks and butter?|Hollandaise|Espagnole|Béchamel|Velouté
+M|What is the French term for a fish stock cooked for a short time?|Fumet|Consommé|Demi-glace|Bouquet
+M|How should a clear stock normally be started?|With cold water, brought to a gentle simmer|With boiling water kept at a rolling boil|With hot oil|With milk
+M|What should be done to foam and impurities on a simmering stock?|Skim them off|Stir them back in|Add flour|Boil harder
+M|Which is a clarified, rich, clear soup?|Consommé|Bisque|Chowder|Purée soup
+M|Which soup is a smooth, creamy soup traditionally made from shellfish?|Bisque|Consommé|Broth|Minestrone
+M|Which is a bundle of herbs tied together for flavoring?|Bouquet garni|Mirepoix|Sachet of salt|Duxelles
+M|Which method cooks food briefly in boiling water, often followed by cold water?|Blanching|Braising|Roasting|Broiling
+M|Which method cooks food gently in liquid below a simmer?|Poaching|Deep frying|Grilling|Sautéing
+M|Which method sears food then cooks it slowly, covered, in a small amount of liquid?|Braising|Steaming|Pan broiling|Blanching
+M|Which method cooks food quickly in a small amount of fat over high heat?|Sautéing|Stewing|Poaching|Steaming
+M|Which method fully submerges food in hot fat?|Deep frying|Pan frying|Sautéing|Roasting
+M|Which method cooks food with the vapor from boiling water?|Steaming|Baking|Grilling|Frying
+M|Which is a dry-heat cooking method?|Roasting|Boiling|Poaching|Steaming
+M|Which is a moist-heat cooking method?|Simmering|Grilling|Broiling|Baking
+M|What is the browning reaction between amino acids and sugars during cooking?|Maillard reaction|Emulsification|Fermentation|Gelatinization
+M|What is the browning of sugar when heated called?|Caramelization|Coagulation|Curdling|Leavening
+M|What happens to egg proteins when heated?|They coagulate|They caramelize only|They melt into oil|They turn into starch
+M|Which ingredient in egg yolk helps form a stable emulsion?|Lecithin|Gluten|Pectin|Gelatin
+M|What is the basic ratio of oil to vinegar in a classic vinaigrette?|3 parts oil to 1 part vinegar|1 part oil to 3 parts vinegar|1 part oil to 1 part vinegar|10 parts oil to 1 part vinegar
+M|What are the four basic parts of an arranged salad?|Base, body, dressing and garnish|Stock, roux, liaison and glaze|Spread, filling, crust and sauce|Soup, main, side and dessert
+M|Which salad part is usually leafy greens placed under the main ingredients?|Base|Body|Dressing|Garnish
+M|What are the usual parts of a canapé?|Base, spread and garnish|Crust, filling and frosting|Stock, sauce and garnish|Noodle, broth and topping
+M|What are the basic parts of a sandwich?|Bread, spread and filling|Base, stock and thickener|Dough, yeast and glaze|Rice, sauce and egg
+M|Which is a small bite-sized food served to stimulate the appetite?|Appetizer|Dessert|Entremets of cake|Digestif
+M|What is the main purpose of a garnish?|To add visual appeal and complement the dish|To hide spoiled food|To replace the main ingredient|To lower the serving temperature
+M|What should a garnish generally be?|Edible and suited to the dish|Made of plastic|Larger than the main item|Unrelated in flavor
+M|Which Italian term describes pasta cooked so it is still firm to the bite?|Al dente|Al forno|Alfredo|Al fresco
+M|Which rice variety is commonly used for risotto?|Arborio|Basmati|Jasmine|Glutinous black rice
+M|Which Filipino dish is typically soured with tamarind or another sour ingredient?|Sinigang|Kare-kare|Leche flan|Bicol express
+M|Which Filipino dish is known for its peanut-based sauce?|Kare-kare|Sinigang|Tinola|Adobo
+M|Which Filipino dish is usually cooked with vinegar, soy sauce and garlic?|Adobo|Tinola|Pinakbet|Sinampalukan
+M|Which dessert is a steamed or baked egg custard with caramel, popular in the Philippines?|Leche flan|Halo-halo|Turon|Puto
+M|Which gelling agent is derived from seaweed?|Agar|Gelatin|Cornstarch|Pectin
+M|Which gelling agent comes from animal collagen?|Gelatin|Agar|Carrageenan|Tapioca
+M|How many milliliters are in one standard measuring tablespoon, as commonly used in metric kitchens?|15 mL|5 mL|30 mL|50 mL
+M|How many teaspoons make one tablespoon in US kitchen measure?|3|2|4|6
+T|Washing hands is unnecessary if you will wear gloves.|False
+T|Raw and cooked foods should be kept separate.|True
+T|Food that smells normal is always safe to eat.|False
+T|Hot food held for service should be kept above the danger zone.|True
+T|Freezing kills all bacteria in food.|False
+T|Raw chicken should be rinsed in the sink to remove all germs.|False
+T|A wet cloth is a good choice for lifting a hot pan.|False
+T|Knives left hidden in a sink of soapy water are a safety hazard.|True
+T|Water should never be poured on burning cooking oil.|True
+T|Frozen food thawed in a microwave should be cooked right away.|True
+T|A stock should be boiled vigorously to keep it clear.|False
+T|Mayonnaise is an emulsion.|True
+T|Blanching can help set the color of green vegetables.|True
+T|Overcooking green vegetables can dull their color.|True
+T|Dry hands and a stable cutting board help reduce knife accidents.|True
+T|Taste food with the same spoon you use to stir the pot, then put it back.|False
+T|Damaged or bulging cans should be rejected.|True
+T|Resting roasted meat before carving can help it keep its juices.|True
+T|Jewelry and long unrestrained hair are acceptable when preparing food.|False
+T|Leftovers should be cooled quickly and refrigerated.|True
+I|What French term means preparing and arranging ingredients before cooking?|Mise en place
+I|What is the mixture of chopped onion, carrot and celery called?|Mirepoix
+I|What is the cooked mixture of fat and flour used as a thickener?|Roux
+I|What cut makes thin matchstick strips?|Julienne
+I|What is the French white sauce made from milk and white roux?|Béchamel|Bechamel
+I|What abbreviation names the food safety system based on critical control points?|HACCP
+I|What do you call cooking with water vapor?|Steaming|steam
+I|What is the clarified, crystal clear soup made from rich stock?|Consommé|Consomme
+I|What term describes a stable mixture of two liquids that do not normally mix, such as oil and vinegar?|Emulsion
+I|What do you call a seasoned liquid in which food is soaked before cooking to add flavor?|Marinade

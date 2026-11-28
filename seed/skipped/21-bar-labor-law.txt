@@ -1,0 +1,101 @@
+@title Bar Exam Review: Labor Law
+@subject Bar Exam
+@tags practice, for lawyers, labor code
+
+M|Which law is the Labor Code of the Philippines?|Presidential Decree No. 442|Presidential Decree No. 851|Republic Act No. 386|Presidential Decree No. 626
+M|What are the generally recognized elements of the four-fold test of employment?|Selection and engagement, payment of wages, power of dismissal and power of control|Attendance, uniform, identification card and overtime|Capital, tools, profit and loss|Age, education, experience and residence
+M|Which element of the four-fold test is generally considered the most important?|Power of control|Payment of wages|Selection and engagement|Power of dismissal
+M|What are the normal hours of work of a covered employee?|Not more than eight hours a day|Not more than six hours a day|Not more than ten hours a day|Not more than twelve hours a day
+M|What is the general minimum meal period for covered employees?|60 minutes|15 minutes|30 minutes|90 minutes
+M|Between what hours is the night shift differential earned under the Labor Code?|10:00 p.m. to 6:00 a.m.|6:00 p.m. to 12:00 midnight|12:00 midnight to 8:00 a.m.|8:00 p.m. to 5:00 a.m.
+M|What is the minimum night shift differential for each covered hour of work?|10 percent of the regular wage|5 percent of the regular wage|25 percent of the regular wage|50 percent of the regular wage
+M|What is the minimum overtime premium for work beyond eight hours on an ordinary working day?|25 percent of the regular wage|10 percent of the regular wage|50 percent of the regular wage|100 percent of the regular wage
+M|After how many consecutive normal working days is a covered employee generally entitled to a weekly rest period?|Six|Five|Seven|Ten
+M|What is the minimum length of that weekly rest period?|24 consecutive hours|8 consecutive hours|12 consecutive hours|48 consecutive hours
+M|A covered employee works the first eight hours on a regular holiday. What is the general minimum pay rate?|200 percent of the daily wage|100 percent of the daily wage|130 percent of the daily wage|150 percent of the daily wage
+M|How many days of yearly service incentive leave does the Labor Code give a covered employee with at least one year of service?|Five|Three|Ten|Fifteen
+M|Which issuance requires 13th month pay?|Presidential Decree No. 851|Presidential Decree No. 442|Republic Act No. 7641|Republic Act No. 8187
+M|By what date must the 13th month pay generally be paid?|Not later than December 24|Not later than November 1|Not later than December 31|Not later than January 15
+M|What is the minimum 13th month pay based on?|One-twelfth of the basic salary earned within the calendar year|One month of gross pay including all benefits|One-half of the last monthly salary|Ten percent of yearly income
+M|Under RA 11210, how many days of paid maternity leave apply to a live birth?|105 days|60 days|78 days|120 days
+M|Under RA 11210, how many days of paid leave apply to miscarriage or emergency termination of pregnancy?|60 days|30 days|45 days|105 days
+M|How many additional paid maternity leave days may a qualified solo parent receive under RA 11210?|15 days|7 days|30 days|45 days
+M|How many days of paternity leave does RA 8187 grant a qualified married male employee?|7 days|3 days|10 days|15 days
+M|To how many deliveries of the lawful spouse does paternity leave under RA 8187 apply?|The first four|The first two|The first six|All without limit
+M|How many days of leave does RA 9262 grant a qualified woman employee who is a victim of violence under that law?|Up to 10 days, extendible when the protection order requires|Up to 3 days only|Up to 30 days in all cases|Up to 60 days
+M|Under the retirement provisions as amended by RA 7641, what is the usual compulsory retirement age without a more specific rule?|65|55|60|70
+M|From what age may an employee generally retire optionally under that statutory scheme?|60|50|55|65
+M|How many years of service are generally required for statutory retirement pay under that scheme?|At least five|At least one|At least ten|At least twenty
+M|What is the usual maximum length of probationary employment?|Six months|Three months|Nine months|Two years
+M|When is employment generally regular by the nature of the work?|When the employee performs activities usually necessary or desirable in the employer's usual business|Only when the contract uses the word regular|Only after five years|Only when the employee holds a college degree
+M|After how long does a casual employee become regular with respect to the activity performed, whether service is continuous or broken?|At least one year of service|At least one month|At least six months|At least three years
+M|Which arrangement is prohibited when the contractor merely recruits and supplies workers and the legal indicators are present?|Labor-only contracting|Legitimate job contracting|Apprenticeship approved by law|Direct hiring
+M|Which is a just cause for termination?|Serious misconduct|Redundancy|Retrenchment|Installation of labor-saving devices
+M|Which is also a just cause for termination?|Gross and habitual neglect of duties|Closure of business|Redundancy|Disease alone without the legal requirements
+M|Which is an authorized cause for termination?|Redundancy|Fraud by the employee|Willful disobedience|Commission of a crime against the employer
+M|For termination due to authorized causes, to whom must written notice generally be given at least one month in advance?|The employee and the Department of Labor and Employment|The employee's family and the barangay|The union only|The Social Security System only
+M|What is the minimum statutory separation pay for redundancy?|One month pay or one month pay for every year of service, whichever is higher|One-half month pay for every year of service only|Fifteen days of pay in total|None
+M|What is the minimum statutory separation pay for retrenchment to prevent losses?|One month pay or one-half month pay for every year of service, whichever is higher|One month pay for every year of service only|Two months pay for every year of service|One week pay in total
+M|What procedural rule generally applies to dismissal for just cause?|Two written notices and a meaningful opportunity to be heard|One verbal warning only|A court conviction in every case|Approval by the barangay
+M|Who generally bears the burden of proving that a dismissal was valid, once dismissal is established?|The employer|The employee|The union|The labor arbiter
+M|What are the usual statutory remedies of an illegally dismissed employee?|Reinstatement without loss of seniority rights and full backwages|A written apology only|One month of salary only|Transfer to another employer
+M|What may be awarded in place of reinstatement when it is no longer viable under jurisprudence?|Separation pay|Overtime pay for future years|A promotion|Service incentive leave only
+M|What is it called when continued employment becomes impossible, unreasonable or unlikely, forcing the employee to leave?|Constructive dismissal|Voluntary resignation|Preventive suspension|Floating status in every case
+M|What is the usual maximum period of preventive suspension without pay under the implementing rules?|30 days|15 days|60 days|90 days
+M|For how long may a bona fide suspension of business operations generally last without terminating employment under the Labor Code?|Not exceeding six months|Not exceeding one month|Not exceeding one year|Not exceeding two years
+M|How much advance written notice is generally required of an employee who resigns without just cause?|At least one month|At least one week|At least three months|No notice
+M|What is the prescriptive period for money claims arising from employer-employee relations under the Labor Code?|Three years|One year|Five years|Ten years
+M|What period is generally applied by jurisprudence to an action for illegal dismissal?|Four years|One year|Three years|Ten years
+M|What is the prescriptive period for offenses involving unfair labor practice under the Labor Code?|One year|Three years|Four years|Six months
+M|Within how many calendar days is a Labor Arbiter's decision generally appealed to the National Labor Relations Commission?|10 days|5 days|15 days|30 days
+M|Which employees are not eligible to join, assist or form a labor organization?|Managerial employees|Rank-and-file employees|Supervisory employees|Probationary rank-and-file employees
+M|May supervisory employees join the rank-and-file bargaining unit's union?|No, but they may form or join their own organization|Yes, without any limit|Yes, after one year|No, and they may not organize at all
+M|Which process determines the exclusive bargaining agent by secret ballot when representation is questioned?|Certification election|Strike vote|Compulsory arbitration of wages|Grievance meeting
+M|What is the term of the representation aspect of a collective bargaining agreement?|Five years|One year|Three years|Ten years
+M|Within what time are the non-representation provisions of a collective bargaining agreement renegotiated at the latest?|Three years after execution|One year after execution|Five years after execution|Seven years after execution
+M|How long before expiry of the five-year representation period is the usual freedom period?|The 60 days immediately before expiry|The 15 days immediately before expiry|The 6 months after expiry|The first year of the agreement
+M|What is the general cooling-off period for a strike notice based on a bargaining deadlock?|30 days|7 days|15 days|60 days
+M|What is the general cooling-off period for a strike notice based on unfair labor practice?|15 days|7 days|30 days|60 days
+M|How long must be observed after the strike vote result is submitted to the labor department before striking?|At least seven days|At least one day|At least fifteen days|At least thirty days
+M|Who may assume jurisdiction over a labor dispute in an industry indispensable to the national interest?|The Secretary of Labor and Employment|The barangay captain|The Securities and Exchange Commission|The Civil Service Commission
+M|Which law is the Occupational Safety and Health Standards compliance law of 2018?|Republic Act No. 11058|Republic Act No. 11165|Republic Act No. 10361|Republic Act No. 11199
+M|Which law is the Domestic Workers Act, also called the Batas Kasambahay?|Republic Act No. 10361|Republic Act No. 11058|Republic Act No. 10911|Republic Act No. 8042
+M|Which law is the Telecommuting Act?|Republic Act No. 11165|Republic Act No. 11058|Republic Act No. 11313|Republic Act No. 11210
+M|Which law is the Anti-Age Discrimination in Employment Act?|Republic Act No. 10911|Republic Act No. 11313|Republic Act No. 7877|Republic Act No. 9710
+M|Which law is the Social Security Act of 2018?|Republic Act No. 11199|Republic Act No. 9679|Republic Act No. 11223|Republic Act No. 8291
+M|Which law governs the Government Service Insurance System as amended in 1997?|Republic Act No. 8291|Republic Act No. 11199|Republic Act No. 9679|Republic Act No. 7641
+M|Which law created the Department of Migrant Workers?|Republic Act No. 11641|Republic Act No. 8042|Republic Act No. 10022|Republic Act No. 11199
+M|Which presidential decree covers the employees' compensation program for work-related injury, sickness or death?|Presidential Decree No. 626|Presidential Decree No. 851|Presidential Decree No. 968|Presidential Decree No. 1612
+M|Which article of the 1987 Constitution has the section requiring full protection to labor?|Article XIII|Article III|Article X|Article XVI
+M|What does the management prerogative principle recognize?|The employer's right to regulate business affairs, exercised in good faith and within the law|An unlimited right to dismiss anyone|A right to ignore labor standards|A right to bar all unions
+M|What does the principle of non-diminution of benefits generally protect?|Benefits consistently and deliberately granted that have ripened into company practice|A single payment made by clear mistake in every case|Future benefits never granted|Only benefits written in a statute
+T|Security of tenure means an employee may be dismissed only for a just or authorized cause and with due process.|True
+T|A job title alone conclusively decides whether a person is a managerial employee.|False
+T|The 13th month pay law covers rank-and-file employees who meet its conditions, regardless of how their wages are paid.|True
+T|Managerial employees are generally entitled to statutory overtime pay under the Labor Code.|False
+T|A waiver or quitclaim is automatically valid however unfair its terms are.|False
+T|A probationary employee has no security of tenure at all.|False
+T|The standards for regularization should be made known to a probationary employee at the time of engagement.|True
+T|The right to strike is without any legal limit.|False
+T|Labor-only contracting makes the principal responsible to the workers as their employer.|True
+T|Redundancy is based on a fault committed by the employee.|False
+T|Loss of trust and confidence may be based on pure suspicion.|False
+T|The labor law protects both labor and the legitimate rights of employers.|True
+T|An employee's resignation must be voluntary.|True
+T|Paternity leave under RA 8187 is conditioned in part on the employee being married.|True
+T|Maternity leave under RA 11210 is limited to married women.|False
+T|The right to self-organization includes forming organizations for collective bargaining, subject to law.|True
+T|Employees of government corporations with original charters are generally under civil service rules.|True
+T|A certification election is conducted by open show of hands.|False
+T|An employee who is forced to resign may have a claim for constructive dismissal.|True
+T|An employer may use a contract to waive minimum labor standards whenever the worker signs.|False
+I|What do you call dismissal that happens when working conditions leave an employee no real choice but to quit?|Constructive dismissal
+I|What kind of election determines the sole and exclusive bargaining agent?|Certification election|certification
+I|What is the common term for the extra one-twelfth pay required by PD 851?|13th month pay|thirteenth month pay
+I|What does NLRC stand for?|National Labor Relations Commission
+I|What does DOLE stand for?|Department of Labor and Employment
+I|What three-letter abbreviation is used for a collective bargaining agreement?|CBA
+I|What authorized cause applies when a position is in excess of what the business reasonably needs?|Redundancy
+I|What pay is given for work beyond eight hours a day?|Overtime pay|overtime
+I|What is the term for the temporary work stoppage by concerted action of employees due to a labor dispute?|Strike
+I|What term refers to an employer's temporary refusal to give work because of a labor dispute?|Lockout|lock-out

@@ -1,0 +1,104 @@
+@title Physician Licensure Exam: Pathology
+@subject Physician Licensure Exam
+@tags practice, for doctors, pathology
+
+M|What is an increase in the size of cells that enlarges an organ called?|Hypertrophy|Hyperplasia|Atrophy|Metaplasia
+M|What is an increase in the number of cells called?|Hyperplasia|Hypertrophy|Metaplasia|Aplasia
+M|What is a decrease in cell size and activity called?|Atrophy|Hypertrophy|Dysplasia|Anaplasia
+M|What is the replacement of one mature cell type by another called?|Metaplasia|Dysplasia|Anaplasia|Neoplasia
+M|What change to the lower esophagus is characteristic of Barrett esophagus?|Intestinal-type columnar metaplasia|Squamous hyperplasia only|Fatty change|Coagulative necrosis
+M|What is disordered cell growth and maturation in an epithelium called?|Dysplasia|Hypertrophy|Atrophy|Agenesis
+M|Which is a hallmark of reversible cell injury?|Cellular swelling|Nuclear fragmentation|Loss of the nucleus|Massive membrane rupture
+M|What is nuclear shrinkage with condensed chromatin called?|Pyknosis|Karyorrhexis|Karyolysis|Mitosis
+M|What is fragmentation of the nucleus called?|Karyorrhexis|Pyknosis|Karyolysis|Cytokinesis
+M|What is dissolution of the nucleus called?|Karyolysis|Pyknosis|Karyorrhexis|Exocytosis
+M|Which pattern of necrosis is typical of an infarct in the heart or kidney?|Coagulative necrosis|Liquefactive necrosis|Caseous necrosis|Fat necrosis
+M|Which pattern of necrosis typically follows an infarct of the brain?|Liquefactive necrosis|Coagulative necrosis|Caseous necrosis|Fibrinoid necrosis
+M|Which pattern of necrosis is classically associated with tuberculosis?|Caseous necrosis|Fat necrosis|Fibrinoid necrosis|Liquefactive necrosis
+M|Which pattern of necrosis is typical of acute pancreatitis affecting surrounding tissue?|Enzymatic fat necrosis|Caseous necrosis|Fibrinoid necrosis|Gummatous necrosis
+M|Which pattern of necrosis is seen in vessel walls in some immune injuries?|Fibrinoid necrosis|Fat necrosis|Caseous necrosis|Liquefactive necrosis
+M|Which enzymes carry out apoptosis?|Caspases|Amylases|Lipases|Kinases of glycolysis only
+M|Which feature helps distinguish apoptosis from necrosis?|It usually provokes little or no inflammation|It involves large areas of swelling cells|Membranes burst early|It is always caused by ischemia
+M|Which protein family regulates the mitochondrial pathway of apoptosis?|BCL-2 family|Collagen family|Immunoglobulin G only|Actin family
+M|Which pigment is known as the "wear and tear" pigment?|Lipofuscin|Melanin|Hemosiderin|Bilirubin
+M|Which stain highlights iron in hemosiderin?|Prussian blue|Congo red|Periodic acid-Schiff|Oil red O
+M|Calcium deposits in dead or damaged tissue with normal serum calcium are called what?|Dystrophic calcification|Metastatic calcification|Ossification|Gout
+M|Calcium deposits in normal tissues because of high serum calcium are called what?|Metastatic calcification|Dystrophic calcification|Caseation|Hyalinization
+M|Which are the classic cardinal signs of inflammation?|Redness, heat, swelling, pain and loss of function|Pallor, cold, shrinkage and numbness|Fever, cough, rash and itching only|Bleeding, clotting, scarring and itching
+M|Which cell typically predominates early in acute inflammation?|Neutrophil|Plasma cell|Lymphocyte|Fibroblast
+M|Which cells are typical of chronic inflammation?|Macrophages, lymphocytes and plasma cells|Neutrophils only|Platelets and red cells|Eosinophils only in all cases
+M|Which mediator released by mast cells causes early vasodilation and increased permeability?|Histamine|Fibrinogen|Collagen|Albumin
+M|Which of these is a potent chemotactic factor for neutrophils?|C5a|Albumin|Insulin|Elastin
+M|Which mediator is strongly involved in producing fever through the hypothalamus?|Prostaglandin E2|Heparin|Insulin|Fibrin
+M|What is the aggregation of activated macrophages, often with giant cells and lymphocytes, called?|Granuloma|Abscess|Thrombus|Polyp
+M|What is a localized collection of pus called?|Abscess|Granuloma|Cyst of serous fluid|Hematoma
+M|Which tissue with new vessels and fibroblasts forms during repair?|Granulation tissue|Granuloma|Caseous tissue|Amyloid
+M|Which collagen type predominates in a mature scar?|Type I|Type II|Type IV|Type VII
+M|Which vitamin is needed for proper hydroxylation of collagen during healing?|Vitamin C|Vitamin D|Vitamin E|Vitamin B12
+M|What is a scar that grows beyond the boundaries of the original wound called?|Keloid|Hypertrophic scar|Contracture|Ulcer
+M|Which three factors make up Virchow's triad?|Endothelial injury, abnormal blood flow and hypercoagulability|Fever, pain and swelling|Anemia, hypoxia and acidosis|Hypertension, obesity and age
+M|From where do most clinically important pulmonary emboli arise?|Deep veins of the legs|Superficial veins of the hand|The aorta|Pulmonary veins
+M|What is tissue death caused by loss of blood supply called?|Infarction|Hyperemia|Congestion|Effusion
+M|Which mechanism causes edema when plasma albumin is very low?|Reduced plasma oncotic pressure|Increased plasma oncotic pressure|Reduced hydrostatic pressure|Increased lymph drainage
+M|Which type of shock results mainly from pump failure of the heart?|Cardiogenic shock|Hypovolemic shock|Anaphylactic shock|Neurogenic shock
+M|Which hypersensitivity type is immediate and IgE-mediated?|Type I|Type II|Type III|Type IV
+M|Which hypersensitivity type involves antibodies directed against cell or tissue antigens?|Type II|Type I|Type III|Type IV
+M|Which hypersensitivity type is due to immune complex deposition?|Type III|Type I|Type II|Type IV
+M|Which hypersensitivity type is T cell-mediated and delayed?|Type IV|Type I|Type II|Type III
+M|Which stain shows apple-green birefringence of amyloid under polarized light?|Congo red|Prussian blue|Sudan black|Silver stain
+M|Which of these features shows that a tumor is malignant?|Metastasis|Presence of a capsule|Slow growth|Small size
+M|What is a malignant tumor of epithelial origin called?|Carcinoma|Sarcoma|Adenoma|Lipoma
+M|What is a malignant tumor of mesenchymal origin called?|Sarcoma|Carcinoma|Papilloma|Adenoma
+M|What is a benign tumor of glandular epithelium commonly called?|Adenoma|Adenocarcinoma|Fibrosarcoma|Melanoma
+M|Which tumor may contain tissues from more than one germ layer?|Teratoma|Leiomyoma|Lipoma|Chondroma
+M|What does anaplasia refer to?|Marked lack of differentiation|Increase in cell size only|Normal maturation|Loss of an organ
+M|What does tumor grade mainly describe?|Degree of differentiation and microscopic aggressiveness|Anatomic spread only|Patient age|Treatment cost
+M|What does TNM staging describe?|Primary tumor, regional nodes and distant metastasis|Tumor color, number and mass|Type, necrosis and mitosis only|Tissue, nucleus and membrane
+M|Which tumor suppressor gene is often called the guardian of the genome?|TP53|RAS|MYC|HER2
+M|Which gene product's loss is classically linked to retinoblastoma?|RB1|BCL2|ABL1|KRAS
+M|Which fusion gene is created by the t(9;22) translocation in chronic myeloid leukemia?|BCR-ABL1|PML-RARA|EWSR1-FLI1|MYC-IGH
+M|Which gene is typically moved next to an immunoglobulin locus in Burkitt lymphoma?|MYC|BCL2|RB1|APC
+M|Which cell is characteristic of classic Hodgkin lymphoma?|Reed-Sternberg cell|Auer rod cell|Smudge cell|Flame cell
+M|Auer rods are most associated with which group of leukemias?|Acute myeloid leukemia|Chronic lymphocytic leukemia|Acute lymphoblastic leukemia|Hairy cell leukemia
+M|Which tumor marker is commonly associated with hepatocellular carcinoma?|Alpha-fetoprotein|PSA|CA-125|Calcitonin
+M|Which tumor marker is associated with the prostate?|PSA|AFP|CA 19-9|Calcitonin
+M|Which tumor marker is often followed in certain ovarian cancers?|CA-125|PSA|Thyroglobulin|S100
+M|What is the main underlying lesion of coronary artery disease in most adults?|Atherosclerotic plaque|Amyloid plaque|Congenital absence of vessels|Fatty liver
+M|Which blood marker is commonly tested to detect heart muscle injury such as a heart attack?|Cardiac troponin|Amylase|Alkaline phosphatase|Uric acid
+M|Which chromosome pattern is the most common cause of Down syndrome?|Trisomy 21|Monosomy X|Trisomy 18|47,XXY
+M|Which karyotype is classically associated with Turner syndrome?|45,X|47,XXY|47,XXX|46,XY with trisomy 13
+M|Which karyotype is classically associated with Klinefelter syndrome?|47,XXY|45,X|47,XYY|46,XX
+M|Defects in which protein cause Marfan syndrome?|Fibrillin-1|Dystrophin|Spectrin|Elastase
+M|Which protein is abnormal in cystic fibrosis?|CFTR chloride channel|Hemoglobin beta chain|Fibrillin|Dystrophin
+M|Which amino acid change in the beta-globin chain causes sickle cell disease?|Valine replaces glutamic acid|Glutamic acid replaces valine|Lysine replaces glycine|Leucine replaces proline
+M|Which describes cirrhosis?|Diffuse fibrosis with regenerative nodules in the liver|Simple fatty change that is always harmless|A single benign liver cyst|Acute swelling without fibrosis
+T|Hypertrophy and hyperplasia can occur together.|True
+T|Metaplasia is, by definition, cancer.|False
+T|Apoptosis can be a normal process during development.|True
+T|Necrosis is always a normal physiologic process.|False
+T|Fatty change in the liver can be reversible.|True
+T|Neutrophils are the typical dominant cell of long-standing chronic inflammation.|False
+T|Edema is a collection of excess fluid in the interstitial spaces or body cavities.|True
+T|A transudate typically has a higher protein content than an exudate.|False
+T|Thrombi are formed within the circulation during life.|True
+T|Benign tumors commonly metastasize.|False
+T|Some benign tumors can cause serious harm because of their location.|True
+T|Staging and grading mean exactly the same thing.|False
+T|Loss of function of tumor suppressor genes can contribute to cancer.|True
+T|Oncogenes can arise from proto-oncogenes through activating changes.|True
+T|An elevated tumor marker alone proves a diagnosis of cancer.|False
+T|Granulation tissue and a granuloma are the same thing.|False
+T|Poor blood supply can delay wound healing.|True
+T|Amyloid consists of misfolded proteins deposited in tissues.|True
+T|Anaphylaxis is a form of type IV hypersensitivity.|False
+T|Microscopic examination of tissue is central to many pathologic diagnoses.|True
+I|What term means programmed cell death?|Apoptosis
+I|What term means tissue death caused by loss of blood supply?|Infarction|infarct
+I|What term means an increase in the number of cells?|Hyperplasia
+I|What term means an increase in the size of cells?|Hypertrophy
+I|What type of necrosis has a cheese-like appearance?|Caseous necrosis|caseous|caseation
+I|What do you call a clot that forms inside a blood vessel during life?|Thrombus|thrombosis
+I|What do you call material that travels in the bloodstream and lodges at a distant site?|Embolus|embolism
+I|What is the spread of a malignant tumor to a distant site called?|Metastasis
+I|What is the removal and microscopic examination of living tissue for diagnosis called?|Biopsy
+I|What is the post-mortem examination of a body to find the cause of death called?|Autopsy|necropsy|post-mortem

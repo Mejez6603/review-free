@@ -1,0 +1,104 @@
+@title Criminology Licensure Exam: Law Enforcement
+@subject Criminology Licensure Exam
+@tags practice, criminology, police administration
+
+M|Which law established the Philippine National Police under a reorganized Department of the Interior and Local Government?|Republic Act No. 6975|Republic Act No. 9165|Republic Act No. 157|Republic Act No. 7160
+M|Which law is the PNP Reform and Reorganization Act of 1998?|Republic Act No. 8551|Republic Act No. 6975|Republic Act No. 10867|Republic Act No. 10575
+M|What character does the Constitution require of the national police force?|National in scope and civilian in character|Military in character|Provincial and private|Judicial in character
+M|Which body exercises administrative control and operational supervision over the PNP as provided by law?|National Police Commission|Civil Service Commission|Commission on Audit|Dangerous Drugs Board
+M|What does NAPOLCOM stand for?|National Police Commission|National Police Command|National Patrol Committee|National Policy Council
+M|Who heads the Philippine National Police?|Chief of the PNP|Director of the NBI|Chief Justice|Solicitor General
+M|Under the current rank classification, what is the entry rank for non-commissioned police personnel?|Patrolman or Patrolwoman|Police Lieutenant|Police Corporal|Police Staff Sergeant
+M|Which rank comes immediately above Patrolman?|Police Corporal|Police Staff Sergeant|Police Lieutenant|Police Master Sergeant
+M|Which is the lowest commissioned officer rank among these?|Police Lieutenant|Police Captain|Police Major|Police Colonel
+M|Which rank is immediately above Police Captain?|Police Major|Police Lieutenant|Police Colonel|Police Lieutenant Colonel
+M|What is the highest rank in the PNP?|Police General|Police Colonel|Police Brigadier General|Police Executive Master Sergeant
+M|Which PNP office investigates complaints and conducts inspections to enforce internal discipline?|Internal Affairs Service|Highway Patrol Group|Aviation Security Group|Civil Security Group
+M|Which board is the central receiving entity for citizens' complaints against police officers and members?|People's Law Enforcement Board|Sangguniang Kabataan|Board of Pardons and Parole|Dangerous Drugs Board
+M|Which bureau created under RA 6975 manages district, city and municipal jails?|Bureau of Jail Management and Penology|Bureau of Corrections|Bureau of Immigration|Bureau of Customs
+M|Which agency manages national penitentiaries for prisoners with longer sentences?|Bureau of Corrections|Bureau of Jail Management and Penology|Bureau of Fire Protection|Parole and Probation Administration
+M|Under which department is the Bureau of Corrections?|Department of Justice|Department of the Interior and Local Government|Department of National Defense|Department of Health
+M|Under which department are the Bureau of Jail Management and Penology and the Bureau of Fire Protection?|Department of the Interior and Local Government|Department of Justice|Department of Finance|Department of National Defense
+M|Which office supervises persons placed on probation?|Parole and Probation Administration|Bureau of Fire Protection|National Police Commission|Office of the Ombudsman
+M|Which law reorganized and modernized the National Bureau of Investigation in 2016?|Republic Act No. 10867|Republic Act No. 10575|Republic Act No. 10591|Republic Act No. 10175
+M|Under which department is the National Bureau of Investigation?|Department of Justice|Department of the Interior and Local Government|Department of Foreign Affairs|Department of Transportation
+M|Under Republic Act No. 9165, which agency serves as the implementing arm of the Dangerous Drugs Board?|Philippine Drug Enforcement Agency|Bureau of Customs|National Intelligence Coordinating Agency|Food and Drug Administration
+M|Which body is the policy-making and strategy-formulating body on drug prevention and control?|Dangerous Drugs Board|Philippine Drug Enforcement Agency|National Police Commission|Games and Amusements Board
+M|Which agency enforces immigration laws on the entry and stay of foreigners?|Bureau of Immigration|Bureau of Customs|Bureau of Internal Revenue|Land Transportation Office
+M|Which agency enforces customs laws and guards against smuggling at ports?|Bureau of Customs|Bureau of Immigration|Bureau of Treasury|Bureau of Fisheries
+M|Which armed and uniformed service enforces maritime laws and is under the transportation department?|Philippine Coast Guard|Philippine Marine Corps|PNP Aviation Security Group|Bureau of Fire Protection
+M|Which PNP unit is the main investigative arm for major crimes and organized crime cases?|Criminal Investigation and Detection Group|Health Service|Finance Service|Chaplain Service
+M|Which PNP unit focuses on motor vehicle theft and highway law enforcement?|Highway Patrol Group|Maritime Group|Aviation Security Group|Anti-Cybercrime Group
+M|Which PNP unit handles computer-related offenses?|Anti-Cybercrime Group|Highway Patrol Group|Explosive Ordnance unit only|Civil Security Group
+M|Which laboratory named in Republic Act No. 6975 supports the PNP in examining evidence?|Crime Laboratory|Water Testing Laboratory|Language Laboratory|Food Research Laboratory
+M|Which law is the Cybercrime Prevention Act of 2012?|Republic Act No. 10175|Republic Act No. 10173|Republic Act No. 8792|Republic Act No. 10591
+M|Which law is the Comprehensive Firearms and Ammunition Regulation Act?|Republic Act No. 10591|Republic Act No. 9165|Republic Act No. 11479|Republic Act No. 6539
+M|Which law is the Anti-Terrorism Act of 2020?|Republic Act No. 11479|Republic Act No. 9372|Republic Act No. 10168|Republic Act No. 7080
+M|Which law defines rights of persons arrested, detained or under custodial investigation?|Republic Act No. 7438|Republic Act No. 6975|Republic Act No. 8551|Republic Act No. 9344
+M|Which law is the Juvenile Justice and Welfare Act?|Republic Act No. 9344|Republic Act No. 7610|Republic Act No. 9262|Republic Act No. 7438
+M|What term does RA 9344 use for a child alleged to have committed an offense?|Child in conflict with the law|Juvenile delinquent convict|Child offender for life|Minor prisoner
+M|Which PNP desk is set up to handle cases involving women and children?|Women and Children Protection Desk|Warrant and Court Desk only|Lost and Found Desk|Firearms Licensing Desk
+M|Who is widely called the father of modern policing?|Sir Robert Peel|August Vollmer|Cesare Lombroso|Cesare Beccaria
+M|In what year was the London Metropolitan Police established?|1829|1776|1901|1945
+M|Who is often called the father of modern police professionalism in the United States?|August Vollmer|Robert Peel|Edwin Sutherland|Hans Gross
+M|Which idea is among the principles of policing issued to new London police officers from 1829?|The police are the public and the public are the police|Force should be the first response|Police success is measured by the number of arrests alone|Police need no public approval
+M|Which principle means each officer should answer to only one supervisor at a time?|Unity of command|Span of control|Delegation of blame|Specialization
+M|Which principle limits the number of subordinates a supervisor can effectively direct?|Span of control|Unity of command|Chain of custody|Territoriality
+M|Which term refers to the line of authority from top to bottom of an organization?|Chain of command|Chain of custody|Span of control|Duty roster
+M|Which management function sets goals and the courses of action to reach them?|Planning|Staffing|Reporting|Budget auditing only
+M|Which management function arranges people and resources into a structure?|Organizing|Planning|Evaluating|Reporting
+M|Which police function is often called the backbone of police work?|Patrol|Records keeping|Training|Procurement
+M|Which patrol method is generally best for close contact with the community?|Foot patrol|Air patrol|Marine patrol|Remote camera review
+M|Which patrol method covers large areas quickly and carries equipment?|Mobile vehicle patrol|Foot patrol|Fixed post only|Desk duty
+M|What is a main aim of visible patrol?|Preventing crime by reducing opportunity|Increasing the number of victims|Replacing courts|Collecting taxes
+M|Which approach builds partnership between police and residents to solve local problems?|Community policing|Reactive isolation|Military occupation|Private policing only
+M|Who is credited with problem-oriented policing?|Herman Goldstein|August Vollmer|Travis Hirschi|Robert Merton
+M|What does the SARA problem-solving model stand for?|Scanning, analysis, response and assessment|Search, arrest, report and appeal|Security, alert, response and action|Survey, audit, review and approval
+M|Which theory holds that signs of disorder left unaddressed can invite more serious problems?|Broken windows theory|Labeling theory|Strain theory|Differential association theory
+M|Who are the authors of the 1982 broken windows article?|James Q. Wilson and George Kelling|Marcus Felson and Lawrence Cohen|Clifford Shaw and Henry McKay|Sheldon and Eleanor Glueck
+M|According to routine activity theory, which three elements come together in a crime?|A motivated offender, a suitable target and the absence of a capable guardian|A judge, a witness and a record|Poverty, age and gender|A weapon, a vehicle and darkness
+M|What does CPTED stand for?|Crime Prevention Through Environmental Design|Crime Processing Through Evidence Data|Community Police Training and Education Division|Control of Persons Through Electronic Devices
+M|Which is an example of environmental crime prevention?|Improving lighting and visibility|Removing all street lights|Hiding entrances from view|Leaving property unmarked and unlocked
+M|What is the official police logbook of reported incidents commonly called?|Police blotter|Court docket|Payroll ledger|Property title
+M|What is a written order directing an officer to take a person into custody called?|Warrant of arrest|Search request letter|Subpoena duces tecum|Notice of hearing
+M|Who issues a warrant of arrest?|A judge|A police officer|A barangay tanod|A private security guard
+M|What documents the movement and handling of evidence from collection to court?|Chain of custody|Chain of command|Duty detail|Morning report only
+M|Which international police organization has its headquarters in Lyon, France?|INTERPOL|ASEANAPOL|Europol|UNODC
+M|Which regional organization links police forces of Southeast Asian countries?|ASEANAPOL|INTERPOL only|AFRIPOL|Europol
+M|Where is the ASEANAPOL Secretariat based?|Kuala Lumpur|Manila|Bangkok|Jakarta
+M|Which institution is the premier degree-granting school for future PNP officers?|Philippine National Police Academy|Philippine Military Academy|Philippine Merchant Marine Academy|Development Academy of the Philippines
+M|Which college runs training for police, fire and jail personnel?|Philippine Public Safety College|National Defense College only|Philippine Judicial Academy|Civil Service Institute
+M|Which local official may exercise operational supervision and control over police units in a city or municipality as provided by law?|The city or municipal mayor|The barangay secretary|The school principal|The municipal treasurer
+M|What guides how much force police may lawfully use?|Necessity and proportionality|The officer's anger|The suspect's social status|The time of day only
+M|Which type of police report is prepared to record what happened in an incident?|Incident report|Leave form|Purchase request|Performance bonus slip
+M|Which of these is a core function of police patrol?|Responding to calls for assistance|Deciding the guilt of an accused|Passing city ordinances|Granting pardons
+T|The Constitution calls for one police force that is national in scope and civilian in character.|True
+T|The PNP is a branch of the Armed Forces of the Philippines.|False
+T|The Bureau of Fire Protection was established under RA 6975.|True
+T|The National Bureau of Investigation is under the Department of the Interior and Local Government.|False
+T|The police may disregard the rights of a person under custodial investigation when a case is serious.|False
+T|Crime prevention is one of the functions of police work.|True
+T|Patrol officers are often among the first to respond to incidents.|True
+T|Community trust can help police obtain information.|True
+T|A police officer can issue a search warrant.|False
+T|Evidence handling should be documented.|True
+T|Unity of command means an officer should take conflicting orders from many supervisors.|False
+T|An overly wide span of control can make supervision harder.|True
+T|Probation is the same as being held in a city jail.|False
+T|The PDEA was created under the Comprehensive Dangerous Drugs Act of 2002.|True
+T|Human rights are part of professional law enforcement.|True
+T|Robert Peel is associated with the creation of London's Metropolitan Police.|True
+T|The Bureau of Corrections and the BJMP are the same agency.|False
+T|Children in conflict with the law are to be treated exactly like adult offenders.|False
+T|Accurate reports can be important in later investigation and court proceedings.|True
+T|Foot patrol generally covers a larger area faster than vehicle patrol.|False
+I|What does PNP stand for?|Philippine National Police
+I|What does PDEA stand for?|Philippine Drug Enforcement Agency
+I|What does BJMP stand for?|Bureau of Jail Management and Penology
+I|What does NBI stand for?|National Bureau of Investigation
+I|Who is considered the father of modern policing? Give the full name or last name.|Robert Peel|Sir Robert Peel|Peel
+I|What police activity is called the backbone of police operations?|Patrol|patrolling
+I|What principle means having only one immediate superior?|Unity of command
+I|What is the police logbook of incidents called?|Blotter|police blotter
+I|What is the common short name of the International Criminal Police Organization?|INTERPOL
+I|What policing approach stresses partnership with residents?|Community policing|community-oriented policing

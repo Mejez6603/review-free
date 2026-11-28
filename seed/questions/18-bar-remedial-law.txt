@@ -1,0 +1,104 @@
+@title Bar Exam Review: Remedial Law
+@subject Bar Exam
+@tags practice, for lawyers, procedure, evidence
+
+M|How is a civil action commenced?|By filing the original complaint in court|By serving a demand letter|By holding a pre-trial|By serving summons
+M|What is a cause of action?|The act or omission by which a party violates a right of another|The relief written in a judgment|The evidence presented at trial|The place where a suit is filed
+M|Who is a real party in interest?|The party who stands to be benefited or injured by the judgment|Any lawyer in the case|Any witness|The judge hearing the case
+M|Which party is one without whom no final determination of the action can be had?|Indispensable party|Pro forma party|Nominal witness|Amicus curiae
+M|Where is the venue of a real action generally laid?|Where the real property or a portion of it is situated|Where the plaintiff's lawyer holds office|Wherever the defendant chooses|Only in Manila
+M|For personal actions, where is venue generally laid?|Where the plaintiff or defendant resides, at the plaintiff's election|Only where the contract was printed|Wherever a witness lives|Only where the defendant was born
+M|Under the 2019 amended Rules of Civil Procedure, how long does a defendant generally have to answer after service of summons?|30 calendar days|10 calendar days|15 calendar days|60 calendar days
+M|What is the writ by which the court notifies a defendant of the action and requires an answer?|Summons|Subpoena duces tecum|Writ of execution|Warrant of arrest
+M|What may a court do, upon motion with notice and proof of failure to answer, when a defending party fails to answer in time?|Declare the party in default|Convict the party|Dismiss the plaintiff's complaint automatically|Issue a warrant of arrest
+M|Which counterclaim is generally barred if not set up in the same action when required?|Compulsory counterclaim|Permissive counterclaim|Counterclaim not yet mature|Counterclaim needing an absent third party over whom jurisdiction cannot be acquired
+M|Which pleading lets a defendant bring in a non-party for contribution, indemnity or other relief related to the claim?|Third-party complaint|Cross-claim|Reply|Intervention by the judge
+M|Which is a claim by one party against a co-party arising from the same transaction or occurrence?|Cross-claim|Counterclaim|Third-party complaint|Rejoinder
+M|Which must accompany an initiatory pleading to address multiple cases on the same issues?|Certification against forum shopping|Certificate of good moral character|Police clearance|Tax declaration
+M|Which remedy lets a person with a legal interest become a party to a pending case?|Intervention|Interpleader|Replevin|Garnishment
+M|Which special civil action is used when conflicting claimants assert rights to the same subject and the holder claims no interest?|Interpleader|Declaratory relief|Quo warranto|Expropriation
+M|When is a petition for declaratory relief generally filed?|Before a breach or violation of the instrument or statute|Only after judgment on the breach|After execution of a judgment|Only on appeal
+M|Which special civil action challenges a person's right to hold a public office or franchise?|Quo warranto|Mandamus|Prohibition|Interpleader
+M|Which writ compels performance of a ministerial duty?|Mandamus|Certiorari|Prohibition|Habeas data
+M|Which remedy seeks to stop a tribunal or officer from proceeding without or in excess of jurisdiction?|Prohibition|Mandamus|Replevin|Interpleader
+M|Within what period is a petition for certiorari under Rule 65 generally filed from notice of the assailed judgment, order or resolution?|60 days|15 days|30 days|90 days
+M|Which questions may generally be raised in a petition for review on certiorari to the Supreme Court under Rule 45?|Questions of law|Pure questions of fact|Questions of public opinion|Questions on witness appearance only
+M|What is the usual period to file a Rule 45 petition from notice of the judgment or denial of reconsideration, before any allowed extension?|15 days|10 days|45 days|60 days
+M|In an ordinary appeal by notice of appeal from a final judgment, what is the usual period?|15 days|5 days|45 days|90 days
+M|When a record on appeal is required, what is the usual period to appeal?|30 days|10 days|15 days|90 days
+M|Under the fresh period rule, how long does a party get to appeal after notice of denial of a timely motion for new trial or reconsideration?|A fresh period of 15 days|Only the unused days|5 days|No time at all
+M|Within how many years from entry may a final judgment generally be executed on motion?|Five years|One year|Ten years|Twenty years
+M|After the period for execution by motion lapses, how is a judgment generally enforced before it is barred?|By an independent action|By a new notice of appeal|By a police order|By a motion to dismiss
+M|Which are grounds for annulment of judgment under Rule 47?|Extrinsic fraud and lack of jurisdiction|Intrinsic error of fact and delay|Excusable neglect only|Newly found opinions
+M|Which is a provisional remedy?|Preliminary attachment|Petition for review|Appeal by notice|Probate of a will
+M|Which provisional remedy allows recovery of possession of personal property before judgment?|Replevin|Receivership|Support pendente lite|Preliminary injunction against a court
+M|Which provisional remedy appoints a person to take charge of property in litigation?|Receivership|Attachment|Replevin|Garnishment only
+M|What is the effective period of a temporary restraining order issued by a Regional Trial Court, including any initial 72 hours?|20 days|5 days|60 days|90 days
+M|What is the effective period of a temporary restraining order issued by the Court of Appeals?|60 days|20 days|30 days|90 days
+M|Which action recovers possession of property when the defendant's possession was unlawful from the start through force, intimidation, threat, strategy or stealth?|Forcible entry|Unlawful detainer|Accion reivindicatoria only|Expropriation
+M|Within what period must forcible entry or unlawful detainer generally be filed?|One year from the legally reckoned date|Five years|Ten years|Thirty years
+M|Which mode of discovery involves written questions served on an adverse party?|Interrogatories to parties|Physical examination|Ocular inspection|Subpoena ad testificandum
+M|What may happen to a matter in a proper request for admission if the receiving party fails to respond in time?|It may be deemed admitted|It is automatically denied|The case ends in acquittal|The request becomes evidence of a crime
+M|Which judgment may be rendered when the answer fails to tender an issue or admits the material allegations?|Judgment on the pleadings|Default judgment in a criminal case|Judgment of acquittal|Judgment by compromise
+M|Which judgment is proper when there is no genuine issue of material fact apart from the amount of damages?|Summary judgment|Judgment on a demurrer in criminal law|Judgment by default|Nunc pro tunc order
+M|What is the quantum of proof for conviction in a criminal case?|Proof beyond reasonable doubt|Preponderance of evidence|Substantial evidence|Probable cause
+M|What is the usual quantum of proof in civil cases?|Preponderance of evidence|Proof beyond reasonable doubt|Substantial evidence|Absolute certainty
+M|What is the quantum of evidence generally used in administrative cases?|Substantial evidence|Proof beyond reasonable doubt|Overwhelming evidence|Absolute certainty
+M|When is evidence admissible under the Rules on Evidence?|When it is relevant to the issue and not excluded by the Constitution, law or rules|Whenever it is interesting|Only when it is written|Whenever one party offers it
+M|What did the 2019 amendments call the former best evidence rule?|Original Document Rule|Parol Evidence Rule|Hearsay Rule|Chain of Custody Rule
+M|Which rule generally bars evidence of prior or simultaneous terms to change a written agreement between the parties?|Parol Evidence Rule|Original Document Rule|Res inter alios acta|Dead Man's Statute
+M|What is generally inadmissible as an out-of-court statement offered to prove the truth of what it asserts, unless an exception applies?|Hearsay|Object evidence|Judicial admission|Direct testimony in court
+M|Which hearsay exception concerns statements made under consciousness of impending death about its cause and surrounding circumstances?|Dying declaration|Ancient document|Learned treatise|Business record
+M|What may a court recognize without the introduction of evidence, as allowed by the rules?|Matters of judicial notice|All rumors|Any social media post|A party's unproven claim
+M|What kind of admission made in pleadings or during the case generally needs no further proof?|Judicial admission|Extrajudicial rumor|Offer of compromise in a civil case|Hearsay statement
+M|Which privilege generally protects confidential communications between an attorney and client?|Attorney-client privilege|Executive clemency|Parol evidence privilege|Newsroom privilege
+M|What is the sworn written statement charging a person with an offense, subscribed by the offended party, a peace officer or a public officer charged with enforcement?|Complaint|Information|Judgment|Bail bond
+M|What is the written accusation subscribed by the prosecutor and filed with the court?|Information|Complaint-affidavit only|Summons|Demurrer
+M|Which is a lawful warrantless arrest situation?|The person is committing an offense in the arresting person's presence|The person looks unfamiliar|A rumor names the person|The person refuses to chat with police
+M|What is the security given for the release of a person in custody, conditioned on appearance when required?|Bail|Fine|Damages|Docket fee
+M|What happens if an accused refuses to enter a plea at arraignment?|A plea of not guilty is entered|A plea of guilty is entered|The case is dismissed forever|The accused is sentenced at once
+M|What is the stage where the accused is informed of the charge and asked to plead?|Arraignment|Pre-trial only|Promulgation|Inquest
+M|Which motion by the accused after the prosecution rests challenges the sufficiency of its evidence?|Demurrer to evidence|Motion to quash the arrest of a witness|Reply brief|Petition for probate
+M|What happens if an accused files a demurrer to evidence without leave of court and it is denied?|The accused waives the right to present evidence|The accused is automatically acquitted|The trial restarts|The prosecution loses its evidence
+M|Which filing generally challenges a defective information on grounds such as the facts not constituting an offense, usually before plea?|Motion to quash|Motion for execution|Petition for review of a will|Notice of lis pendens
+M|What is generally the period to appeal a judgment in a criminal case?|15 days from promulgation or notice of the final order|60 days from arrest|5 days from arraignment|1 year from the offense
+M|Which proceeding proves a will's due execution and the testator's capacity?|Probate|Expropriation|Replevin|Interpleader
+M|Who is appointed by a will to carry out its provisions?|Executor|Administrator appointed in intestacy|Guardian ad litem only|Sheriff
+M|What is the remedy to relieve a person from unlawful restraint of liberty?|Habeas corpus|Mandamus|Quo warranto|Replevin
+M|For many disputes between residents of the same city or municipality, what is generally required before filing in court?|Barangay conciliation under the Katarungang Pambarangay system|Approval by the city council|A criminal conviction|Permission from the Supreme Court
+M|Which Rule 38 remedy seeks relief from a final judgment because of fraud, accident, mistake or excusable negligence?|Petition for relief from judgment|Declaratory relief|Interpleader|Petition for probate
+M|Within what period must a motion for new trial or reconsideration of a trial court judgment generally be filed in an ordinary civil action?|Within the period for taking an appeal|Within one year from entry|Only before pre-trial|Within five years
+M|Which evidence is addressed to the senses of the court?|Object evidence|Testimonial evidence|Hearsay evidence|Documentary evidence offered only for its contents
+M|What is evidence of facts from which the existence of a fact in issue may be inferred?|Circumstantial evidence|Direct evidence|Judicial admission|Conclusive presumption
+M|Which special civil action is used to take private property for public use through the courts?|Expropriation|Replevin|Interpleader|Quo warranto
+M|To which facts may an ordinary witness generally testify?|Facts the witness knows from personal knowledge|Any rumor the witness believes|Facts the witness only guesses|Anything counsel suggests
+T|Jurisdiction over the subject matter is conferred by law.|True
+T|Parties can create subject-matter jurisdiction by agreement.|False
+T|Venue in civil cases can be agreed upon in writing when the stipulation meets the rules.|True
+T|A court may declare a defendant in default in an action for declaration of nullity of marriage.|False
+T|An accused is presumed innocent until the contrary is proved.|True
+T|A judgment of acquittal can ordinarily be appealed by the prosecution to obtain a conviction.|False
+T|Proof beyond reasonable doubt requires absolute certainty.|False
+T|The burden of proof and the burden of evidence are identical in every respect.|False
+T|Leading questions are generally allowed on cross-examination.|True
+T|Leading questions are always allowed on direct examination.|False
+T|Facts judicially admitted generally need no proof.|True
+T|An application for bail is the same as an admission of guilt.|False
+T|No will shall pass property unless it is proved and allowed in the proper court.|True
+T|Certiorari under Rule 65 is a general substitute for a lost appeal.|False
+T|Mandamus can ordinarily dictate how discretionary judgment must be exercised.|False
+T|Counsel's confidential legal advice can fall within attorney-client privilege.|True
+T|A preliminary injunction may be granted without any notice and hearing.|False
+T|Summary judgment is proper when genuine material factual disputes require trial.|False
+T|Execution generally issues after a judgment becomes final and executory, subject to rules on execution pending appeal.|True
+T|An offer of compromise in a civil case is generally treated as an admission of liability.|False
+I|What writ notifies a defendant of a civil action and requires a response?|Summons
+I|What Latin term refers to a matter already judged that bars relitigation?|Res judicata
+I|What Latin term refers to another action pending between the same parties for the same cause?|Litis pendentia
+I|What term describes the place where an action is to be filed?|Venue
+I|What provisional remedy seeks recovery of personal property before judgment?|Replevin
+I|What do you call the court proceeding that proves and allows a will?|Probate
+I|What is the formal reading of the charge and taking of the plea called?|Arraignment
+I|What type of subpoena requires a person to bring documents or things?|Subpoena duces tecum|duces tecum
+I|What security allows temporary release of a person in custody?|Bail
+I|What writ is used to compel a ministerial duty?|Mandamus

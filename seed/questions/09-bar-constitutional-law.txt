@@ -32,7 +32,7 @@ M|Which officials are removable by impeachment?|President, Vice President, Supre
 M|What is the maximum initial period of martial law or suspension of the privilege of the writ of habeas corpus proclaimed by the President?|60 days|30 days|90 days|One year
 M|Within how many hours must the President report to Congress after proclaiming martial law?|48 hours|24 hours|72 hours|12 hours
 M|On what grounds may the President proclaim martial law?|Invasion or rebellion, when public safety requires it|Any labor strike|Economic recession|Election disputes
-M|Within how many days must the Supreme Court decide on the sufficiency of the factual basis of martial law?|30 days|10 days|60 days|90 days
+M|Within how many days from the filing of a citizen's petition must the Supreme Court decide on the sufficiency of the factual basis of martial law?|30 days|10 days|60 days|90 days
 M|Which needs the concurrence of at least two-thirds of all the Senators to be valid and effective?|A treaty or international agreement entered into by the Government|An appointment of an Executive Secretary|A pardon granted after conviction|An order calling out the armed forces
 M|When may the President grant pardons?|After conviction by final judgment|Before a case is filed|During trial only|Only before sentencing
 M|In which cases may the President NOT grant pardon, reprieve or commutation?|Cases of impeachment|Cases of theft|Cases of estafa|Cases of homicide

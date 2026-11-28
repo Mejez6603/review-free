@@ -1,0 +1,104 @@
+@title Teachers' Licensure Exam: Professional Education
+@subject Teachers' Licensure Exam
+@tags practice, LET, education
+
+M|Which law is the Philippine Teachers Professionalization Act of 1994?|Republic Act No. 7836|Republic Act No. 4670|Republic Act No. 9155|Republic Act No. 10533
+M|Which law is the Magna Carta for Public School Teachers?|Republic Act No. 4670|Republic Act No. 7836|Republic Act No. 10627|Republic Act No. 9155
+M|Which law is the Enhanced Basic Education Act of 2013, known for K to 12?|Republic Act No. 10533|Republic Act No. 9155|Republic Act No. 7722|Republic Act No. 7796
+M|Which law is the Governance of Basic Education Act of 2001?|Republic Act No. 9155|Republic Act No. 10533|Republic Act No. 7836|Republic Act No. 4670
+M|Which law is the Anti-Bullying Act of 2013?|Republic Act No. 10627|Republic Act No. 7610|Republic Act No. 9262|Republic Act No. 11036
+M|Which law created TESDA?|Republic Act No. 7796|Republic Act No. 7722|Republic Act No. 9155|Republic Act No. 10533
+M|Which law created the Commission on Higher Education?|Republic Act No. 7722|Republic Act No. 7796|Republic Act No. 4670|Republic Act No. 10627
+M|Which article of the 1987 Constitution includes provisions on education?|Article XIV|Article III|Article VI|Article XI
+M|Which philosophy stresses teaching a core of essential skills and knowledge?|Essentialism|Existentialism|Progressivism|Social reconstructionism
+M|Which philosophy stresses enduring truths and great works?|Perennialism|Progressivism|Pragmatism|Reconstructionism
+M|Which philosophy stresses learning by experience and the learner's interests?|Progressivism|Perennialism|Essentialism|Idealism
+M|Which philosophy sees schools as agents for changing society?|Social reconstructionism|Perennialism|Essentialism|Realism
+M|Which philosophy stresses individual choice and responsibility for one's own meaning?|Existentialism|Essentialism|Realism|Perennialism
+M|Who is most associated with learning by doing and progressive education?|John Dewey|Plato|Edward Thorndike|Johann Herbart
+M|Who described the mind at birth as a blank slate?|John Locke|Jean-Jacques Rousseau|Immanuel Kant|Friedrich Froebel
+M|Who is known as the founder of the kindergarten?|Friedrich Froebel|Maria Montessori|Johann Pestalozzi|John Comenius
+M|Who developed a method using a prepared environment and self-directed activity for young children?|Maria Montessori|Jerome Bruner|B. F. Skinner|Robert Gagne
+M|Who proposed the Zone of Proximal Development?|Lev Vygotsky|Jean Piaget|Albert Bandura|David Ausubel
+M|What is temporary support that is gradually removed as a learner becomes capable?|Scaffolding|Shaping by punishment|Tracking|Norming
+M|Who proposed the use of advance organizers in meaningful learning?|David Ausubel|Robert Gagne|Lawrence Kohlberg|Ivan Pavlov
+M|Who is associated with discovery learning and the spiral curriculum?|Jerome Bruner|Edward Thorndike|Erik Erikson|Abraham Maslow
+M|Who proposed nine events of instruction?|Robert Gagne|Benjamin Bloom|Ralph Tyler|Edgar Dale
+M|What is the first of Gagne's nine events of instruction?|Gaining attention|Assessing performance|Providing feedback|Presenting the content
+M|Who is known for the Cone of Experience?|Edgar Dale|Hilda Taba|William Kilpatrick|Howard Gardner
+M|Who proposed stages of moral development?|Lawrence Kohlberg|Sigmund Freud only|Arnold Gesell|Urie Bronfenbrenner
+M|Who proposed the ecological systems theory of development?|Urie Bronfenbrenner|Lev Vygotsky|Robert Havighurst|Jean Piaget
+M|In Bronfenbrenner's model, which system includes the child's family and classroom?|Microsystem|Exosystem|Macrosystem|Chronosystem
+M|Which of Thorndike's laws says a connection is strengthened when followed by a satisfying result?|Law of effect|Law of readiness|Law of exercise|Law of primacy
+M|In Piaget's theory, fitting new information into an existing schema is called what?|Assimilation|Accommodation|Equilibration only|Conservation
+M|Changing a schema to fit new information is called what?|Accommodation|Assimilation|Centration|Seriation
+M|A child understands that the amount of water stays the same in a differently shaped glass. What has the child developed?|Conservation|Object permanence|Egocentrism|Animism
+M|Which kind of motivation comes from interest in the task itself?|Intrinsic motivation|Extrinsic motivation|Coercion|Token motivation
+M|What is the highest level of the revised Bloom's cognitive taxonomy?|Creating|Evaluating|Analyzing|Applying
+M|What is the lowest level of the revised Bloom's cognitive taxonomy?|Remembering|Understanding|Applying|Analyzing
+M|In the revised taxonomy, using a procedure in a new situation belongs to which level?|Applying|Remembering|Creating|Evaluating
+M|Which is the lowest level of Krathwohl's affective domain?|Receiving|Responding|Valuing|Organization
+M|Which is the highest level of Krathwohl's affective domain?|Characterization by a value|Valuing|Responding|Receiving
+M|Which domain includes physical and motor skills?|Psychomotor|Cognitive|Affective|Social
+M|What do the letters in a SMART objective commonly include for M?|Measurable|Memorable|Moral|Modern
+M|In the ABCD format of objectives, what does the C stand for?|Condition|Content|Curriculum|Competition
+M|Which is a measurable learning verb?|List|Appreciate|Understand|Know
+M|Which strategy has students work in small groups with shared goals and individual accountability?|Cooperative learning|Lecture|Silent drill|Independent seatwork
+M|In which technique do students become experts on one part and then teach their home group?|Jigsaw|Think-pair-share|Round robin recitation|Direct drill
+M|Which approach moves from specific examples to a general rule?|Inductive|Deductive|Expository only|Rote
+M|Which approach states a rule first, then applies it to examples?|Deductive|Inductive|Discovery|Experiential
+M|What is differentiated instruction?|Adjusting content, process, product or environment to learners' needs|Giving identical tasks at one pace to all|Grouping permanently by ability|Teaching only advanced learners
+M|What does inclusive education aim to do?|Welcome and support all learners, including those with disabilities, in learning|Separate all learners with disabilities permanently|Admit only high achievers|Remove individual support
+M|What is wait time in questioning?|The pause that gives learners time to think before a response|Time before class starts|The length of a break|Time for taking attendance
+M|What is the best first step for preventing classroom behavior problems?|Set clear routines and expectations early|Punish the whole class daily|Ignore all behavior|Change the rules every day
+M|Which curriculum is the unintended learning from school culture and routines?|Hidden curriculum|Written curriculum|Taught curriculum|Assessed curriculum
+M|Whose curriculum model begins with four basic questions, starting with the school's purposes?|Ralph Tyler|Hilda Taba|Galen Saylor|Peter Oliva
+M|Whose curriculum model is inductive, with teachers starting by creating teaching units?|Hilda Taba|Ralph Tyler|Franklin Bobbitt|John Dewey
+M|Which assessment is used during instruction to monitor progress and guide teaching?|Formative assessment|Summative assessment|Placement for hiring|Norm publishing
+M|Which assessment judges achievement at the end of a period of instruction?|Summative assessment|Formative assessment|Diagnostic assessment|Readiness check
+M|Which assessment identifies learning difficulties and prior knowledge before or during teaching?|Diagnostic assessment|Summative assessment|Terminal assessment|Final grading
+M|Which interpretation compares a learner's score with the performance of other learners?|Norm-referenced|Criterion-referenced|Self-referenced|Content-free
+M|Which interpretation compares performance with a set standard or objective?|Criterion-referenced|Norm-referenced|Percentile ranking|Class ranking
+M|What is a two-way chart used to plan a test by content and cognitive level?|Table of specifications|Sociogram|Frequency polygon|Anecdotal record
+M|Which refers to how well a test measures what it intends to measure?|Validity|Reliability|Usability|Objectivity
+M|Which refers to consistency of results?|Reliability|Validity|Relevance|Difficulty
+M|If 90 percent of students answer an item correctly, how is the item best described?|Easy|Very difficult|Impossible to judge as easy or hard|Invalid for certain
+M|What does a negative discrimination index suggest?|More low scorers than high scorers answered the item correctly|The item is perfect|All students answered correctly|The test is very reliable
+M|Which scoring tool lists criteria with described performance levels?|Rubric|Seating chart|Class register|Lesson plan
+M|Which is a purposeful collection of student work showing progress and achievement?|Portfolio|Table of specifications|Report card only|Class roster
+M|Which measure of central tendency is most affected by extreme scores?|Mean|Median|Mode|Midpoint rank
+M|What does a percentile rank of 80 mean?|The score is equal to or higher than about 80 percent of the comparison group|The student answered 80 percent correctly|The student is 80th in class|The student failed 20 items
+M|In a positively skewed score distribution, where do most scores cluster?|At the lower end|At the higher end|Exactly in the middle|At no point
+M|Which test item type is generally best for measuring the ability to organize ideas?|Essay|True or false|Matching|Simple recall completion
+M|Which educational technology practice is most sound?|Choose tools that support the learning objective|Use a tool only because it is new|Replace all teaching with slides|Ignore learners' access to devices
+M|What is reflective teaching?|Examining one's own practice to improve it|Repeating the same lesson without change|Teaching with mirrors|Avoiding feedback
+T|Formative assessment results should be used to improve teaching and learning.|True
+T|A test can be reliable without being valid.|True
+T|A valid test result need not be consistent at all.|False
+T|Public humiliation is a recommended classroom management technique.|False
+T|Learners differ in readiness, interests and background.|True
+T|The verb "appreciate" is easy to measure directly.|False
+T|Corporal punishment is an acceptable form of discipline in Philippine schools.|False
+T|Prior knowledge influences new learning.|True
+T|Feedback is most useful when it is specific and timely.|True
+T|Teaching to one learning style only is proven to guarantee higher achievement.|False
+T|Passing the licensure examination is generally part of becoming a registered professional teacher.|True
+T|A teacher should keep sensitive learner information confidential.|True
+T|The mother tongue can help young learners build early understanding.|True
+T|A lesson's activities should be aligned with its objectives and assessment.|True
+T|Norm-referenced grading compares learners only with a fixed mastery standard.|False
+T|Positive reinforcement can increase a desired behavior.|True
+T|The Zone of Proximal Development refers to tasks a learner can already do with complete ease.|False
+T|Parents and the community can be partners in learners' education.|True
+T|The median divides an ordered set of scores into two equal halves.|True
+T|The Constitution requires institutions of higher learning to enjoy academic freedom.|True
+I|What do you call the temporary support a teacher gives and gradually removes?|Scaffolding|scaffold
+I|What is the first level of the revised Bloom's taxonomy?|Remembering|remember
+I|What is the term for a scoring guide with criteria and performance levels?|Rubric|rubrics
+I|What three-letter abbreviation stands for the Zone of Proximal Development?|ZPD
+I|What do you call the most frequently occurring score?|Mode
+I|What type of assessment happens during instruction to guide it?|Formative assessment|formative
+I|What type of assessment is given at the end to judge learning?|Summative assessment|summative
+I|What is the term for motivation that comes from within?|Intrinsic motivation|intrinsic
+I|Who proposed the theory of multiple intelligences?|Howard Gardner|Gardner
+I|What does LET stand for in teacher licensing?|Licensure Examination for Teachers|Licensure Exam for Teachers

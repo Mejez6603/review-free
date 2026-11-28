@@ -1,0 +1,104 @@
+@title Psychometrician Exam: Abnormal Psychology
+@subject Psychology
+@tags practice, psychology, board review
+
+M|Which manual published by the American Psychiatric Association classifies mental disorders?|Diagnostic and Statistical Manual of Mental Disorders|Merck Veterinary Manual|Physicians' Desk Reference|Publication Manual of the APA
+M|Which classification system is published by the World Health Organization?|International Classification of Diseases|Diagnostic and Statistical Manual|Strong Interest Inventory|Mental Measurements Yearbook
+M|Which law is the Philippine Mental Health Act?|Republic Act No. 11036|Republic Act No. 10029|Republic Act No. 9165|Republic Act No. 9262
+M|Which law regulates the practice of psychology in the Philippines?|Republic Act No. 10029|Republic Act No. 11036|Republic Act No. 7836|Republic Act No. 9173
+M|Which are commonly listed criteria in the "four Ds" of abnormality?|Deviance, distress, dysfunction and danger|Delay, doubt, debt and denial|Diet, drugs, duty and dreams|Defense, drive, desire and death
+M|What does comorbidity mean?|The presence of two or more disorders in the same person|A disorder that has fully resolved|A death caused by a disorder|The cost of treatment
+M|What does prevalence refer to?|The proportion of a population with a condition at a given time or period|Only new cases in a period|The cause of a disorder|The severity of one case
+M|What does incidence refer to?|New cases arising during a given period|All existing cases|The number of people recovered|The number of therapists
+M|What does etiology mean?|The study of causes|The expected course|The method of treatment|The list of symptoms
+M|What does prognosis mean?|The predicted course and outcome|The cause of a disorder|A group of symptoms|The first interview
+M|Which model explains disorders as an interaction of vulnerability and life stress?|Diathesis-stress model|Token economy model|Structural family model|Opponent-process model
+M|For a major depressive episode, how long must symptoms generally persist at minimum?|Two weeks|Two days|Two months|Six months
+M|Which symptom must be among those present for a major depressive episode?|Depressed mood or loss of interest or pleasure|Hallucinations|Panic attacks|Compulsions
+M|In adults, persistent depressive disorder requires depressed mood for at least how long?|Two years|Two weeks|Six months|One year
+M|What is the usual minimum duration of a manic episode, unless hospitalization is needed?|One week|One day|Two weeks|One month
+M|What is the minimum duration of a hypomanic episode?|Four consecutive days|One day|Two weeks|One month
+M|Which diagnosis requires at least one manic episode?|Bipolar I disorder|Bipolar II disorder|Cyclothymic disorder|Persistent depressive disorder
+M|Which diagnosis involves hypomanic and major depressive episodes without a manic episode?|Bipolar II disorder|Bipolar I disorder|Cyclothymic disorder|Major depressive disorder
+M|In adults, cyclothymic disorder requires fluctuating mood symptoms for at least how long?|Two years|Two weeks|Six months|One month
+M|Generalized anxiety disorder requires excessive worry on more days than not for at least how long?|Six months|Two weeks|One month|Two years
+M|What is a hallmark of panic disorder?|Recurrent unexpected panic attacks with persistent concern or behavior change|Worry about contamination only|Fear limited to one animal|Repeated checking rituals
+M|Which disorder involves marked fear of situations where escape might be difficult or help unavailable?|Agoraphobia|Social anxiety disorder|Specific phobia, animal type|Separation anxiety disorder
+M|Which disorder involves marked fear of being scrutinized by others?|Social anxiety disorder|Agoraphobia|Panic disorder|Illness anxiety disorder
+M|What are obsessions?|Recurrent, intrusive and unwanted thoughts, urges or images|Repetitive behaviors done to reduce anxiety|False perceptions without a stimulus|Gaps in memory
+M|What are compulsions?|Repetitive behaviors or mental acts a person feels driven to perform|Fixed false beliefs|Sudden surges of fear|Unwanted images only
+M|Which disorder involves preoccupation with perceived defects in physical appearance?|Body dysmorphic disorder|Anorexia nervosa|Illness anxiety disorder|Conversion disorder
+M|Which disorder involves recurrent pulling out of one's hair?|Trichotillomania|Excoriation disorder|Pica|Kleptomania
+M|For a PTSD diagnosis, symptoms must last more than how long?|One month|One day|One week|Six months
+M|Acute stress disorder is diagnosed when symptoms last how long after trauma?|Three days to one month|Less than one day|One to six months|More than one year
+M|Which is a core symptom group of PTSD?|Intrusion symptoms|Grandiosity|Disorganized speech as a requirement|Binge eating
+M|Which disorder involves emotional or behavioral symptoms in response to an identifiable stressor that do not meet another disorder's criteria?|Adjustment disorder|Reactive attachment disorder|Dissociative fugue|Intermittent explosive disorder
+M|Which disorder involves two or more distinct personality states with memory gaps?|Dissociative identity disorder|Schizophrenia|Borderline personality disorder|Bipolar disorder
+M|Which disorder involves inability to recall important autobiographical information, usually about trauma or stress?|Dissociative amnesia|Delirium|Depersonalization disorder|Korsakoff syndrome only
+M|Which disorder involves persistent feelings of detachment from oneself while reality testing stays intact?|Depersonalization/derealization disorder|Schizophrenia|Delusional disorder|Dissociative identity disorder
+M|Which disorder involves neurological-like symptoms incompatible with recognized medical conditions?|Conversion disorder|Factitious disorder|Illness anxiety disorder|Delusional disorder
+M|In which condition does a person deliberately fake illness without obvious external rewards?|Factitious disorder|Malingering|Conversion disorder|Somatic symptom disorder
+M|Faking illness for an obvious external gain, such as avoiding work, is called what?|Malingering|Factitious disorder|Conversion|Hypochondriasis
+M|Which disorder involves preoccupation with having a serious illness despite few or no somatic symptoms?|Illness anxiety disorder|Somatic symptom disorder with severe pain|Conversion disorder|Factitious disorder
+M|Which feature is central to anorexia nervosa?|Restriction of energy intake leading to significantly low body weight|Binge eating with normal restraint|Eating non-food substances|Regurgitating food without concern
+M|In bulimia nervosa, binge eating and compensatory behaviors occur on average at least how often for three months?|Once a week|Once a month|Every day|Twice a year
+M|Which disorder involves recurrent binge eating without regular compensatory behaviors?|Binge-eating disorder|Bulimia nervosa|Anorexia nervosa|Rumination disorder
+M|Which disorder involves persistently eating non-nutritive, non-food substances?|Pica|Rumination disorder|Avoidant/restrictive food intake disorder|Binge-eating disorder
+M|What is a delusion?|A fixed false belief that persists despite conflicting evidence|A false sensory perception|A repetitive behavior|A brief loss of consciousness
+M|What is a hallucination?|A perception experienced without an external stimulus|A misinterpretation of evidence into a belief|An intrusive worry|A memory gap
+M|Which is the most common type of hallucination in schizophrenia?|Auditory|Gustatory|Olfactory|Tactile
+M|Which is a negative symptom of schizophrenia?|Avolition|Delusions|Hallucinations|Disorganized speech
+M|For schizophrenia, signs of disturbance must persist for at least how long?|Six months|One day|One month|Two years
+M|Which diagnosis fits a schizophrenia-like episode lasting at least one month but less than six months?|Schizophreniform disorder|Brief psychotic disorder|Schizoaffective disorder|Delusional disorder
+M|Which diagnosis fits psychotic symptoms lasting at least one day but less than one month, with full return to functioning?|Brief psychotic disorder|Schizophreniform disorder|Schizophrenia|Schizotypal personality disorder
+M|Which neurotransmitter is central to a classic hypothesis of schizophrenia?|Dopamine|Acetylcholine only|Histamine|Oxytocin
+M|Which personality cluster includes paranoid, schizoid and schizotypal disorders?|Cluster A|Cluster B|Cluster C|Cluster D
+M|Which cluster includes antisocial, borderline, histrionic and narcissistic personality disorders?|Cluster B|Cluster A|Cluster C|Cluster D
+M|Which cluster includes avoidant, dependent and obsessive-compulsive personality disorders?|Cluster C|Cluster A|Cluster B|Cluster D
+M|Antisocial personality disorder is diagnosed only in a person at least how old?|18|12|15|25
+M|Evidence of which disorder with onset before age 15 is required for antisocial personality disorder?|Conduct disorder|Oppositional defiant disorder only|ADHD|Autism spectrum disorder
+M|Which personality disorder is marked by instability in relationships, self-image and emotions, with impulsivity?|Borderline|Schizoid|Obsessive-compulsive|Paranoid
+M|Which personality disorder involves detachment from relationships and a restricted range of emotion?|Schizoid|Histrionic|Dependent|Borderline
+M|Which therapy was developed by Marsha Linehan, initially for chronically suicidal people with borderline features?|Dialectical behavior therapy|Rational emotive behavior therapy|Gestalt therapy|Psychodrama
+M|Which two core symptom domains define autism spectrum disorder?|Social communication deficits and restricted, repetitive behaviors|Inattention and hyperactivity|Delusions and hallucinations|Low mood and low energy
+M|In DSM-5-TR, several ADHD symptoms must have been present before what age?|12|5|7|18
+M|Besides intellectual deficits, what is required to diagnose intellectual developmental disorder?|Deficits in adaptive functioning with onset during development|A single low school grade|Onset after age 40|A speech delay alone
+M|Which is an acute disturbance of attention and awareness that tends to fluctuate?|Delirium|Major neurocognitive disorder|Dissociative amnesia|Schizophrenia
+M|Which exposure-based method pairs relaxation with a graded fear hierarchy?|Systematic desensitization|Flooding|Token economy|Free association
+M|Which treatment for OCD has strong evidence among psychological approaches?|Exposure and response prevention|Dream analysis|Primal therapy|Rebirthing
+M|Which drug class is commonly first-line medication for depression?|Selective serotonin reuptake inhibitors|Barbiturates|Antihistamines|Opioids
+M|Which medication is a classic mood stabilizer?|Lithium|Methylphenidate|Diazepam|Naloxone
+M|What is tolerance in substance use?|Needing more of a substance for the same effect|Symptoms after stopping use|Refusing all substances|An allergic reaction
+M|What is withdrawal?|A set of symptoms after reducing or stopping a substance|Needing larger doses|A desire to help others|Immunity to a drug
+M|Which approach should a clinician take when a client reports thoughts of suicide?|Directly assess risk and take steps to ensure safety|Avoid the topic|Promise to keep it secret no matter what|Wait several weeks before responding
+M|What does ego-dystonic mean?|Experienced as unwanted and inconsistent with one's self|Experienced as natural and acceptable|Caused by brain injury|Occurring only in sleep
+T|Asking a person directly about suicide puts the idea in their head.|False
+T|A diagnosis should consider the person's cultural context.|True
+T|Schizophrenia is the same as having multiple personalities.|False
+T|A panic attack can occur in disorders other than panic disorder.|True
+T|A single manic episode can support a diagnosis of bipolar I disorder when other criteria are met.|True
+T|People with anorexia nervosa always recognize how serious their low weight is.|False
+T|Bulimia nervosa can occur in people with average body weight.|True
+T|Delirium usually develops over a short period.|True
+T|All people with mental disorders are violent.|False
+T|Compulsions may be mental acts such as silent counting.|True
+T|A specific phobia is the same thing as normal, proportionate caution.|False
+T|Many DSM disorders require clinically significant distress or impairment for diagnosis.|True
+T|Malingering is classified as a mental disorder in DSM-5-TR.|False
+T|Antisocial personality disorder can be diagnosed in a 10-year-old.|False
+T|Negative reinforcement can help maintain avoidance behavior.|True
+T|Confidentiality in therapy has limits, such as serious risk of harm.|True
+T|Hypomania by definition causes severe impairment or requires hospitalization.|False
+T|Catatonia can occur with conditions other than schizophrenia.|True
+T|Grief after a loss is automatically a mental disorder.|False
+T|Stigma can discourage people from seeking help.|True
+I|What term means the loss of ability to feel pleasure?|Anhedonia
+I|What term means a fixed false belief?|Delusion
+I|What term refers to the study of the causes of a disorder?|Etiology|aetiology
+I|What is the intense fear of spiders called?|Arachnophobia
+I|What disorder involves compulsive stealing of items not needed for use or value?|Kleptomania
+I|What disorder involves recurrent deliberate fire setting?|Pyromania
+I|What term refers to a cluster of symptoms that commonly occur together?|Syndrome
+I|What three-letter abbreviation is used for obsessive-compulsive disorder?|OCD
+I|What four-letter abbreviation is used for posttraumatic stress disorder?|PTSD
+I|What term means a predisposition or vulnerability to developing a disorder?|Diathesis

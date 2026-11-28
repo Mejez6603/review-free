@@ -1,0 +1,104 @@
+@title For Lawyers: Legal Ethics
+@subject Bar Exam
+@tags practice, for lawyers, legal ethics
+
+M|What is the 2023 code that governs the conduct of Philippine lawyers?|Code of Professional Responsibility and Accountability|Code of Judicial Conduct of 1989|Code of Commerce|Code of Conduct and Ethical Standards for Public Officials
+M|How many canons does the Code of Professional Responsibility and Accountability have?|Six|Four|Nine|Twenty-two
+M|Which of these is one of the canons of the Code of Professional Responsibility and Accountability?|Independence|Profitability|Popularity|Partisanship
+M|Which body has the constitutional power to make rules on admission to the practice of law?|The Supreme Court|The Professional Regulation Commission|The Department of Justice|Congress alone
+M|How is the practice of law best described?|A privilege burdened with conditions|A natural right of every citizen|A purely commercial business|A property right that cannot be regulated
+M|Which organization must Philippine lawyers belong to as members of the integrated Bar?|Integrated Bar of the Philippines|Philippine Judges Association|Philippine Chamber of Commerce|Civil Service Commission
+M|Which rule of the Rules of Court covers attorneys and admission to the Bar?|Rule 138|Rule 65|Rule 113|Rule 39
+M|After the 2025 amendments to Rule 138, how is the age requirement for Bar admission stated?|Of legal age|At least 25 years old|At least 30 years old|At least 35 years old
+M|Which is a requirement for admission to the Philippine Bar?|Good moral character|Membership in a political party|Ownership of real property|Previous government service
+M|What must a successful Bar examinee take and subscribe in order to be admitted to the Bar?|The lawyer's oath|An oath of office as a judge|A sworn statement of assets only|An oath of political party membership
+M|Which is a ground for disbarment or suspension under Rule 138?|Deceit, malpractice or other gross misconduct in office|Losing a case in good faith|Declining to run for office|Charging a reasonable fee
+M|Which conviction is a ground for disbarment under Rule 138?|Conviction of a crime involving moral turpitude|Any traffic violation|A dismissed complaint|A civil judgment for an honest debt
+M|How are disciplinary proceedings against lawyers described?|Sui generis|Purely civil|Purely criminal|Ordinary labor cases
+M|What is the main purpose of disciplinary proceedings against lawyers?|To determine fitness to remain a member of the Bar|To award damages to the complainant|To imprison the lawyer|To settle the client's main case
+M|What quantum of proof does the Code of Professional Responsibility and Accountability apply in disciplinary cases?|Substantial evidence|Proof beyond reasonable doubt|Absolute certainty|Probable cause only
+M|Into which classes does the Code of Professional Responsibility and Accountability group offenses?|Serious, less serious and light|Felonies, misdemeanors and violations|Major, minor and trivial|Civil, criminal and administrative
+M|Which is the most severe penalty that may be imposed on a lawyer?|Disbarment|Reprimand|Warning|A short suspension
+M|Who may ultimately disbar a lawyer?|The Supreme Court|The Integrated Bar of the Philippines acting alone|A barangay captain|The client
+M|How long does the duty of confidentiality to a client generally last?|It continues even after the engagement ends|It ends when the fee is paid|It ends after one month|It ends when the case is lost
+M|What is the relationship between lawyer and client mainly based on?|Trust and confidence|Friendship only|Profit sharing|Family ties
+M|When a lawyer represents clients with directly opposing interests, what problem arises?|Conflict of interest|Forum shopping|Champerty|Contempt only
+M|Under what condition may a lawyer represent conflicting interests where the rules allow it at all?|With written informed consent of all concerned after full disclosure|Whenever the fee is larger|If the lawyer keeps it secret|Whenever the lawyer thinks it is harmless
+M|How should a lawyer handle money held for a client?|Keep it separate, account for it and deliver it when due or demanded|Mix it with personal funds|Invest it for personal gain|Keep it as a bonus without notice
+M|What may be presumed when a lawyer fails to return a client's funds upon demand?|That the lawyer used them for their own benefit|That the client waived them|That the funds were a gift|That no money was ever given
+M|What is a lawyer's general rule on borrowing money from a client during the engagement?|It is not allowed unless the client's interests are fully protected by the nature of the case or by independent advice|It is always encouraged|It is allowed without any condition|It is required before accepting a case
+M|What should attorney's fees be?|Fair and reasonable|As high as the client can possibly bear|Equal for every case|Based only on the lawyer's popularity
+M|What does quantum meruit mean in attorney's fees?|As much as the lawyer deserves|A fee paid only if the case is lost|A fixed government tax|A fee split with a non-lawyer
+M|What is a fee arrangement that depends on success in the case called?|Contingent fee|Acceptance fee|Appearance fee|Docket fee
+M|Under the CPRA, what must a lawyer not acquire in connection with litigation?|A proprietary interest in the property or rights that are the object of the litigation|A copy of the pleadings|A written fee agreement|A client's informed consent
+M|Which lien lets a lawyer keep a client's funds, documents and papers lawfully in possession until fees are paid, subject to the rules?|Retaining lien|Charging lien|Mechanic's lien|Maritime lien
+M|Which lien attaches to judgments for money secured through the lawyer's efforts?|Charging lien|Retaining lien|Warehouseman's lien|Tax lien
+M|What is a retainer fee often meant to secure?|The lawyer's availability to serve the client|A guaranteed victory|The judge's attention|Free court filing
+M|May a lawyer guarantee the outcome of a case?|No, a lawyer should not promise a result|Yes, if the fee is paid in full|Yes, for simple cases|Yes, if the client insists
+M|Which describes a lawyer's duty of candor to a court?|Not to mislead the court on facts or law|To hide controlling law whenever useful|To invent evidence for a weak case|To misquote decisions politely
+M|What should a lawyer do when quoting a decision or law?|Quote it accurately and faithfully|Change words to strengthen the argument|Omit that part of a ruling was overturned|Attribute it to another court
+M|What is filing several cases on the same cause to get a favorable ruling called?|Forum shopping|Ambulance chasing|Champerty|Fee splitting
+M|What is the unethical practice of soliciting accident victims as clients commonly called?|Ambulance chasing|Forum shopping|Fee splitting|Docket fixing
+M|What is the general rule on dividing legal fees with a person who is not a lawyer?|It is prohibited, subject to limited exceptions in the rules|It is freely allowed|It is required for referrals|It is allowed if kept secret
+M|May a lawyer help a non-lawyer engage in the unauthorized practice of law?|No, it is prohibited|Yes, if supervised occasionally by phone|Yes, for a share of fees|Yes, if the client agrees
+M|How may a lawyer withdraw from a case without the client's consent?|Only for good cause, following the rules and with court approval where required|Simply by no longer attending|By discarding the records|By telling the opposing party
+M|What should a lawyer do with the client's papers and property when the engagement properly ends?|Turn them over, subject to any lawful lien|Destroy them|Give them to the opposing party|Sell them
+M|What should a lawyer do when asked to handle a matter beyond their competence?|Decline, become adequately prepared or work with competent counsel with the client's consent|Accept it and guess|Delegate it to a non-lawyer entirely|Delay it indefinitely
+M|What must a lawyer give a client about the status of the case?|Timely and truthful information|Only good news|Information once a year at most|Nothing unless the case is won
+M|What kind of service does a lawyer give when handling a case free of charge for a person who cannot pay?|Pro bono service|Contingent service|Retainer service|Champertous service
+M|May a lawyer refuse to represent an indigent person for a trivial or discriminatory reason?|No, the duty to serve should not be refused on improper grounds|Yes, for any reason at all|Yes, if the person is unpopular|Yes, if no fee is offered
+M|What should guide a lawyer's use of social media?|The same standards of dignity, honesty and confidentiality expected in professional conduct|No ethical rules apply online|Anything is allowed on private accounts|Client secrets may be posted without names in every case
+M|What is the primary duty of a public prosecutor?|To see that justice is done|To secure a conviction in every case|To please the complainant|To maximize the number of cases filed
+M|May a former government lawyer accept an engagement that could improperly influence proceedings they handled while in government service?|No, it is not allowed|Yes, immediately without limit|Yes, if the fee is small|Yes, if nobody remembers
+M|How should a lawyer treat opposing counsel?|With courtesy, fairness and candor|With insults to gain advantage|By contacting their clients secretly|By ignoring all agreements
+M|May a lawyer communicate directly about the matter with a person known to be represented by another lawyer?|Generally no, unless that person's lawyer consents or the rules allow it|Yes, at any time|Yes, to persuade a settlement secretly|Yes, if done at night
+M|What does the sub judice principle caution against?|Public comments that may improperly influence a pending case|Studying decided cases|Filing pleadings on time|Teaching law in school
+M|How may a lawyer criticize a court decision?|Respectfully and in good faith, using proper language|With baseless accusations|With threats against the judge|With fabricated facts
+M|What program requires lawyers to keep their legal knowledge current?|Mandatory Continuing Legal Education|National Service Training Program|Career Executive Service Program|Continuing Medical Education
+M|Under the general rule of Bar Matter No. 850, how many MCLE credit units are required in each three-year compliance period?|36|12|60|100
+M|Which rules govern notaries public in the Philippines?|2004 Rules on Notarial Practice|Rules on Summary Procedure|Rules on Electronic Evidence only|Code of Commerce
+M|What is required of the signer for a proper notarization?|Personal appearance before the notary|A phone call from a relative|A photocopy of the signature only|Delivery by a messenger
+M|If the notary does not personally know the signer, how is identity established?|Through competent evidence of identity as defined in the rules|By the signer's appearance alone|By a social media page only|By guessing from the signature
+M|Where must a notary record notarial acts?|In the notarial register|In a personal diary only|In the client's receipt|On social media
+M|About how long is a notarial commission generally valid?|Two years, ending on December 31 of the second year|Six months|Five years|For life
+M|May a notary public notarize their own document?|No|Yes, always|Yes, with one witness|Yes, if no fee is charged
+M|Which code, approved by the Supreme Court in 2025, sets the standards of conduct for Philippine judges?|Code of Judicial Conduct and Accountability|Code of Professional Responsibility and Accountability|Code of Muslim Personal Laws|Revised Administrative Code
+M|Which is one of the canons for judges?|Impartiality|Advocacy for a party|Political loyalty|Commercial success
+M|What should a judge do when a ground for compulsory disqualification applies?|Not sit in the case, except as the rules allow|Hear it and decide quickly|Ask the winning party for advice|Keep the ground secret
+M|Which relationship can compulsorily disqualify a judge under Rule 137?|Relation to a party within the sixth degree|Having attended the same large university|Living in the same region|Sharing the same surname without relation
+M|What should a judge generally avoid in private communications about a pending case?|Ex parte discussions on the merits not allowed by rules|Reading the pleadings|Studying the law|Setting a hearing with notice to all
+M|What does delay in deciding cases without justification violate?|The judge's duty of competence and diligence|The right to private practice|The parol evidence rule|The rule on venue
+M|What should a judge do about gifts from litigants?|Not ask for or accept them|Accept them after the decision as a matter of right|Accept them if given to staff for the judge|Accept them if unrecorded
+M|May an incumbent judge engage in the private practice of law?|No|Yes, on weekends|Yes, in other cities|Yes, if no fee is charged
+M|Which best describes a lawyer's duty to society?|To uphold the Constitution, obey the laws and promote respect for legal processes|To serve clients by any means|To avoid every unpopular cause|To place fees above justice
+M|Which of these should a lawyer avoid when dealing with a judge?|Seeking special favor through personal connections|Filing pleadings properly|Appearing on time for hearings|Addressing the court respectfully
+T|A lawyer may be disciplined for serious misconduct even in private life.|True
+T|The withdrawal of a complaint automatically ends a disbarment proceeding.|False
+T|A lawyer owes honesty to the court even while zealously representing a client.|True
+T|A lawyer may knowingly present false evidence if the client demands it.|False
+T|Membership in the integrated Bar and compliance with its dues are conditions tied to law practice.|True
+T|A lawyer may reveal client confidences freely for gossip after the case ends.|False
+T|A contingent fee arrangement is always illegal in the Philippines.|False
+T|Attorney's fees may be reviewed by courts for reasonableness.|True
+T|A lawyer may commingle client funds with office funds as long as they are repaid later.|False
+T|A suspended lawyer may continue to appear in court during the suspension.|False
+T|A lawyer should avoid encouraging a baseless suit.|True
+T|A lawyer should respect the courts and judicial officers.|True
+T|A notary may notarize a document when the signer is absent if the signature looks familiar.|False
+T|A lawyer may defend a person accused of a crime even if the public believes the person is guilty.|True
+T|A client generally has the right to discharge their lawyer.|True
+T|A lawyer may guarantee that they can influence a judge.|False
+T|Judges should avoid both impropriety and the appearance of impropriety.|True
+T|A judge's personal bias toward a party is acceptable if the decision is short.|False
+T|A lawyer's duty of fidelity includes protecting client confidences.|True
+T|Passing the Bar examination alone, without taking the lawyer's oath, completes admission to the Bar.|False
+I|What Latin phrase means "as much as one deserves"?|Quantum meruit
+I|What kind of lien allows a lawyer to keep a client's papers until lawful fees are paid?|Retaining lien|retaining
+I|What kind of lien attaches to a money judgment obtained for the client?|Charging lien|charging
+I|What do you call the permanent removal of a lawyer's name from the roll of attorneys as a penalty?|Disbarment
+I|What does IBP stand for?|Integrated Bar of the Philippines
+I|What does MCLE stand for?|Mandatory Continuing Legal Education
+I|What Latin term describes proceedings that are in a class of their own?|Sui generis
+I|What do you call legal service given free for the public good? Answer with the Latin phrase.|Pro bono|pro bono publico
+I|What promise does a person solemnly take before being admitted to practice law?|Lawyer's oath|Attorney's oath|oath
+I|What term describes filing multiple cases on the same cause to seek a favorable result?|Forum shopping|forum-shopping

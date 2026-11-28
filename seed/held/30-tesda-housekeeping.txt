@@ -1,0 +1,104 @@
+@title TESDA: Housekeeping NC II
+@subject TESDA
+@tags practice, hotel, housekeeping, NC II
+
+M|What is the main role of the housekeeping department in a hotel?|Keeping rooms and areas clean, comfortable and well maintained|Preparing banquet meals|Handling airline tickets|Managing the hotel's loans
+M|Who usually cleans and prepares guest rooms?|Room attendant|Bartender|Front desk cashier|Bellhop
+M|Who usually supervises room attendants and inspects rooms?|Floor supervisor|Sous chef|Concierge|Doorman
+M|Who is usually the overall head of the housekeeping department?|Executive housekeeper|Executive chef|Night auditor|Chief engineer
+M|Who commonly cleans lobbies, corridors and public restrooms?|Public area attendant|Waiter|Reservation clerk|Valet parking attendant
+M|Which section issues and keeps track of clean sheets and towels?|Linen room|Kitchen pantry|Accounting office|Sales office
+M|What does a vacant clean room status generally mean?|The room is unoccupied and cleaned|The guest is inside|The room is broken|The guest left without paying
+M|What does a vacant dirty room status mean?|The guest has left and the room still needs cleaning|The room is ready for sale|The room is occupied and clean|The room is closed for repairs
+M|What does an out-of-order room status usually mean?|The room cannot be sold because it needs repair or work|The room is reserved for a VIP|The guest asked for no disturbance|The room has been inspected and is ready
+M|What does an occupied room status mean?|A guest is registered to the room|The room is empty and ready|The room is under renovation|The room is used for storage
+M|What does the term stayover refer to?|A guest who is not checking out that day|A guest who left yesterday|A room with no booking|A staff member on night duty
+M|What does a due-out room mean?|The guest is expected to check out that day|The room is overdue for painting|The guest has arrived early|The room has no minibar
+M|What does the front office call a guest who leaves without settling the account?|Skipper|Stayover|Walk-in|No-show
+M|What should a room attendant do before entering a guest room?|Check for a privacy sign, knock and announce housekeeping|Open the door quietly without notice|Shout from the hallway and enter at once|Ask another guest to check
+M|What should you do when a room shows a Do Not Disturb sign?|Do not enter, and follow hotel procedure for follow-up|Knock repeatedly until answered|Remove the sign and enter|Enter if you are behind schedule
+M|If you enter and find the guest inside asleep or undressed, what should you do?|Leave quietly and follow hotel procedure|Continue cleaning around the guest|Wake the guest for a signature|Take the linen from the bed
+M|What should you do when a guest asks you to return later?|Politely agree, note the time and follow up|Insist on cleaning immediately|Skip the room without recording it|Argue about your schedule
+M|Where should the housekeeping cart generally be placed while cleaning a room?|Against the wall by the room door, following hotel policy|In the middle of the corridor|Blocking a fire exit|Inside the elevator
+M|What is a good general order for cleaning surfaces?|From high surfaces to low surfaces|From the floor to the ceiling|Floor first, then dusting|In any order each time
+M|Which general rule helps avoid spreading dirt?|Clean from the cleaner areas toward the dirtier areas|Clean the toilet first and use that cloth on glasses|Use one wet cloth for everything|Mop before removing trash
+M|Which should generally be done first when starting a departure room?|Ventilate and check the room, then remove trash and used linen|Polish the mirror|Vacuum, then strip the bed|Spray fragrance and leave
+M|What should you do with a guest's belongings while cleaning an occupied room?|Leave them in place and handle them only when necessary and allowed|Rearrange the contents of bags|Throw away anything that looks old|Try on accessories
+M|What should you do with papers lying around in an occupied room?|Leave them unless they are clearly in the trash bin|Throw them all away|Read them for information|Take them to the lobby
+M|What should you do with an item left behind by a departed guest?|Report and turn it over following lost and found procedure, with a record|Keep it for yourself|Leave it for the next guest|Give it to a friend
+M|Which information is important in a lost and found record?|Item description, place, date found and finder|The finder's lunch break|The color of the cart only|The room's wall paint
+M|What is turndown service?|Evening preparation of the room for the guest's rest|Removing a room from sale|Turning the mattress every hour|Refusing a guest request
+M|What is par stock in housekeeping?|The standard quantity of items needed to support daily operations|The price of one room|The number of broken items|A type of cleaning chemical
+M|How many sets are described by a linen par of three per bed?|Three complete sets in the system for each bed|Three sheets for the whole hotel|One set shared by three beds|Three beds per room
+M|What is a neat folded corner used to secure a flat sheet called?|Mitered corner|Pleated hem|Rolled edge|Box stitch
+M|Which bed linen covers and protects the mattress under the sheets?|Mattress protector|Bed runner|Decorative cushion|Duvet cover
+M|Which decorative strip of fabric is placed across the foot of a bed?|Bed runner|Bed skirt|Pillow protector|Fitted sheet
+M|What should you do with stained or damaged linen?|Separate it and report or send it for proper treatment|Put it on a bed with the stain hidden|Use it to mop the floor without permission|Throw it away without a record
+M|Why should soiled linen not be shaken?|It can spread dust and germs|It makes the linen heavier|It changes the room number|It uses more electricity
+M|Why should guest towels never be used as cleaning cloths?|It damages linen and is unhygienic|It makes cleaning too fast|It saves too much water|It is only a matter of color
+M|What is the purpose of color-coded cleaning cloths?|To reduce cross-contamination between areas|To decorate the cart|To identify the guest's nationality|To show the attendant's rank
+M|What should you read before using a cleaning chemical?|The label and safety data sheet|Only the price tag|A guest's magazine|The room rate list
+M|Why must chemicals be diluted as the manufacturer directs?|For safety, effectiveness and to avoid surface damage|To make the bottle look full|Because stronger is always better|To change the smell only
+M|Which cleaning products should never be mixed?|Bleach and ammonia or acidic cleaners|Water and mild detergent as directed|Two clean cloths|Soap and rinse water
+M|How should chemicals transferred into spray bottles be kept?|In suitable containers with clear labels|In drinking water bottles|In unmarked cups|In food containers
+M|Which cleaner is generally suited to routine cleaning of delicate hard surfaces?|Neutral detergent approved for the surface|Strong acid|Abrasive powder|Undiluted bleach
+M|Which type of cleaner is generally used to remove limescale?|Acidic cleaner on compatible surfaces|Neutral furniture polish|Oil-based wax|Carpet freshener
+M|Why should acidic cleaners be kept off marble?|They can etch the surface|They make it too hard|They have no effect on any stone|They turn it into wood
+M|Which type of cleaner is generally useful for greasy soil?|Alkaline degreaser|Glass anti-fog spray|Wood polish|Air freshener
+M|What are abrasive cleaners likely to do on glossy surfaces?|Scratch them|Make them waterproof forever|Sterilize them instantly|Repair cracks
+M|Which equipment is used to remove loose soil from carpets?|Vacuum cleaner|Floor polisher with wax|Window squeegee|Iron
+M|Which tool removes water neatly from glass during window cleaning?|Squeegee|Plunger|Scrub brush for carpets|Dust mop
+M|Which tool is suited to gathering dry dust on smooth floors?|Dust mop|Wet mop soaked with wax|Toilet brush|Sponge for dishes
+M|What should be checked before using electrical cleaning equipment?|The cord, plug and body for damage|Only the color|The brand sticker alone|Whether the guest likes it
+M|What should you place where floors are wet?|Wet floor warning sign|Do Not Disturb card|Breakfast menu|Reservation slip
+M|How should you handle broken glass?|Use a brush and dustpan or suitable tool and a puncture-resistant container|Pick it up with bare hands|Push it under the bed|Put it loose in a thin trash bag
+M|What should you do if you find a used syringe or similar sharp item?|Do not touch it by hand; follow the hotel's sharps and reporting procedure|Put it in your pocket|Throw it in the ordinary bin by hand|Leave it without telling anyone
+M|Which is correct when lifting a heavy bundle of linen?|Bend the knees and keep the load close|Twist while lifting|Bend only at the waist|Lift more than you can see over
+M|How should a room attendant reach high areas?|Use an approved step stool or ladder safely|Stand on a swivel chair|Climb on the bathtub edge|Stand on a stack of pillows
+M|Which items are guest amenities commonly replenished in the bathroom?|Soap, shampoo and toiletries|Kitchen knives|Cash receipts|Engine oil
+M|What should be done with used drinking glasses?|Replace them with properly washed and sanitized glasses|Wipe them with a used towel|Rinse them in the toilet area and return them|Leave them if they look clear
+M|What should you do after finishing a room?|Do a final check using the standard checklist|Leave the door open and unlocked|Skip checking the amenities|Mark it ready before cleaning
+M|What should you do with a defective lamp or leaking faucet?|Report it through the maintenance request procedure|Ignore it|Hide it with a towel|Repair live wiring yourself
+M|Who should receive a maintenance report about a broken air conditioner, through hotel procedure?|The engineering or maintenance department|The marketing department|The guest's travel agent|The kitchen steward
+M|How should room keys or key cards assigned to staff be handled?|Keep them secure and never lend them without authorization|Leave them on the cart|Lend them to visitors|Hang them on the door handle
+M|A person asks you to open a room, saying they forgot their key. What should you do?|Politely refer them to the front desk for verification|Open it immediately|Give them your master key|Ask them to guess the room details
+M|How should a staff member handle information about a guest's room number?|Keep it confidential|Tell anyone who asks|Post it online|Announce it in the lobby
+M|What should you do when a guest makes a request you cannot fulfill yourself?|Acknowledge it and pass it promptly to the right person|Say it is not your concern|Promise it and forget|Ignore the guest
+M|What is a good way to handle a guest complaint?|Listen calmly, apologize for the concern and act or escalate|Argue with the guest|Blame a coworker loudly|Walk away
+M|Which shows good personal grooming for housekeeping staff?|Clean uniform, tidy hair and clean hands|Strong perfume and long unclean nails|Open sandals and loose jewelry|A stained uniform
+M|What does valet service in hotel housekeeping often cover?|Guests' laundry, dry cleaning and pressing|Cooking guest meals|Selling tour tickets|Repairing elevators
+M|What should be checked before accepting guest laundry?|The list, count, condition and requested service|The guest's political views|The color of the room door only|The restaurant bill
+M|What should you read to choose the right washing and ironing method for a garment?|Its care label|Its price tag only|The room rate|The laundry bag logo
+M|How should a fresh blood stain on washable fabric usually be treated first?|With cold water|With very hot water|By ironing it|By leaving it in the sun
+M|What should a room attendant do with trash from guest rooms?|Collect it in the proper bag and follow the waste segregation rules|Leave it in the corridor|Put it in the linen bag|Flush it down the toilet
+M|What should you do if you notice smoke or a fire while on duty?|Raise the alarm and follow the hotel emergency procedure|Finish cleaning the room first|Use the elevator to leave and tell no one|Wait for a guest to report it
+T|Knocking and announcing yourself is part of entering a guest room properly.|True
+T|A Do Not Disturb sign may be ignored whenever the attendant is busy.|False
+T|Dusting is usually done from higher surfaces to lower ones.|True
+T|Mixing different cleaning chemicals always makes them work better.|False
+T|Chemical containers should be clearly labeled.|True
+T|Guest towels are acceptable for scrubbing the toilet.|False
+T|A room attendant may use the guest's toiletries.|False
+T|Found items should be recorded and turned over according to policy.|True
+T|Wet floor signs help prevent slips.|True
+T|Damaged electrical equipment should be used until it stops completely.|False
+T|A clean-looking surface is always disinfected.|False
+T|Disinfectants need the correct contact time to work as intended.|True
+T|Soil should generally be cleaned from a surface before disinfecting it.|True
+T|Staff may open a room for any visitor who knows the guest's name.|False
+T|Privacy and security of guests are housekeeping responsibilities too.|True
+T|Room status reports help the front office know which rooms can be sold.|True
+T|A housekeeping cart should block emergency exits for convenience.|False
+T|Gloves should be changed or removed appropriately to avoid spreading contamination.|True
+T|Used cleaning cloths should be stored together with clean linen.|False
+T|Cleaning equipment should be cleaned and stored properly after use.|True
+I|What do you call the person who cleans and prepares hotel guest rooms?|Room attendant|chambermaid|housekeeping attendant|room maid
+I|What evening service prepares a guest room for sleeping?|Turndown service|turndown|turn-down service
+I|What is the standard quantity of linen or supplies to be kept on hand called?|Par stock|par level|par
+I|What do you call the neat triangular fold used at the corners of a flat sheet?|Mitered corner|mitred corner|mitered
+I|What sign tells staff not to enter a room for the moment? Give the full phrase.|Do Not Disturb|DND
+I|What tool is used to pull water off glass surfaces?|Squeegee
+I|What do you call the hotel service that records and keeps items left behind by guests?|Lost and found|lost & found
+I|What three-letter abbreviation is used for a safety data sheet?|SDS
+I|What wheeled equipment carries linen, supplies and cleaning items for room attendants?|Housekeeping cart|trolley|room attendant cart|maid's cart
+I|What part of a garment gives washing and ironing instructions?|Care label|care tag

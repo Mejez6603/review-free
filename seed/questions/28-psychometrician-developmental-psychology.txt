@@ -1,0 +1,104 @@
+@title Psychometrician Exam: Developmental Psychology
+@subject Psychology
+@tags practice, psychology, board review, development
+
+M|What does developmental psychology mainly study?|Change and stability across the lifespan|Only adult job performance|Only mental disorders|Only animal reflexes
+M|Which is the correct order of the prenatal stages?|Germinal, embryonic, fetal|Embryonic, germinal, fetal|Fetal, embryonic, germinal|Germinal, fetal, embryonic
+M|About how long does the germinal stage last after conception?|About two weeks|About eight weeks|About three months|About six months
+M|During which prenatal stage do most major organs begin to form?|Embryonic stage|Germinal stage|Late fetal stage|Neonatal stage
+M|What is an agent that can cause harm to a developing embryo or fetus called?|Teratogen|Antigen|Allele|Neurotransmitter
+M|Which condition is linked to alcohol exposure before birth?|Fetal alcohol spectrum disorders|Down syndrome|Turner syndrome|Phenylketonuria
+M|Which scale quickly assesses a newborn at one and five minutes after birth?|Apgar scale|Stanford-Binet scale|Denver interview only|Likert scale
+M|Which principle says development proceeds from the head downward?|Cephalocaudal principle|Proximodistal principle|Mass-to-mass principle|Pleasure principle
+M|Which principle says development proceeds from the center of the body outward?|Proximodistal principle|Cephalocaudal principle|Reality principle|Zone principle
+M|Which reflex makes an infant turn toward a touch on the cheek?|Rooting reflex|Moro reflex|Babinski reflex|Grasp reflex
+M|Which reflex involves flinging the arms outward in response to sudden loss of support or a loud noise?|Moro reflex|Rooting reflex|Sucking reflex|Stepping reflex
+M|Which infant reflex involves toes fanning out when the sole is stroked?|Babinski reflex|Palmar grasp reflex|Moro reflex|Tonic neck reflex
+M|Who stressed maturation and described developmental norms?|Arnold Gesell|John Watson|B. F. Skinner|Kurt Lewin
+M|Which researcher is known for studies of imprinting in geese?|Konrad Lorenz|Harry Harlow|Ivan Pavlov|Jean Piaget
+M|What did Harry Harlow's studies of infant monkeys highlight?|The importance of contact comfort in attachment|That food alone creates attachment|That monkeys do not form bonds|That attachment begins in adulthood
+M|Who is regarded as the founder of attachment theory?|John Bowlby|Lawrence Kohlberg|Erik Erikson|Albert Bandura
+M|Which attachment pattern shows distress at separation and ready comfort at reunion?|Secure attachment|Avoidant attachment|Anxious-resistant attachment|Disorganized attachment
+M|Which attachment pattern tends to ignore or avoid the caregiver at reunion?|Insecure-avoidant|Secure|Insecure-resistant|Disinhibited play
+M|Which attachment pattern seeks closeness yet resists comfort at reunion?|Anxious-resistant|Avoidant|Secure|Detached-secure
+M|Which attachment category is associated with the work of Main and Solomon on confused, contradictory behavior?|Disorganized attachment|Secure attachment|Disinhibited attachment|Earned security
+M|Which temperament types are associated with Thomas and Chess?|Easy, difficult and slow-to-warm-up|Introvert, extravert and ambivert|Sanguine, choleric and phlegmatic|Id, ego and superego
+M|Which experiment was used to study depth perception in infants?|Visual cliff|Bobo doll|Marshmallow test|Strange Situation
+M|In Piaget's theory, what is the knowledge that objects continue to exist when out of sight?|Object permanence|Conservation|Reversibility|Class inclusion
+M|Which Piagetian stage spans roughly ages two to seven?|Preoperational|Sensorimotor|Concrete operational|Formal operational
+M|Which Piagetian stage spans roughly ages seven to eleven?|Concrete operational|Preoperational|Formal operational|Sensorimotor
+M|What is a young child's difficulty in taking another's point of view called in Piaget's theory?|Egocentrism|Animism|Centration|Seriation
+M|What is the belief that lifeless objects have feelings or life called?|Animism|Egocentrism|Artificialism|Conservation
+M|What is focusing on only one feature of a situation called?|Centration|Reversibility|Decentration|Transitivity
+M|What is the ability to mentally undo an action called?|Reversibility|Centration|Animism|Imprinting
+M|Which theorist emphasized private speech as a tool for self-guidance?|Lev Vygotsky|Sigmund Freud|Arnold Gesell|John Bowlby
+M|What does theory of mind refer to?|Understanding that others have their own thoughts and beliefs|A theory of brain weight|Memorizing psychological theories|The ability to read printed words
+M|Which task is classically used to study theory of mind?|False-belief task|Visual cliff task|Conservation task|Reflex testing
+M|What is the early vowel-like vocalization of young infants called?|Cooing|Telegraphic speech|Overregularization|Syntax
+M|What are repeated consonant-vowel sounds such as "ba-ba" called?|Babbling|Cooing|Holophrase|Echo of grammar
+M|What is a single word used to express a whole idea called?|Holophrase|Telegraphic sentence|Morpheme drill|Babble
+M|What is speech such as "want milk" that keeps only key words called?|Telegraphic speech|Cooing|Private reading|Overextension
+M|A child says "goed" instead of "went". What is this?|Overregularization|Underextension|Babbling|Holophrase
+M|A child calls every four-legged animal "dog". What is this?|Overextension|Underextension|Overregularization|Telegraphic speech
+M|Who proposed an inborn language acquisition device?|Noam Chomsky|B. F. Skinner|Jerome Kagan|Benjamin Whorf
+M|Which Erikson crisis is typical of toddlerhood?|Autonomy versus shame and doubt|Trust versus mistrust|Initiative versus guilt|Industry versus inferiority
+M|Which Erikson crisis is typical of the preschool years?|Initiative versus guilt|Autonomy versus shame and doubt|Industry versus inferiority|Identity versus role confusion
+M|Which Erikson crisis is typical of middle childhood?|Industry versus inferiority|Initiative versus guilt|Intimacy versus isolation|Trust versus mistrust
+M|Which Erikson crisis is typical of young adulthood?|Intimacy versus isolation|Generativity versus stagnation|Integrity versus despair|Identity versus role confusion
+M|Which Erikson crisis is typical of middle adulthood?|Generativity versus stagnation|Intimacy versus isolation|Integrity versus despair|Industry versus inferiority
+M|Which Erikson crisis is typical of late adulthood?|Integrity versus despair|Generativity versus stagnation|Autonomy versus shame and doubt|Intimacy versus isolation
+M|Which is the correct order of Freud's psychosexual stages?|Oral, anal, phallic, latency, genital|Anal, oral, latency, phallic, genital|Oral, phallic, anal, genital, latency|Latency, oral, anal, phallic, genital
+M|In Kohlberg's theory, which level bases morality on punishment and personal reward?|Preconventional|Conventional|Postconventional|Formal
+M|In Kohlberg's theory, which level stresses social approval and law and order?|Conventional|Preconventional|Postconventional|Sensorimotor
+M|In Kohlberg's theory, which level relies on social contract and ethical principles?|Postconventional|Preconventional|Conventional|Preoperational
+M|Who criticized Kohlberg's approach and emphasized an ethic of care?|Carol Gilligan|Mary Ainsworth|Anna Freud|Diana Baumrind
+M|Who described authoritative, authoritarian and permissive parenting?|Diana Baumrind|Carol Gilligan|Margaret Mahler|Mary Main
+M|Which parenting style combines warmth with clear, reasonable limits?|Authoritative|Authoritarian|Permissive|Neglectful
+M|Which parenting style is high in control and low in warmth?|Authoritarian|Authoritative|Permissive|Democratic
+M|Which parenting style is warm with few demands or limits?|Permissive|Authoritarian|Authoritative|Uninvolved
+M|Who described identity statuses based on exploration and commitment?|James Marcia|Daniel Levinson|Robert Havighurst|G. Stanley Hall
+M|Which identity status has commitment without prior exploration?|Identity foreclosure|Identity moratorium|Identity achievement|Identity diffusion
+M|Which identity status involves active exploration without firm commitment yet?|Moratorium|Foreclosure|Achievement|Diffusion
+M|Which identity status has neither exploration nor commitment?|Diffusion|Foreclosure|Moratorium|Achievement
+M|Which adolescent belief is that others are constantly watching and judging them?|Imaginary audience|Personal fable|Object permanence|Animism
+M|Which adolescent belief is that one is unique and invulnerable?|Personal fable|Imaginary audience|Centration|Role confusion
+M|Who described adolescence as a time of "storm and stress"?|G. Stanley Hall|John Locke|Albert Ellis|William Sheldon
+M|What is the first menstrual period called?|Menarche|Menopause|Spermarche|Climacteric
+M|Who proposed the concept of developmental tasks for life periods?|Robert Havighurst|Edward Tolman|Carl Rogers|Clark Hull
+M|Which kind of intelligence involves reasoning with new problems and tends to decline earlier in adulthood?|Fluid intelligence|Crystallized intelligence|Verbal knowledge only|Practical memory of facts
+M|Which kind of intelligence reflects accumulated knowledge and often stays stable or grows through adulthood?|Crystallized intelligence|Fluid intelligence|Processing speed|Reflex intelligence
+M|Which research design compares different age groups at one time?|Cross-sectional design|Longitudinal design|Case history only|Time-series of one person
+M|Which research design follows the same people over a long period?|Longitudinal design|Cross-sectional design|One-time survey|Posttest-only design
+M|Which design combines cross-sectional and longitudinal features?|Sequential design|Single case snapshot|Correlational matrix only|Naturalistic glance
+M|What is a difference caused by growing up in a particular historical period called?|Cohort effect|Practice effect|Placebo effect|Halo effect
+M|Who proposed five stages often used to describe reactions to dying and loss?|Elisabeth Kübler-Ross|Karen Horney|Virginia Satir|Leta Hollingworth
+T|Development continues throughout the lifespan.|True
+T|Nature and nurture interact in development.|True
+T|The embryonic stage comes after the fetal stage.|False
+T|All children reach developmental milestones at exactly the same age.|False
+T|A secure base lets a child explore with more confidence.|True
+T|Temperament refers to early-appearing differences in reactivity and self-regulation.|True
+T|Object permanence is usually first developed in adolescence.|False
+T|Conservation is typically mastered in the concrete operational stage.|True
+T|Vygotsky stressed the role of social interaction in cognitive development.|True
+T|Receptive language usually develops before expressive language.|True
+T|Overregularization shows that a child is applying a grammar rule.|True
+T|Authoritative and authoritarian parenting are the same style.|False
+T|Kübler-Ross's stages occur in a fixed order for every person.|False
+T|A longitudinal study can be affected by participants dropping out.|True
+T|A cross-sectional study can be affected by cohort differences.|True
+T|Puberty begins at exactly the same age for everyone.|False
+T|Alzheimer disease is a normal and unavoidable part of aging.|False
+T|Fine motor skills involve small, precise movements.|True
+T|Fraternal twins develop from a single fertilized egg that splits.|False
+T|Identical twins usually come from one fertilized egg that divides.|True
+I|What is an environmental agent that can cause birth defects called?|Teratogen
+I|What is the fertilized egg called?|Zygote
+I|What psychologist proposed eight psychosocial stages? Give the last name.|Erikson|Erik Erikson
+I|What theorist proposed levels of moral reasoning using dilemmas such as Heinz's? Give the last name.|Kohlberg|Lawrence Kohlberg
+I|What is the rapid early learning of attachment to the first moving object seen in some birds called?|Imprinting
+I|What is the stage of sexual maturation that begins adolescence called?|Puberty
+I|What term means understanding that quantity stays the same despite changes in shape?|Conservation
+I|What is the end of menstrual cycles in midlife called?|Menopause
+I|What is the study of aging called?|Gerontology
+I|What is a baby in the first month of life called?|Neonate|newborn

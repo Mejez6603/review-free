@@ -1,0 +1,104 @@
+@title Physician Licensure Exam: Biochemistry
+@subject Physician Licensure Exam
+@tags practice, for doctors, biochemistry
+
+M|Which are the building blocks of proteins?|Amino acids|Monosaccharides|Fatty acids|Nucleotides
+M|Which bond joins amino acids in a protein chain?|Peptide bond|Glycosidic bond|Phosphodiester bond|Ester bond
+M|What is the primary structure of a protein?|Its amino acid sequence|Its alpha helices|Its overall three-dimensional folding|The assembly of several subunits
+M|Which interactions mainly stabilize alpha helices and beta sheets?|Hydrogen bonds in the peptide backbone|Peptide bonds between side chains|Glycosidic bonds|Phosphodiester bonds
+M|Which amino acid is the simplest and is not chiral?|Glycine|Alanine|Valine|Serine
+M|Which amino acid can form disulfide bonds?|Cysteine|Methionine|Serine|Threonine
+M|Which of these is an essential amino acid?|Lysine|Alanine|Glutamate|Aspartate
+M|Which of these amino acids is basic?|Arginine|Aspartate|Leucine|Glutamate
+M|Which of these amino acids is acidic?|Glutamate|Lysine|Histidine|Valine
+M|At a protein's isoelectric point, what is its net charge?|Zero|Strongly positive|Strongly negative|Always plus one
+M|How do enzymes increase reaction rates?|By lowering activation energy|By changing the equilibrium constant|By raising activation energy|By being consumed as substrate
+M|In Michaelis-Menten kinetics, what is Km?|The substrate concentration at half of Vmax|The maximum reaction velocity|The enzyme concentration|The turnover number
+M|How does a classic competitive inhibitor affect Km and Vmax?|Increases apparent Km and leaves Vmax unchanged|Lowers Vmax and leaves Km unchanged|Increases both|Lowers Km and raises Vmax
+M|How does a classic pure noncompetitive inhibitor affect kinetics?|Lowers Vmax and leaves Km unchanged|Raises Km and leaves Vmax unchanged|Raises Vmax|Has no effect on either
+M|What is an inactive enzyme precursor activated by cleavage called?|Zymogen|Isozyme|Coenzyme|Holoenzyme
+M|What is an enzyme without its required cofactor called?|Apoenzyme|Holoenzyme|Zymogen|Isozyme
+M|What is the net ATP gain per glucose from anaerobic glycolysis?|2|4|8|30
+M|Which is the main rate-limiting enzyme of glycolysis?|Phosphofructokinase-1|Hexokinase|Pyruvate kinase|Enolase
+M|Where in the cell does glycolysis occur?|Cytosol|Mitochondrial matrix|Nucleus|Golgi apparatus
+M|Where does the citric acid cycle occur in human cells?|Mitochondrial matrix|Cytosol|Rough endoplasmic reticulum|Lysosome
+M|Which compound combines with acetyl-CoA to start the citric acid cycle?|Oxaloacetate|Pyruvate|Succinate|Malate
+M|Where is the electron transport chain located?|Inner mitochondrial membrane|Outer mitochondrial membrane|Plasma membrane|Nuclear envelope
+M|What is the final electron acceptor in the electron transport chain?|Oxygen|Carbon dioxide|NAD+|Water
+M|Which poison inhibits cytochrome c oxidase?|Cyanide|Aspirin|Ethanol|Heparin
+M|What does an uncoupler of oxidative phosphorylation do?|Dissipates the proton gradient as heat instead of making ATP|Blocks all electron flow|Increases ATP made per oxygen|Stops oxygen use completely
+M|Which pathway produces NADPH and ribose 5-phosphate?|Pentose phosphate pathway|Glycolysis|Beta-oxidation|Urea cycle
+M|Which is the rate-limiting enzyme of the pentose phosphate pathway?|Glucose-6-phosphate dehydrogenase|Transketolase|Hexokinase|Aldolase
+M|Which process makes glucose from non-carbohydrate precursors?|Gluconeogenesis|Glycogenolysis|Glycolysis|Lipogenesis
+M|Which organ is the main site of gluconeogenesis?|Liver|Skeletal muscle|Brain|Spleen
+M|Which enzyme found mainly in liver and kidney, and largely absent in muscle, releases free glucose?|Glucose-6-phosphatase|Phosphoglucomutase|Glycogen phosphorylase|Hexokinase
+M|Which is the main enzyme of glycogen breakdown?|Glycogen phosphorylase|Glycogen synthase|Branching enzyme|Glucokinase
+M|Which enzyme deficiency causes von Gierke disease?|Glucose-6-phosphatase|Muscle glycogen phosphorylase|Lysosomal acid alpha-glucosidase|Debranching enzyme
+M|Which enzyme is deficient in McArdle disease?|Muscle glycogen phosphorylase|Liver glucose-6-phosphatase|Acid alpha-glucosidase|Branching enzyme
+M|Which enzyme is deficient in Pompe disease?|Lysosomal acid alpha-glucosidase|Muscle glycogen phosphorylase|Galactokinase|Aldolase B
+M|Which enzyme is deficient in classic galactosemia?|Galactose-1-phosphate uridyltransferase|Aldolase B|Fructokinase|Lactase
+M|Which enzyme is deficient in hereditary fructose intolerance?|Aldolase B|Fructokinase|Hexokinase|Sucrase
+M|Where does beta-oxidation of most fatty acids occur?|Mitochondria|Cytosol|Nucleus|Ribosomes
+M|Which molecule carries long-chain fatty acids into mitochondria?|Carnitine|Creatine|Carnosine|Choline
+M|Which is the rate-limiting enzyme of fatty acid synthesis?|Acetyl-CoA carboxylase|Fatty acid synthase|Lipoprotein lipase|Thiolase
+M|Which is the rate-limiting enzyme of cholesterol synthesis?|HMG-CoA reductase|HMG-CoA lyase|Squalene synthase|Lecithin-cholesterol acyltransferase
+M|Which drug class inhibits HMG-CoA reductase?|Statins|Fibrates|Bile acid resins|Beta blockers
+M|Which are ketone bodies?|Acetoacetate, beta-hydroxybutyrate and acetone|Lactate, pyruvate and citrate|Urea, creatinine and uric acid|Glycerol, glucose and fructose
+M|Which lipoprotein mainly carries dietary triglycerides?|Chylomicron|LDL|HDL|VLDL
+M|Which lipoprotein is most associated with reverse cholesterol transport?|HDL|LDL|Chylomicron|VLDL
+M|Which organ is the main site of the urea cycle?|Liver|Kidney|Muscle|Lung
+M|What does the urea cycle mainly do?|Converts toxic ammonia to urea|Makes glucose from fat|Produces ketone bodies|Synthesizes hemoglobin
+M|Which enzyme is deficient in classic phenylketonuria?|Phenylalanine hydroxylase|Tyrosinase|Homogentisate oxidase|Cystathionine synthase
+M|Which enzyme is deficient in alkaptonuria?|Homogentisate 1,2-dioxygenase|Phenylalanine hydroxylase|Tyrosinase|Fumarylacetoacetase
+M|Which amino acids are involved in maple syrup urine disease?|Leucine, isoleucine and valine|Phenylalanine, tyrosine and tryptophan|Lysine, arginine and histidine|Glycine, alanine and serine
+M|Which end product of purine breakdown accumulates in gout?|Uric acid|Urea|Creatinine|Bilirubin
+M|Which enzyme does allopurinol inhibit?|Xanthine oxidase|Adenosine deaminase|HGPRT|Ribonucleotide reductase
+M|Which enzyme is severely deficient in Lesch-Nyhan syndrome?|HGPRT|Xanthine oxidase|Adenosine deaminase|PRPP synthetase
+M|Which base is found in RNA but normally not in DNA?|Uracil|Thymine|Cytosine|Guanine
+M|In double-stranded DNA, which base pairs with guanine?|Cytosine|Adenine|Thymine|Uracil
+M|In which direction do DNA polymerases synthesize new strands?|5' to 3'|3' to 5'|Both directions on one strand|From the middle only
+M|Which enzyme unwinds the DNA double helix during replication?|Helicase|Ligase|Primase|Topoisomerase only
+M|Which enzyme joins Okazaki fragments?|DNA ligase|Helicase|Primase|RNA polymerase II
+M|Which eukaryotic enzyme mainly transcribes messenger RNA genes?|RNA polymerase II|RNA polymerase I|RNA polymerase III|Reverse transcriptase
+M|What is the usual start codon in translation?|AUG|UAA|UAG|UGA
+M|Which is a stop codon?|UAA|AUG|GGG|UUU
+M|Which molecule brings amino acids to the ribosome?|Transfer RNA|Messenger RNA|Ribosomal RNA|Small nuclear RNA
+M|What does PCR mainly do?|Amplifies specific DNA sequences|Separates proteins by size|Measures blood glucose|Sequences lipids
+M|Which blot technique detects DNA?|Southern blot|Northern blot|Western blot|Dot test for lipids
+M|Which blot technique detects proteins using antibodies?|Western blot|Southern blot|Northern blot|Eastern DNA blot
+M|Which vitamin deficiency causes scurvy?|Vitamin C|Vitamin D|Vitamin K|Vitamin B12
+M|Which vitamin deficiency causes beriberi?|Thiamine|Riboflavin|Niacin|Folate
+M|Which vitamin deficiency causes pellagra?|Niacin|Thiamine|Vitamin C|Biotin
+M|Which vitamin is needed for gamma-carboxylation of several clotting factors?|Vitamin K|Vitamin A|Vitamin E|Vitamin C
+M|Which vitamin deficiency causes rickets in children?|Vitamin D|Vitamin A|Vitamin K|Vitamin B6
+M|Deficiency of which vitamin in early pregnancy is linked to neural tube defects?|Folate|Vitamin E|Vitamin K|Niacin
+T|Enzymes change the equilibrium position of a reaction.|False
+T|Insulin generally promotes glycogen synthesis.|True
+T|Glucagon generally raises blood glucose through effects on the liver.|True
+T|Skeletal muscle glycogen can directly release free glucose into the blood in large amounts.|False
+T|Mature red blood cells rely on glycolysis for ATP.|True
+T|Mature red blood cells carry out the citric acid cycle.|False
+T|DNA replication is semiconservative.|True
+T|The genetic code is described as degenerate because many amino acids have more than one codon.|True
+T|Introns are normally kept in mature messenger RNA.|False
+T|Vitamins A, D, E and K are fat-soluble.|True
+T|Denaturation usually breaks the peptide bonds of a protein.|False
+T|Hemoglobin has quaternary structure.|True
+T|Myoglobin has four polypeptide subunits.|False
+T|Unsaturated fatty acids contain at least one carbon-carbon double bond.|True
+T|The brain can use ketone bodies during prolonged fasting.|True
+T|The liver readily uses ketone bodies as its own major fuel.|False
+T|G6PD deficiency can lead to hemolysis under oxidative stress.|True
+T|A-T base pairs have more hydrogen bonds than G-C base pairs.|False
+T|Lactate can be converted back to glucose in the liver through the Cori cycle.|True
+T|Allosteric enzymes can be regulated by molecules binding away from the active site.|True
+I|What molecule is commonly called the energy currency of the cell?|ATP|adenosine triphosphate
+I|What organelle is known as the powerhouse of the cell?|Mitochondrion|mitochondria
+I|What is the storage form of glucose in humans?|Glycogen
+I|What three-carbon compound is the end product of aerobic glycolysis?|Pyruvate|pyruvic acid
+I|What enzyme in saliva begins starch digestion?|Salivary amylase|amylase|ptyalin|alpha-amylase
+I|What is the sugar found in DNA?|Deoxyribose|2-deoxyribose
+I|What term describes the process of making RNA from a DNA template?|Transcription
+I|What term describes making protein from messenger RNA?|Translation
+I|What nitrogen waste product is formed by the urea cycle?|Urea
+I|What protein carries oxygen in muscle?|Myoglobin

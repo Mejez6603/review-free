@@ -1,0 +1,104 @@
+@title LTO Exam: Motorcycle Safety and Road Signs
+@subject LTO Exam
+@tags practice, motorcycle, road signs
+
+M|Which sign type tells drivers what they must or must not do?|Regulatory sign|Warning sign|Guide sign|Tourist sign
+M|Which sign type alerts drivers to a possible hazard ahead?|Warning sign|Regulatory sign|Guide sign|Service sign
+M|Which sign type mainly helps drivers find routes and destinations?|Guide sign|Warning sign|Regulatory sign|Hazard marker only
+M|What does a red circle with a diagonal slash over a symbol generally mean?|The action shown is prohibited|The action shown is required|The action shown is recommended|The action shown is allowed only at night
+M|What does a blue circular sign with a white arrow generally indicate?|A mandatory direction to follow|A road is closed to all|A parking area for trucks|A hazard from animals
+M|What does a "No Entry" sign mean?|Vehicles must not enter from that side|Vehicles may enter slowly|Only parking is banned|Overtaking is allowed
+M|What should you do at a "Stop" sign when no vehicles are visible?|Still come to a complete stop, then proceed when safe|Slow down and roll through|Sound your horn and continue|Proceed at normal speed
+M|What should you do at a "Give Way" sign?|Slow down and yield to traffic with priority, stopping if needed|Always take priority|Speed up to merge first|Park beside the sign
+M|What does a sign showing a crossed-out letter P usually mean?|No parking|No pedestrians|No passing lane ahead|Parking is free
+M|What does a sign showing a horn crossed out mean?|Blowing the horn is not allowed|Horn repair is nearby|Sound the horn before the curve|Trumpet players ahead
+M|What does a sign showing a U-shaped arrow crossed out mean?|U-turns are not allowed|The road ahead is curved|A tunnel is ahead|A roundabout is ahead
+M|What does a speed limit sign showing 40 mean?|The maximum speed is 40 km/h|The minimum speed is 40 km/h|The town is 40 km away|The lane is for 40-seat buses
+M|A warning sign shows two arrows pointing in opposite directions. What does it usually warn of?|Two-way traffic|A one-way street|A ban on turning|A parking exit
+M|A warning sign shows a figure walking across stripes. What should you expect?|A pedestrian crossing|A school gym|A walking-only road|A police checkpoint
+M|A warning sign shows a vehicle with wavy tire tracks. What does it warn of?|A slippery road|A winding racetrack|A broken vehicle|A car wash
+M|A warning sign shows a steam train or railway fence. What is ahead?|A railway level crossing|A bus terminal|A bridge for boats|A factory gate
+M|A warning sign shows a road becoming narrower. What should you do?|Slow down and be ready to adjust your position|Speed up before the narrow part|Overtake at the narrow point|Stop and park
+M|What do orange or high-visibility temporary signs commonly indicate?|Road works or temporary conditions|A national park|A permanent parking space|An expressway toll discount
+M|What does a solid white stop line show?|Where to stop when required|Where to park|Where to overtake|Where to turn around
+M|What should a rider do when approaching a pedestrian crossing?|Slow down and be ready to stop for people crossing|Speed up to pass first|Weave between the people|Overtake a vehicle stopped at the crossing
+M|What do white arrows painted inside a lane indicate?|The permitted or required movement for that lane|The location of fuel|The speed of the lane|The height limit
+M|Which has higher authority at an intersection where a traffic enforcer is directing traffic?|The enforcer's directions|The traffic light|The lane arrow|The driver behind you
+M|Which law requires motorcycle helmets that meet government product standards?|Republic Act No. 10054|Republic Act No. 10666|Republic Act No. 8750|Republic Act No. 10913
+M|What mark or sticker helps show that a helmet passed Philippine product certification requirements?|The PS mark or ICC sticker|A brand logo only|A racing number|A price tag
+M|Why should a helmet's chin strap be fastened properly?|So the helmet stays on during a crash|So it can be removed faster while riding|To improve fuel economy|To hold a phone
+M|What should you do with a helmet that has been through a hard crash impact?|Replace it|Repaint it and keep using it|Glue the visor and continue|Lend it to a back rider
+M|Which clothing best protects a rider?|A sturdy jacket, long pants, gloves and closed over-the-ankle footwear|A tank top and slippers|Shorts and sandals|A loose raincoat and bare feet
+M|Why should riders wear bright or reflective gear?|To be seen more easily by others|To make the engine cooler|To ride faster legally|To avoid wearing a helmet
+M|Which brake usually provides most of a motorcycle's stopping power on a dry, straight road?|Front brake|Rear brake|Engine kill switch|Clutch lever
+M|What is the recommended way to stop quickly on a motorcycle in a straight line?|Apply both brakes progressively|Grab the front brake suddenly|Stomp only the rear brake|Switch off the ignition
+M|Where should you look when riding through a curve?|Through the turn toward where you want to go|Down at the front wheel|At the roadside object you want to avoid|At your mirrors only
+M|When should you slow down for a sharp curve?|Before entering the curve|In the middle with hard braking|After leaving it|Only if another rider is there
+M|At normal road speeds, how do you start a motorcycle leaning to the left?|Press gently forward on the left handlebar grip|Press forward on the right grip|Stand on the right foot peg only|Turn off the throttle fully
+M|What should your knees generally do while riding?|Stay close to the fuel tank or body of the motorcycle|Point far outward|Rest on the handlebars|Hang loose to the ground
+M|Where should a rider's feet be while the motorcycle is moving?|On the foot pegs or boards|Dragging on the road|Crossed on the front fender|On the exhaust pipe
+M|What should a back rider do in a turn?|Move with the rider and avoid sudden leaning against the turn|Lean sharply the opposite way|Stand up|Let go and wave
+M|How does carrying a passenger usually affect braking distance?|It can increase it|It removes the need to brake|It always halves it|It has no effect on handling
+M|Which pre-ride check list is often used for motorcycles and starts with tires and wheels?|T-CLOCS|PASS|RACE|ABCD
+M|In T-CLOCS, what does the letter L stand for?|Lights and electrics|Lanes|License renewal|Luggage price
+M|What should you check on a motorcycle chain?|Tension, lubrication and wear|Paint color|Radio signal|Mirror tint
+M|What can happen with underinflated tires?|Poor handling and faster or uneven wear|Better braking in all conditions|Longer tire life|A quieter horn
+M|Which riding position in a lane is generally best?|The position that gives good visibility and space for the current conditions|Always the very edge of the road|Always beside a truck's rear wheel|Always between two moving lanes
+M|Where is a rider most likely to be unseen beside a large truck?|In the truck's blind spots|Far behind with the driver's mirrors visible|In a marked parking bay|On the sidewalk
+M|What should you do before overtaking a large truck?|Make sure it is legal and clear, signal, and avoid lingering beside it|Squeeze between it and the curb|Ride in its blind spot for a while|Overtake on a blind curve
+M|What is lane splitting or squeezing between moving vehicles likely to do?|Reduce your safety space and increase crash risk|Make you more visible to all drivers|Shorten braking distance|Protect you from open doors
+M|Which scanning strategy stands for Search, Evaluate, Execute?|SEE|RACE|PASS|FIFO
+M|What is a common cause of motorcycle crashes at intersections?|Other drivers failing to see or judge the motorcycle|Riders wearing helmets|Bright daytime weather|Correct signaling
+M|What should you do when passing a row of parked cars?|Leave enough space for opening doors and watch for people|Ride as close as possible|Speed up and look at your phone|Use only the sidewalk
+M|Which road surface is especially slippery for motorcycles just as light rain begins?|A road where water mixes with oil and dirt|A clean dry road|A rough dry shoulder only|A dry covered garage
+M|How should you cross railway tracks on a motorcycle when practical and safe?|As close to a right angle as possible|Nearly parallel to the rails|While braking hard on the rail|While leaning deeply
+M|What should you do if you must ride over loose gravel?|Slow down beforehand and use smooth, gentle inputs|Brake hard in the middle|Turn sharply and accelerate|Close your eyes briefly
+M|What should you do on a flooded road of unknown depth?|Avoid riding through it and find a safer route|Speed through it|Follow a large truck closely into it|Stand on the seat and continue
+M|If your motorcycle front end starts wobbling, which response is safest?|Hold the grips firmly without fighting hard, and ease off the throttle gradually|Brake as hard as possible|Accelerate sharply|Let go of the handlebars
+M|What should you do if a tire suddenly loses air while riding?|Keep a firm grip, ease off the throttle and slow down gradually|Grab both brakes hard at once|Turn sharply to the roadside|Switch to a higher gear and speed up
+M|What should you do if the throttle sticks open?|Pull in the clutch and use the engine stop switch while braking safely|Twist it further|Jump off|Remove your hand from the brakes
+M|What should you do if a dog starts chasing you?|Slow down as you approach it, then accelerate away smoothly when safe|Kick at it while riding|Swerve into oncoming traffic|Close your eyes and brake hard
+M|How should you ride in strong crosswinds?|Slow down, keep a relaxed firm grip and be ready for gusts|Stiffen your arms and speed up|Ride with one hand|Follow a truck very closely
+M|What is the safest approach when riding at night?|Ride at a speed that lets you stop within the distance you can see|Wear dark clothes and tailgate|Use no lights in towns|Rely on other drivers' lights only
+M|What should you do if you are tired during a long ride?|Take a break in a safe place|Close one eye at a time|Ride faster to finish|Hold the phone to stay awake
+M|What does fatigue do to a rider?|Slows reaction and reduces attention|Improves balance|Sharpens vision|Shortens stopping distance
+M|Where should cargo be placed on a motorcycle?|Low, secure and balanced so it does not block lights or controls|Hanging loosely from the handlebar|Held in the rider's left hand|On top of the headlight
+M|Which should you do before riding an unfamiliar motorcycle?|Learn the location and feel of its controls|Ride at full speed to test it|Remove the mirrors|Skip the brake check
+M|Why should you check the side stand before moving off?|To make sure it is fully raised|To use it as a brake while moving|To hang a bag on it|To change gears with it
+M|What must a driver's license cover before its holder may drive a motorcycle?|The motorcycle vehicle category|Only private cars|Nothing, if the trip is short|Only the owner's home address
+M|What document proves that a motorcycle is registered?|Certificate of Registration with the current Official Receipt|A sales brochure|A repair estimate|A helmet receipt
+M|When is it proper to ride on the sidewalk to avoid traffic?|It is not allowed as a shortcut through traffic|Whenever traffic is heavy|Only if you sound the horn|Only during rain
+M|What should you do before changing lanes on a motorcycle?|Check mirrors, signal, look over your shoulder and move when clear|Signal after moving|Look only straight ahead|Use hazard lights and move at once
+M|What is the risk of leaving your turn signal flashing after a turn?|It can confuse others about your next movement|It improves your braking|It charges the battery|It gives you the right of way
+M|What is the best way to deal with road rage as a rider?|Do not retaliate, and move away safely|Block the vehicle|Hit its mirror|Race it
+M|What should you do when riding through a school zone?|Slow down and watch for children|Speed up to leave the area quickly|Sound the horn continuously|Ride on the sidewalk
+T|A rider should fasten the helmet even for a very short trip.|True
+T|A construction hard hat is an acceptable motorcycle helmet.|False
+T|Both the rider and back rider need protective helmets under the motorcycle helmet law.|True
+T|The front brake should never be used.|False
+T|Slippers give good protection when riding.|False
+T|Riders can be hard for other drivers to see.|True
+T|Daytime visibility does not matter for a motorcycle.|False
+T|Painted road markings can be slippery when wet.|True
+T|Braking hard while leaned deeply in a curve can reduce stability.|True
+T|A rider may safely text while stopped in a moving lane at a red light.|False
+T|Mirrors should be adjusted before riding.|True
+T|Engine braking can help slow a motorcycle.|True
+T|Tire pressure never needs to be checked if the tire looks full.|False
+T|Alcohol can affect a rider's balance and judgment.|True
+T|An open-face helmet protects the chin as much as a full-face helmet.|False
+T|Warning signs give notice of conditions that call for caution.|True
+T|A guide sign is mainly used to prohibit actions.|False
+T|Under RA 10666, a child who cannot reach the foot peg may ride as a motorcycle back rider on a road with a speed limit above 60 km/h when there is no medical emergency.|False
+T|Keeping a space cushion gives a rider more time to react.|True
+T|Loud exhaust modifications replace the need for lights and signals.|False
+I|What color is usually the border of a prohibition road sign?|Red
+I|What protective item must both motorcycle rider and back rider wear?|Helmet|helmets
+I|What does the T in the T-CLOCS motorcycle check stand for? Answer in one or more words.|Tires and wheels|Tires|Tires & wheels
+I|Which brake lever is usually operated by the rider's right hand?|Front brake|front
+I|Which foot usually operates the rear brake pedal on a manual motorcycle?|Right foot|right
+I|What do you call the passenger sitting behind the motorcycle rider?|Back rider|backrider|pillion|pillion rider
+I|What shape is a standard stop sign?|Octagon|octagonal
+I|What word describes signs that warn of hazards ahead?|Warning|warning signs
+I|What do you call the area around a vehicle that the driver cannot see?|Blind spot|blindspot
+I|A road sign shaped like an inverted triangle usually means what? Answer in two words.|Give way|Yield

@@ -21,7 +21,7 @@ M|Under RA 4136, what is the maximum speed for passenger cars on open country ro
 M|Under RA 4136, what is the maximum speed for motor trucks and buses on open country roads?|50 km/h|80 km/h|90 km/h|100 km/h
 M|Under RA 4136, what is the maximum speed when passing a school zone?|20 km/h|30 km/h|40 km/h|60 km/h
 M|Under RA 4136, what is the maximum speed on city and municipal streets with light traffic when no designated through street?|30 km/h|50 km/h|60 km/h|80 km/h
-M|Under RA 4136, what is the maximum speed on through streets or boulevards that are clear of traffic?|40 km/h|20 km/h|70 km/h|90 km/h
+M|Under RA 4136, what is the maximum speed for passenger cars on through streets or boulevards that are clear of traffic?|40 km/h|20 km/h|70 km/h|90 km/h
 M|Two vehicles reach an intersection without signals at about the same time. Under RA 4136, who generally yields?|The vehicle on the left yields to the vehicle on the right|The vehicle on the right yields to the vehicle on the left|The larger vehicle never yields|The slower vehicle always goes first
 M|A vehicle is already inside an uncontrolled intersection as you approach. What should you do?|Yield to the vehicle already in the intersection|Accelerate to go first|Flash your lights and proceed|Block its path
 M|What should you do when an ambulance with its siren on approaches?|Move to the right side and give way|Follow closely behind it|Race ahead of it|Stop in the middle of the road

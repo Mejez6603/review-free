@@ -1,0 +1,104 @@
+@title Bar Exam Review: Civil Law
+@subject Bar Exam
+@tags practice, for lawyers, civil code
+
+M|Which law is the Civil Code of the Philippines?|Republic Act No. 386|Republic Act No. 3815|Executive Order No. 209|Republic Act No. 7160
+M|Which issuance is the Family Code of the Philippines?|Executive Order No. 209|Executive Order No. 292|Republic Act No. 386|Presidential Decree No. 603
+M|Unless a law provides otherwise, when does it take effect after completion of its publication?|After fifteen days|Immediately|After thirty days|After sixty days
+M|What is the rule on ignorance of the law under the Civil Code?|Ignorance of the law excuses no one from compliance|Ignorance excuses minors and adults alike|Ignorance excuses foreigners in all cases|Ignorance excuses those who did not read the law
+M|What is the general rule on the retroactivity of laws under the Civil Code?|Laws have no retroactive effect unless the contrary is provided|All laws are retroactive|Laws are retroactive if published late|Only civil laws are always retroactive
+M|What is the fitness to be the subject of legal relations called?|Juridical capacity|Capacity to act|Legal separation|Parental authority
+M|What determines civil personality under the Civil Code?|Birth|Conception in all cases|Baptism|Registration of the birth certificate
+M|A child with an intra-uterine life of less than seven months is deemed born only if it lives how long after separation from the mother's womb?|At least 24 hours|At least 1 hour|At least 7 days|At least 30 days
+M|If there is doubt which of two persons called to succeed each other died first, and there is no proof, what is presumed?|They died at the same time|The older died first|The younger died first|The male died first
+M|What is the age of majority in the Philippines?|18 years|21 years|16 years|25 years
+M|Which is an essential requisite of marriage under the Family Code?|Consent freely given in the presence of the solemnizing officer|A marriage license|A wedding reception|At least two witnesses
+M|Which is a formal requisite of marriage?|A valid marriage license, except in cases provided by law|Legal capacity of the parties|Consent of the parties|Financial stability
+M|How long is a marriage license valid from the date of issue?|120 days|30 days|60 days|One year
+M|What is the minimum age to contract marriage under the Family Code?|18 years|16 years|21 years|25 years
+M|What is the general status of a marriage where either party is below 18, even with parental consent?|Void from the beginning|Voidable|Valid|Unenforceable
+M|Which article of the Family Code deals with psychological incapacity?|Article 36|Article 3|Article 55|Article 148
+M|For marriages under the Family Code without a marriage settlement, what property regime generally applies?|Absolute community of property|Conjugal partnership of gains|Complete separation of property|Co-ownership under Article 148
+M|What is the effect of a decree of legal separation on the marriage bond?|The bond is not severed|The parties may remarry|The marriage is declared void|The marriage is annulled
+M|What kind of obligation is a juridical necessity?|One to give, to do or not to do|One that is purely moral|One that cannot be enforced|One based only on courtesy
+M|Which is a source of obligations under Article 1157?|Quasi-contracts|Customs of the neighbors|Moral advice|Personal wishes
+M|What is the negligent act or omission causing damage, where there is no pre-existing contract between the parties, called?|Quasi-delict|Solutio indebiti|Novation|Condonation
+M|What quasi-contract arises when something is received without right and was unduly delivered by mistake?|Solutio indebiti|Negotiorum gestio|Dacion en pago|Culpa aquiliana
+M|What quasi-contract involves voluntarily managing another's abandoned or neglected business without authority?|Negotiorum gestio|Solutio indebiti|Agency by contract|Commodatum
+M|What standard of diligence applies when neither law nor stipulation states another?|Diligence of a good father of a family|Extraordinary diligence|Slight diligence|No diligence
+M|As a general rule, when does a debtor of an obligation to deliver incur delay?|From the time the creditor judicially or extrajudicially demands performance|From the date the contract is signed|Only after a court judgment|One year after the due date
+M|When is there solidary liability?|When the obligation expressly states it, or the law or nature of the obligation requires it|Whenever there are two debtors|Always, by presumption|Never in contracts
+M|When several debtors are bound and nothing indicates solidarity, how is the obligation presumed?|Joint|Solidary|Void|Alternative
+M|In an alternative obligation, who generally has the right of choice?|The debtor, unless expressly granted to the creditor|The creditor in all cases|A third person|The court
+M|Which extinguishes an obligation by substituting a new obligation, debtor or creditor?|Novation|Confusion|Compensation|Condonation
+M|What extinguishes an obligation when two persons are creditors and debtors of each other?|Compensation|Novation|Confusion|Remission
+M|What occurs when the characters of creditor and debtor are merged in the same person?|Confusion or merger|Compensation|Novation|Rescission
+M|What is the gratuitous waiver of a debt by the creditor called?|Condonation or remission|Consignation|Dation in payment|Assignment
+M|What is the deposit of the thing due with judicial authority when the creditor refuses without just cause to accept payment?|Consignation|Compensation|Subrogation|Cession
+M|What is the delivery of property to the creditor as accepted payment of a debt in money?|Dation in payment|Payment by cession|Consignation|Application of payments
+M|What are the three essential requisites of a contract?|Consent, object certain and cause|Offer, notarization and registration|Writing, witnesses and a seal|Capacity, delivery and payment
+M|How are most contracts perfected?|By mere consent|By notarization|By delivery in all cases|By registration
+M|Which contract is a real contract perfected by delivery of the object?|Commodatum|Sale|Lease|Agency
+M|What principle lets parties set terms not contrary to law, morals, good customs, public order or public policy?|Autonomy of contracts|Relativity of contracts|Mutuality of contracts|Consensuality
+M|Which principle says a contract's validity or compliance cannot be left to the will of one party?|Mutuality|Autonomy|Relativity|Obligatory force
+M|Which principle says contracts generally take effect only between the parties, their assigns and heirs?|Relativity|Mutuality|Autonomy|Consensuality
+M|What is a stipulation in favor of a third person called?|Stipulation pour autrui|Pactum commissorium|Solutio indebiti|Dacion en pago
+M|What is the status of a contract where consent was obtained through intimidation?|Voidable|Void|Rescissible|Unenforceable for lack of writing
+M|What is the status of a contract whose cause or object is contrary to law?|Void|Voidable|Rescissible|Valid until annulled
+M|What is the status of a contract entered into in another's name without any authority and not ratified?|Unenforceable|Rescissible|Valid|Voidable
+M|What is the prescriptive period for an action to annul a voidable contract?|Four years|One year|Six years|Ten years
+M|Which action or defense for declaring the inexistence of a contract does not prescribe?|That involving a void contract|That involving a voidable contract|That involving a rescissible contract|That involving an oral lease
+M|Which rule requires certain agreements to be in writing to be enforceable by action?|Statute of Frauds|Parol evidence waiver|Doctrine of last clear chance|Torrens principle
+M|What is earnest money in a contract of sale generally considered?|Part of the price and proof of the perfection of the contract|A gift to the seller|A penalty only|Rent
+M|In a double sale of immovable property, who is preferred first?|The one who in good faith first recorded it in the Registry of Property|The one who offered the higher price|The one who signed last|The one who knows the seller better
+M|What is a loan of a non-consumable thing for use without charge, to be returned?|Commodatum|Mutuum|Deposit|Antichresis
+M|Which security contract gives the creditor the right to receive the fruits of an immovable and apply them to the debt?|Antichresis|Pledge|Chattel mortgage|Guaranty
+M|What is the Latin term for a stipulation letting a creditor automatically appropriate the thing given as security?|Pactum commissorium|Pactum de non alienando clause|Stipulation pour autrui|Habendum clause
+M|In which contract does a person bind themselves to render service or do something in representation of another, with consent or authority?|Agency|Partnership|Deposit|Lease
+M|Which right allows enjoying another's property with the obligation of preserving its form and substance, as a rule?|Usufruct|Easement of right of way|Possession by theft|Antichresis
+M|What is an encumbrance imposed on an immovable for the benefit of another immovable belonging to a different owner?|Easement or servitude|Usufruct|Lease|Mortgage
+M|Which is considered immovable property under the Civil Code?|Trees attached to the land|A car parked in a garage|Money in a wallet|A laptop
+M|What exists when ownership of an undivided thing belongs to different persons?|Co-ownership|Usufruct|Agency|Subrogation
+M|What may the owner of land do when another built on it in good faith?|Appropriate the work after paying indemnity, or require the builder to pay the price of the land, subject to the rules in Article 448|Demolish it at the builder's expense without any option|Take it without paying anything|Imprison the builder
+M|What are the kinds of succession according to how they take place?|Testamentary, legal or intestate, and mixed|Direct, indirect and joint|Oral, written and implied|Civil, criminal and administrative
+M|What is a will entirely written, dated and signed by the hand of the testator called?|Holographic will|Notarial will|Joint will|Nuncupative will
+M|What is the minimum age to make a will?|18 years|15 years|21 years|25 years
+M|What is the portion of the estate reserved by law for compulsory heirs?|Legitime|Free portion|Devise|Legacy
+M|What is a gift of real property made by will called?|Devise|Legacy|Donation inter vivos|Dowry
+M|What is the prescriptive period for an action upon a written contract?|Ten years|Four years|Six years|One year
+M|What is the prescriptive period for an action upon an oral contract?|Six years|Ten years|Four years|Two years
+M|What is the prescriptive period for an action based on a quasi-delict?|Four years|One year|Six years|Ten years
+M|Which damages are awarded to vindicate a right that was violated, not to compensate for loss?|Nominal damages|Actual damages|Liquidated damages|Compensatory damages
+M|Which damages are imposed by way of example or correction for the public good?|Exemplary damages|Nominal damages|Temperate damages|Actual damages
+M|Which damages are agreed upon by the parties to a contract in case of breach?|Liquidated damages|Moral damages|Temperate damages|Nominal damages
+M|Which damages may be awarded when some pecuniary loss is certain but its amount cannot be proved with certainty?|Temperate damages|Liquidated damages|Moral damages|Exemplary damages
+T|Custom contrary to law, public order or public policy shall not be countenanced.|True
+T|A conceived child is considered born for all purposes favorable to it, if later born with the required conditions.|True
+T|Death extinguishes civil personality.|True
+T|A judge who finds the law silent may refuse to render judgment.|False
+T|A marriage license is an essential requisite of marriage, not a formal one.|False
+T|Legal separation allows the spouses to remarry.|False
+T|Philippine law relating to family rights and status binds citizens even when they are living abroad.|True
+T|Real property is subject to the law of the country where it is located.|True
+T|Obligations arising from contracts have the force of law between the contracting parties.|True
+T|Solidarity among debtors is always presumed.|False
+T|A fortuitous event never excuses a debtor under any circumstance.|False
+T|A voidable contract is binding unless annulled by a proper action in court.|True
+T|A void contract can be validated by ratification.|False
+T|A contract of sale is generally consensual.|True
+T|Ownership of a thing sold generally passes to the buyer upon actual or constructive delivery.|True
+T|A joint will executed by two Filipinos in the same instrument is valid in the Philippines.|False
+T|Compulsory heirs may be deprived of their legitime without any legal cause.|False
+T|Succession rights are transmitted from the moment of death of the decedent.|True
+T|A donation of an immovable must be made in a public document to be valid.|True
+T|Mortgage requires that the thing mortgaged always be delivered to the creditor.|False
+I|What term means the reserved portion of an estate for compulsory heirs?|Legitime
+I|What do you call the person who died leaving property to be inherited, whether or not there is a will?|Decedent
+I|What do you call a person who makes a will?|Testator
+I|What kind of succession happens when a person dies without a valid will?|Intestate succession|intestacy|legal succession|intestate
+I|What is the loan for use of a non-consumable thing, essentially gratuitous?|Commodatum
+I|What term describes the extinguishment of an obligation by substituting a new one?|Novation
+I|What Civil Code term is used for negligence that creates liability without a prior contract, also called culpa aquiliana?|Quasi-delict|quasi delict|tort
+I|What kind of damages cover mental anguish, serious anxiety and similar injury?|Moral damages|moral
+I|What is the Latin name for a simple loan of money or another consumable thing, to be repaid in the same kind and quality?|Mutuum|simple loan
+I|What do you call the right to enjoy and dispose of a thing, with no other limitations than those established by law?|Ownership

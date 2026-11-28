@@ -91,7 +91,7 @@ T|In mala prohibita offenses, good faith is generally always a complete defense.
 T|The death of an accused before final judgment extinguishes criminal liability.|True
 T|A court may punish an act that no law defines as a crime if the judge finds it immoral.|False
 T|A spouse who steals from the other spouse is generally criminally liable for theft with no exemption.|False
-T|Piracy may be punished even if committed outside the usual territorial limits stated in the law.|True
+T|The Revised Penal Code can apply to piracy even when it is committed outside Philippine territory.|True
 T|Prescription of a crime generally begins on the day the crime is discovered by the offended party, the authorities or their agents.|True
 I|What Latin or Spanish term in the RPC refers to deceit or deliberate intent?|Dolo
 I|What term in the RPC refers to fault or negligence as a means of committing a felony?|Culpa

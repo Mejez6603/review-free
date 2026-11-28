@@ -1,0 +1,104 @@
+@title Civil Service Exam: Analytical Ability
+@subject Civil Service Exam
+@tags practice, logic, reasoning
+
+M|All clerks are employees. Maria is a clerk. Which conclusion follows?|Maria is an employee.|All employees are clerks.|Maria is a manager.|No employee is a clerk.
+M|All roses are flowers. Some flowers fade quickly. What can be concluded about whether roses fade quickly?|Nothing certain follows from these statements|Some roses fade quickly|All roses fade quickly|No rose fades quickly
+M|No reptiles are mammals. All snakes are reptiles. Which conclusion follows?|No snakes are mammals.|All mammals are snakes.|Some snakes are mammals.|All reptiles are snakes.
+M|Some teachers are musicians. All musicians can read notes. Which conclusion follows?|Some teachers can read notes.|All teachers can read notes.|No teacher can read notes.|All who read notes are teachers.
+M|If it rains, the field gets wet. The field is not wet. What follows?|It did not rain.|It rained.|The field is dry because of the sun.|It will rain later.
+M|If the alarm rings, the staff leave the building. The alarm rang. What follows?|The staff leave the building.|The staff stay inside.|The alarm is broken.|No conclusion about the staff is possible.
+M|If Ben studies, he passes. Ben passed. What can be concluded for certain?|Nothing certain about whether Ben studied|Ben studied|Ben did not study|Ben failed
+M|Either the report is on the desk or it is in the cabinet. It is not on the desk. Where is it?|In the cabinet|On the desk|In the car|It cannot be determined from the statements
+M|All A are B. All B are C. Which must be true?|All A are C.|All C are A.|Some A are not C.|No B are A.
+M|Some documents are urgent. All urgent items are processed first. Which must be true?|Some documents are processed first.|All documents are processed first.|Only documents are processed first.|No documents are urgent.
+M|Which is the negation of "All applicants are present"?|At least one applicant is not present.|No applicant is present.|All applicants are absent.|Some applicants are present.
+M|Which is the negation of "Some files are missing"?|No files are missing.|All files are missing.|Some files are not missing.|At least one file is missing.
+M|What is logically equivalent to "If you are a member, then you may enter"?|If you may not enter, then you are not a member.|If you may enter, then you are a member.|If you are not a member, then you may not enter.|You may enter only on Mondays.
+M|Complete the number series: 5, 10, 17, 26, 37, ____.|50|48|49|52
+M|Complete the number series: 3, 6, 11, 18, 27, ____.|38|36|39|40
+M|Complete the number series: 2, 5, 11, 23, 47, ____.|95|94|71|96
+M|Complete the number series: 1, 8, 27, 64, ____.|125|100|81|216
+M|Complete the number series: 4, 9, 19, 39, 79, ____.|159|158|119|160
+M|Complete the number series: 120, 60, 20, 5, ____.|1|2|0|4
+M|Complete the number series: 7, 14, 12, 24, 22, 44, ____.|42|46|88|40
+M|Complete the number series: 2, 3, 5, 7, 11, 13, ____.|17|15|19|16
+M|Complete the number series: 10, 13, 11, 14, 12, 15, ____.|13|16|18|12
+M|Complete the number series: 1, 2, 6, 24, 120, ____.|720|240|600|840
+M|Complete the number series: 0, 3, 8, 15, 24, ____.|35|33|36|48
+M|Complete the number series: 64, 49, 36, 25, ____.|16|18|20|9
+M|Complete the letter series: A, C, E, G, ____.|I|H|J|K
+M|Complete the letter series: Z, X, V, T, ____.|R|S|Q|P
+M|Complete the letter series: B, E, H, K, ____.|N|M|O|L
+M|Complete the letter series: A, B, D, G, K, ____.|P|O|N|Q
+M|Complete the pattern: AZ, BY, CX, DW, ____.|EV|EU|FV|VE
+M|Complete the pattern: A1, C3, E5, G7, ____.|I9|H8|I8|J9
+M|Which one does not belong?|Carrot|Mango|Banana|Papaya
+M|Which number does not belong: 4, 9, 16, 20, 25?|20|4|9|25
+M|Which number does not belong: 2, 3, 5, 9, 11?|9|2|3|11
+M|Which shape does not belong: square, rectangle, circle, trapezoid?|Circle|Square|Rectangle|Trapezoid
+M|Which one does not belong: January, March, June, May, July?|June|January|March|July
+M|Glove is to hand as sock is to ____.|Foot|Shoe|Leg|Cloth
+M|Seed is to tree as egg is to ____.|Bird|Nest|Shell|Feather
+M|Chapter is to book as scene is to ____.|Play|Actor|Stage|Ticket
+M|Drought is to rain as famine is to ____.|Food|Water pipe|Farmer|Harvest tool
+M|In one pattern, 1 gives 1 and 2 gives 8. Following the same pattern, what does 3 give?|27|12|9|24
+M|In one pattern, 4 gives 17 and 5 gives 26, each using the square of the number. What does 7 give?|50|49|48|36
+M|In a code, CAT is written as DBU. How is DOG written?|EPH|CNF|EPG|FQI
+M|In a code, each letter is replaced by the letter two places ahead. How is BAG written?|DCI|CBH|ZYE|DCH
+M|In a code, MAP is written as PAM. How is TOW written?|WOT|OWT|TWO|WTO
+M|Using A=1, B=2 and so on, which word has the letter values 4, 15, 7?|DOG|DIG|COG|DOT
+M|Ana is taller than Bea. Bea is taller than Cara. Who is the shortest?|Cara|Ana|Bea|It cannot be determined
+M|Dan is older than Eli but younger than Fe. Who is the oldest?|Fe|Dan|Eli|It cannot be determined
+M|Gio finished before Hana. Ian finished after Hana. Who finished first among the three?|Gio|Hana|Ian|It cannot be determined
+M|Jun is heavier than Kim. Lea is heavier than Kim. Who is heavier, Jun or Lea?|It cannot be determined|Jun|Lea|They weigh the same
+M|In a line of 20 people, Mia is 7th from the front. What is Mia's position from the back?|14th|13th|15th|12th
+M|In a row, Noel is 9th from the left and 12th from the right. How many people are in the row?|20|21|19|22
+M|Facing north, you turn right, then right again. Which direction do you face?|South|North|East|West
+M|Facing east, you turn left, then left again, then left once more. Which direction do you face?|South|North|East|West
+M|A man walks 3 km north, then 4 km east. What is the straight-line distance from his start?|5 km|7 km|1 km|12 km
+M|A woman walks 10 m west, 5 m north, then 10 m east. Where is she from her start?|5 m north|10 m west|5 m south|At the start
+M|If today is Monday, what day will it be 10 days from now?|Thursday|Wednesday|Friday|Tuesday
+M|If the day before yesterday was Friday, what is tomorrow?|Monday|Sunday|Tuesday|Saturday
+M|If March 1 falls on a Wednesday, what day is March 15?|Wednesday|Thursday|Tuesday|Friday
+M|What is the smaller angle between the clock hands at 3:00?|90 degrees|60 degrees|120 degrees|180 degrees
+M|What is the smaller angle between the clock hands at 4:00?|120 degrees|90 degrees|100 degrees|150 degrees
+M|A woman points to a boy and says, "He is the son of my mother's only daughter." What is the boy to the woman?|Her son|Her brother|Her nephew|Her cousin
+M|Pat is the brother of Quin. Quin is the daughter of Rey. How is Pat related to Rey?|Son|Daughter|Brother|Father
+M|Your father's sister's child is your what?|Cousin|Sibling|Nephew or niece|Uncle or aunt
+M|A table shows sales: Monday 40, Tuesday 55, Wednesday 35, Thursday 70. What is the total?|200|190|210|195
+M|Sales were: Monday 40, Tuesday 55, Wednesday 35, Thursday 70. What is the average per day?|50|45|55|40
+M|An office processed 80 forms in January and 100 in February. What was the percent increase?|25%|20%|80%|125%
+M|Of 200 applicants, 30% passed. How many did not pass?|140|60|170|30
+M|In a class of 40, 25 like math, 20 like science and 10 like both. How many like neither?|5|0|15|10
+M|Five people each shake hands once with every other person. How many handshakes occur?|10|20|25|5
+T|From "All dogs are animals", we can conclude that all animals are dogs.|False
+T|If all P are Q and x is P, then x is Q.|True
+T|"Some students are athletes" proves that some students are not athletes.|False
+T|If "No M are N" is true, then "No N are M" is also true.|True
+T|If "Some X are Y" is true, then "Some Y are X" is also true.|True
+T|From "If it is a whale, it is a mammal", we can conclude that every mammal is a whale.|False
+T|The contrapositive of a true conditional statement is also true.|True
+T|Two events happening together always proves that one caused the other.|False
+T|If today is Sunday, then seven days from today is also Sunday.|True
+T|Turning right twice makes you face the opposite direction.|True
+T|If A is taller than B and B is taller than C, then A is taller than C.|True
+T|If A is the sister of B, then B must be the sister of A.|False
+T|A conclusion can be valid in form even if one premise is false.|True
+T|In the series 2, 4, 8, 16, each term is double the one before it.|True
+T|In the series 1, 4, 9, 16, the next term is 20.|False
+T|A single counterexample can disprove a statement that begins with "all".|True
+T|"Few reports were late" means no report was late.|False
+T|If a number is divisible by 6, it is divisible by both 2 and 3.|True
+T|If a number is divisible by 2, it must be divisible by 4.|False
+T|An argument that attacks the speaker instead of the claim is an ad hominem argument.|True
+I|What number comes next: 2, 4, 6, 8? Answer with a number.|10
+I|What letter comes next: A, D, G, J? Answer with one letter.|M
+I|If you face west and then turn 180 degrees, which direction do you face?|East
+I|What day comes three days after Friday?|Monday
+I|How many days are there in two weeks? Answer with a number.|14
+I|What number is missing: 5, 10, ____, 20, 25?|15
+I|Your mother's brother is your what?|Uncle
+I|What number comes next: 81, 72, 63, 54? Answer with a number.|45
+I|In a race, you pass the runner in second place. What place are you in now?|Second|2nd|2|second place
+I|How many handshakes occur when three people each shake hands once with each other? Answer with a number.|3|three

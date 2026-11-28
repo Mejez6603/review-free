@@ -1,0 +1,104 @@
+@title Physician Licensure Exam: Pharmacology
+@subject Physician Licensure Exam
+@tags practice, for doctors, pharmacology
+
+M|What does pharmacokinetics study?|What the body does to a drug|What a drug does to the body|Only drug prices|Only plant sources of drugs
+M|What does pharmacodynamics study?|What a drug does to the body|What the body does to a drug|How tablets are packaged|How drugs are advertised
+M|What is bioavailability?|The fraction of a dose reaching systemic circulation unchanged|The total price of a dose|The time to dissolve a capsule only|The number of side effects
+M|What is the bioavailability of an intravenous dose, by definition?|100 percent|50 percent|25 percent|0 percent
+M|What is first-pass metabolism?|Drug metabolism before it reaches systemic circulation, often in the gut and liver after oral dosing|Renal excretion after a second dose|Binding to bone only|Absorption through the skin
+M|Which organ is the major site of drug metabolism?|Liver|Spleen|Heart|Pancreas
+M|Which enzyme family is central to many Phase I drug reactions?|Cytochrome P450|Amylases|DNA ligases|ATP synthases only
+M|Which is a typical Phase II metabolic reaction?|Glucuronidation|Oxidation|Reduction|Hydrolysis
+M|After how many half-lives is steady state approximately reached with constant dosing?|About four to five|One|Two|Twenty
+M|In first-order elimination, what stays constant?|The fraction eliminated per unit time|The amount eliminated per unit time|The plasma concentration|The dose interval only
+M|In zero-order elimination, what stays constant?|The amount eliminated per unit time|The fraction eliminated per unit time|The half-life|The volume of urine
+M|What does the loading dose mainly depend on?|Volume of distribution and target concentration|Clearance alone|Dosing interval alone|Drug color
+M|What does the maintenance dose rate mainly depend on at steady state?|Clearance and target concentration|Tablet size alone|Volume of distribution alone|Time of purchase
+M|What does a large volume of distribution generally suggest?|Extensive distribution into tissues|The drug stays only in plasma|No absorption|Immediate excretion
+M|What is an agonist?|A ligand that binds and activates a receptor|A ligand that binds without effect and blocks others|An enzyme that digests receptors|A drug with no affinity
+M|What is a competitive antagonist's usual effect on an agonist dose-response curve?|A rightward shift with the same maximal effect possible|A lower maximal effect with no shift in every case|A leftward shift|No change
+M|What does potency refer to?|The amount of drug needed to produce a given effect|The maximum effect a drug can produce|The duration of storage|The safety margin only
+M|What does efficacy refer to?|The maximal effect a drug can produce|The dose needed for half effect|The rate of absorption|The cost per tablet
+M|What does a narrow therapeutic index indicate?|A small margin between effective and toxic exposure|A very large safety margin|No need for monitoring|Rapid excretion always
+M|Which drug is a classic opioid antagonist used for opioid overdose?|Naloxone|Flumazenil|Atropine|Protamine
+M|Which agent reverses the effects of benzodiazepines at their receptor?|Flumazenil|Naloxone|Physostigmine|Vitamin K
+M|Which is the antidote commonly used for acetaminophen overdose?|N-acetylcysteine|Deferoxamine|Naloxone|Fomepizole
+M|Which reverses unfractionated heparin?|Protamine sulfate|Vitamin K|Idarucizumab|Flumazenil
+M|Which helps reverse the effect of warfarin by restoring clotting factor production?|Vitamin K|Protamine|Aspirin|Heparin
+M|Which is the specific antibody fragment for reversing dabigatran?|Idarucizumab|Andexanet alfa|Digoxin immune Fab|Rituximab
+M|Which chelator is used for iron poisoning?|Deferoxamine|Dimercaprol|Penicillamine only|Pralidoxime
+M|Which drug blocks muscarinic effects in organophosphate poisoning?|Atropine|Neostigmine|Pilocarpine|Bethanechol
+M|Which drug can reactivate acetylcholinesterase early in organophosphate poisoning?|Pralidoxime|Physostigmine|Edrophonium|Succinylcholine
+M|Which antidote inhibits alcohol dehydrogenase in methanol or ethylene glycol poisoning?|Fomepizole|Disulfiram|Naltrexone|Flumazenil
+M|Which is the first-line drug for anaphylaxis?|Intramuscular epinephrine|Oral antihistamine|Inhaled steroid|Intravenous antibiotic
+M|Which class does propranolol belong to?|Nonselective beta blocker|Calcium channel blocker|ACE inhibitor|Loop diuretic
+M|Which is a relatively beta-1 selective blocker?|Metoprolol|Propranolol|Nadolol|Timolol
+M|Which common adverse effect of ACE inhibitors is linked to bradykinin?|Dry cough|Gingival overgrowth|Ototoxicity|Gray baby syndrome
+M|Which drug class does losartan belong to?|Angiotensin II receptor blocker|ACE inhibitor|Beta blocker|Thiazide diuretic
+M|Which is a dihydropyridine calcium channel blocker?|Amlodipine|Verapamil|Diltiazem|Digoxin
+M|Where does furosemide mainly act?|Thick ascending limb of the loop of Henle|Distal convoluted tubule|Proximal tubule carbonic anhydrase only|Collecting duct aldosterone receptor
+M|Where do thiazide diuretics mainly act?|Distal convoluted tubule|Thick ascending limb|Glomerulus|Descending limb
+M|Which is a potassium-sparing aldosterone antagonist?|Spironolactone|Furosemide|Hydrochlorothiazide|Mannitol
+M|Which drug inhibits the Na+/K+ ATPase and has a narrow therapeutic index?|Digoxin|Amlodipine|Losartan|Hydralazine
+M|What is the main mechanism of low-dose aspirin's antiplatelet effect?|Irreversible inhibition of cyclooxygenase, reducing thromboxane A2|Blocking vitamin K recycling|Direct thrombin inhibition|Activation of plasminogen
+M|Which anticoagulant interferes with vitamin K epoxide reductase?|Warfarin|Heparin|Rivaroxaban|Alteplase
+M|Which test is commonly used to monitor warfarin?|INR|aPTT only|Bleeding time|Platelet count only
+M|Which test is traditionally used to monitor unfractionated heparin infusion?|aPTT|INR|HbA1c|ESR
+M|Which drug is a direct factor Xa inhibitor?|Rivaroxaban|Dabigatran|Warfarin|Clopidogrel
+M|Which is a short-acting beta-2 agonist used for quick relief in asthma?|Salbutamol|Montelukast|Budesonide|Theophylline extended release
+M|Which drug is a leukotriene receptor antagonist?|Montelukast|Ipratropium|Salmeterol|Cromolyn
+M|Which drug class does omeprazole belong to?|Proton pump inhibitor|H2 receptor blocker|Antacid|Prokinetic
+M|Which drug is a 5-HT3 antagonist used for nausea and vomiting?|Ondansetron|Metformin|Loperamide|Famotidine
+M|Which is a common first-line oral drug for type 2 diabetes when suitable?|Metformin|Insulin glargine only|Glucagon|Levothyroxine
+M|Which diabetes drug class most directly increases insulin release by closing beta-cell potassium channels?|Sulfonylureas|Biguanides|SGLT2 inhibitors|Thiazolidinediones
+M|What do SGLT2 inhibitors mainly do?|Increase urinary glucose excretion|Block intestinal fat absorption|Replace insulin|Increase renal glucose reabsorption
+M|Which drug replaces deficient thyroid hormone?|Levothyroxine|Methimazole|Propylthiouracil|Radioactive iodine
+M|What is the main mechanism of penicillins?|Inhibition of bacterial cell wall synthesis|Inhibition of folate synthesis|Blocking the 30S ribosome|Inhibiting DNA gyrase
+M|Which antibiotic class inhibits DNA gyrase and topoisomerase IV?|Fluoroquinolones|Macrolides|Aminoglycosides|Cephalosporins
+M|Which antibiotics mainly bind the 30S ribosomal subunit and can cause ototoxicity and nephrotoxicity?|Aminoglycosides|Macrolides|Penicillins|Glycopeptides
+M|Which ribosomal subunit do macrolides bind?|50S|30S|40S|60S
+M|Which antibiotic is classically linked to a disulfiram-like reaction with alcohol?|Metronidazole|Amoxicillin|Azithromycin|Nitrofurantoin only
+M|Which antibiotic class is generally avoided in young children because of tooth discoloration, with specific exceptions?|Tetracyclines|Penicillins|Cephalosporins|Carbapenems
+M|Which drug combination sequentially blocks bacterial folate synthesis?|Trimethoprim-sulfamethoxazole|Amoxicillin-clavulanate|Piperacillin-tazobactam|Imipenem-cilastatin
+M|What is the role of clavulanate with amoxicillin?|Inhibiting many beta-lactamases|Increasing stomach acid|Blocking viral entry|Preventing renal secretion of all drugs
+M|Which is a first-line antituberculosis drug known for turning body fluids orange?|Rifampicin|Isoniazid|Ethambutol|Pyrazinamide
+M|Which vitamin is given to help prevent isoniazid-related neuropathy?|Pyridoxine|Thiamine|Cyanocobalamin|Vitamin K
+M|Which first-line tuberculosis drug is classically associated with optic neuritis?|Ethambutol|Rifampicin|Streptomycin|Isoniazid
+M|Which antiviral is used against herpes simplex virus?|Acyclovir|Oseltamivir|Zidovudine only|Sofosbuvir
+M|Which antiviral is a neuraminidase inhibitor used for influenza?|Oseltamivir|Acyclovir|Ribavirin only|Lamivudine
+M|Which drug is a selective serotonin reuptake inhibitor?|Fluoxetine|Amitriptyline|Phenelzine|Haloperidol
+M|Which drug is a classic mood stabilizer requiring blood level monitoring?|Lithium|Fluoxetine|Diphenhydramine|Ondansetron
+M|Which drug is the dopamine precursor used for Parkinson disease?|Levodopa|Haloperidol|Metoclopramide|Chlorpromazine
+M|Which is an inhaled anticholinergic bronchodilator?|Ipratropium|Montelukast|Budesonide|Salmeterol
+M|Which drug class does atorvastatin belong to?|HMG-CoA reductase inhibitors|Fibrates|Bile acid sequestrants|Beta blockers
+T|A drug's half-life affects how long it takes to reach steady state.|True
+T|Only the free, unbound portion of a drug is generally able to act at its target and distribute readily.|True
+T|Enzyme inducers can lower the concentrations of some other drugs.|True
+T|Enzyme inhibitors always lower the concentrations of other drugs.|False
+T|A more potent drug always has greater maximum efficacy.|False
+T|Prodrugs need conversion to an active form.|True
+T|Antibiotics treat the common viral cold.|False
+T|ACE inhibitors are generally contraindicated in pregnancy.|True
+T|Warfarin is generally safe throughout pregnancy for routine use.|False
+T|Nonselective beta blockers can worsen bronchospasm in asthma.|True
+T|Furosemide can cause hypokalemia.|True
+T|Spironolactone can cause hyperkalemia.|True
+T|Metformin used alone commonly causes severe hypoglycemia.|False
+T|Sulfonylureas can cause hypoglycemia.|True
+T|NSAIDs can contribute to gastric injury.|True
+T|Aspirin is routinely recommended for young children with viral fever.|False
+T|Long-term systemic corticosteroids should not be stopped abruptly without medical guidance.|True
+T|An allergy history should be checked before giving antibiotics.|True
+T|Placebo-controlled trials can help separate drug effects from other influences.|True
+T|Generic medicines must always have a different active ingredient from the reference product.|False
+I|What antidote reverses opioid overdose?|Naloxone
+I|What vitamin helps reverse warfarin's anticoagulant effect?|Vitamin K|K|phytomenadione|phytonadione
+I|What is the first-line emergency drug for anaphylaxis?|Epinephrine|adrenaline
+I|What term means the time needed for drug concentration to fall by half?|Half-life|half life
+I|What term means the fraction of a dose reaching systemic circulation?|Bioavailability
+I|What substance reverses unfractionated heparin?|Protamine sulfate|protamine
+I|What do you call an inactive drug form converted into an active one in the body?|Prodrug|pro-drug
+I|What is the liver enzyme family often abbreviated CYP? Answer with its common name.|Cytochrome P450|P450
+I|What do you call a drug that binds a receptor and activates it?|Agonist
+I|What do you call a diminished response after repeated drug exposure?|Tolerance

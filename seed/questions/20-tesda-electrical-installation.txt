@@ -1,0 +1,104 @@
+@title TESDA: Electrical Installation and Maintenance NC II
+@subject TESDA
+@tags practice, electrical, wiring, NC II
+
+M|What is the unit of electric current?|Ampere|Volt|Ohm|Watt
+M|What is the unit of voltage?|Volt|Ampere|Ohm|Farad
+M|What is the unit of resistance?|Ohm|Watt|Volt|Henry
+M|What is the unit of electric power?|Watt|Ampere|Ohm|Coulomb
+M|Which formula correctly states Ohm's law?|V = I × R|V = I / R|R = V × I|I = V × R
+M|A 12 V source is connected across a 4 ohm resistor. What current flows?|3 A|48 A|8 A|0.33 A
+M|A current of 2 A flows through a 15 ohm resistor. What is the voltage across it?|30 V|7.5 V|17 V|13 V
+M|A load draws 5 A from 230 V. For a simple resistive load, what is its power?|1,150 W|46 W|235 W|2,300 W
+M|A 920 W resistive load runs on 230 V. What current does it draw?|4 A|0.25 A|690 A|8 A
+M|What is the total resistance of 3 ohm, 5 ohm and 7 ohm resistors in series?|15 ohms|105 ohms|5 ohms|1.48 ohms
+M|What is the total resistance of two 10 ohm resistors in parallel?|5 ohms|20 ohms|10 ohms|100 ohms
+M|A 100 W lamp runs for 10 hours. How much energy does it use?|1 kilowatt-hour|10 kilowatt-hours|0.1 kilowatt-hour|1,000 kilowatt-hours
+M|In a series circuit, which quantity is the same through every component?|Current|Voltage drop|Resistance|Power in all cases
+M|In a parallel circuit, which quantity is the same across every branch?|Voltage|Current|Resistance|Power in all cases
+M|How are ordinary household lighting loads usually connected?|In parallel|In series|In one long short circuit|Without any return path
+M|What is the common nominal single-phase household voltage in much of the Philippines?|230 V|12 V|48 V|1,000 V
+M|What is the standard power frequency in the Philippines?|60 Hz|50 Hz|400 Hz|25 Hz
+M|What type of current periodically reverses direction?|Alternating current|Direct current|Static charge only|Leakage-free current
+M|Which source normally supplies direct current?|A battery|A utility alternator output|A distribution transformer output|A household AC outlet
+M|Which code is the main reference for safe electrical installation in the Philippines?|Philippine Electrical Code|National Plumbing Code|Fire Code only|Traffic Code
+M|Which material is commonly used as an electrical conductor?|Copper|Rubber|Glass|Porcelain
+M|Which material is commonly used as an insulator?|Rubber|Copper|Aluminum|Silver
+M|In the American Wire Gauge system, what does a smaller gauge number generally mean?|A larger conductor|A smaller conductor|Lower quality insulation|Shorter wire
+M|What mainly determines the safe current a conductor can carry under given conditions?|Its ampacity, affected by size, insulation, installation and temperature|Its price only|The color of the box|The length of the screwdriver
+M|What happens to voltage drop as a circuit conductor becomes longer, with other factors unchanged?|It increases|It decreases|It becomes zero|It reverses polarity only
+M|Which device protects a circuit by opening automatically on overcurrent and can be reset?|Circuit breaker|Lamp holder|Junction box|Wire nut
+M|Which protective device melts to open a circuit on overcurrent?|Fuse|Switch|Receptacle|Relay coil only
+M|Which device is designed to trip on small ground-fault leakage to reduce shock risk?|Ground-fault circuit interrupter or residual current device|Ordinary toggle switch|Doorbell transformer|Fluorescent starter
+M|What is the main purpose of equipment grounding?|Providing a safe fault path that helps protective devices operate|Making lamps brighter|Increasing the energy bill|Replacing insulation
+M|What color is commonly used to identify the equipment grounding conductor?|Green or green with yellow stripe|White|Red only|Black only
+M|In common Philippine Electrical Code practice, which color identifies a grounded neutral conductor?|White or gray|Green|Green with yellow stripe|Red
+M|In a properly wired lighting circuit, where should a single-pole switch be connected?|In the ungrounded line conductor|In the grounding conductor|In the neutral only|Across line and neutral
+M|In a screw-type lamp holder, to which conductor should the threaded shell connect in grounded wiring?|Neutral|Line|Grounding only|Either, without regard
+M|Which switch arrangement controls one lamp from two locations?|Two three-way switches|Two single-pole switches in unrelated circuits|One four-way switch alone|Two fuses
+M|Which arrangement controls one lamp from three locations?|Two three-way switches and one four-way switch|Three single-pole switches in parallel|Three fuses|One three-way switch only
+M|Which tool is mainly used to remove insulation from conductors without damaging them?|Wire stripper|Hacksaw|Pipe wrench|Claw hammer
+M|Which tool is used to cut and grip wires and can twist conductors?|Lineman's pliers|Spirit level|Paint scraper|Tape measure
+M|Which tool helps pull conductors through an installed conduit?|Fish tape|Pipe reamer only|Chalk line|Multimeter
+M|Which tool bends electrical metallic tubing correctly?|Conduit bender|Crimping tool for network plugs|Wire gauge|Soldering iron
+M|Why should a cut metal conduit be reamed?|To remove sharp edges that can damage wire insulation|To make the pipe shorter only|To magnetize it|To increase voltage
+M|What is the usual limit on the total bends in a conduit run between pull points?|360 degrees|90 degrees|720 degrees|1,080 degrees
+M|Which raceway is a thin-wall metal tubing commonly called EMT?|Electrical metallic tubing|Enamel magnetic tape|External motor terminal|Earth mounting tray
+M|Where should wire splices generally be made?|Inside approved accessible boxes or enclosures|Loose inside a wall cavity|Inside a run of conduit|Under bare soil without protection
+M|What is a junction box mainly used for?|Housing and protecting wire connections|Increasing voltage|Storing tools|Measuring current
+M|Which instrument measures voltage, resistance and often current?|Multimeter|Micrometer|Anemometer|Hydrometer
+M|How is a voltmeter connected to measure voltage?|In parallel across the points|In series after cutting the conductor|Only to the grounding rod|Without touching the circuit points
+M|How is a conventional ammeter connected to measure current?|In series with the circuit|Directly across the supply|Only to insulation|Between two grounding wires
+M|How should resistance normally be measured with an ohmmeter?|With the circuit de-energized and the part properly isolated|With full voltage applied|While replacing a live fuse|With water on the terminals
+M|Which meter can measure current around a single conductor without opening the circuit?|Clamp meter|Ohmmeter|Lux meter|Tachometer
+M|Which instrument is commonly used for insulation resistance testing?|Insulation resistance tester or megohmmeter|Wire stripper|Spirit level|Sound level meter
+M|What should you do before working on a circuit?|De-energize, lock out and tag out, and verify absence of voltage|Trust that the switch label is right|Touch the conductor to test it|Work with wet hands
+M|How should an absence-of-voltage test be handled?|Check the tester on a known source, test the circuit, then check the tester again|Use an untested meter once|Tap wires together|Rely on the lamp being off
+M|What is the first action when someone is being electrocuted and the power is accessible safely?|Switch off the power source|Grab the person with bare hands|Pour water on them|Wait for the breaker to wear out
+M|Which fire extinguisher is suitable for energized electrical equipment?|A suitable non-conductive agent such as carbon dioxide|Plain water|Water-based foam|A wet blanket soaked in water
+M|Which ladder is generally preferred near electrical hazards?|A non-conductive fiberglass ladder|A bare aluminum ladder|A wet steel ladder|A broken wooden chair
+M|Which footwear is appropriate for electrical work?|Safety shoes rated for the hazards|Wet slippers|Bare feet|Open sandals
+M|What can a loose terminal connection cause?|Heating and possible arcing|Lower fire risk|Free electricity|Stronger insulation
+M|What is a short circuit?|An unintended low-resistance path between conductors|A conductor that is physically short|An open switch|A correctly sized load
+M|What is an open circuit?|A break in the path so current cannot flow normally|A path with almost no resistance|A circuit with too many lamps|A grounded breaker panel
+M|What is an overload?|Current above what the circuit or equipment is designed to carry continuously|A broken wire carrying no current|A very low voltage battery|An unused outlet
+M|A breaker trips repeatedly. What should you do?|Find and correct the cause before restoring service|Replace it with a much larger rating|Tape the handle on|Bypass it with wire
+M|Which device changes AC voltage using electromagnetic induction?|Transformer|Rectifier|Fuse|Resistor
+M|What does a rectifier do?|Converts alternating current to direct current|Raises AC frequency only|Stores water|Measures resistance
+M|Which part of an installation distributes power to branch circuits and holds protective devices?|Panelboard|Utility box for one switch|Lamp base|Conduit strap
+M|What does a kilowatt-hour meter measure?|Electrical energy consumed|Instantaneous voltage only|Wire temperature|Ground resistance only
+M|In an electrical plan, what is a schematic or wiring diagram mainly used for?|Showing electrical connections and circuit operation|Showing paint colors|Estimating water flow|Listing employee shifts
+M|Which should be checked before energizing a new installation?|Continuity, insulation, polarity, grounding and secure connections|Paint finish only|Brand stickers only|The length of the work report
+M|Which document helps identify required materials and quantities for a job?|Bill of materials|Payslip|Attendance sheet|Delivery vehicle manual
+M|What should be done with the work area after the job?|Clean it, secure materials and document the work|Leave offcuts on the floor|Leave the panel uncovered|Leave test jumpers installed
+M|Which device is a switch operated by an electromagnetic coil?|Relay|Fuse|Receptacle|Junction box
+T|Current flows easily through a good conductor.|True
+T|A circuit breaker should be replaced with a larger one whenever it trips.|False
+T|Water makes electrical work safer.|False
+T|Damaged insulation can create a shock or fire hazard.|True
+T|A switch being off always proves that every conductor in the box is de-energized.|False
+T|The grounding conductor should normally carry the load current.|False
+T|In a series string, opening one component can stop current through the others.|True
+T|Adding resistors in parallel decreases total resistance.|True
+T|Power equals voltage divided by current.|False
+T|One kilowatt equals 1,000 watts.|True
+T|A transformer works on steady direct current in the same way as on alternating current.|False
+T|Wire connections should be mechanically secure and properly insulated.|True
+T|Splices may be left inside conduit runs.|False
+T|A fuse should be replaced with a piece of ordinary wire if no spare is available.|False
+T|Personal protective equipment alone removes the need to de-energize a circuit.|False
+T|Conductor size should be chosen with the load and protective device in mind.|True
+T|An ammeter connected directly across a power source can create a dangerous short circuit.|True
+T|A voltage tester should be confirmed to be working before it is trusted.|True
+T|Electrical tools with damaged insulation should be removed from service.|True
+T|Electrical plans and the applicable code should guide the installation.|True
+I|What is the unit of electrical resistance?|Ohm|ohms
+I|What do you call a break in a circuit path that stops current from flowing? Answer in two words.|Open circuit
+I|What protective device can be reset after tripping on overcurrent?|Circuit breaker|breaker
+I|Solve: voltage 24 V and resistance 6 ohms. What is the current in amperes? Answer with a number.|4|4 A|4 amperes
+I|A 230 V load draws 2 A. What is the power in watts? Answer with a number.|460|460 W|460 watts
+I|What device changes AC voltage levels by electromagnetic induction?|Transformer
+I|What type of connection gives every branch the same voltage?|Parallel
+I|What tool is used to pull wires through conduit?|Fish tape|fishtape
+I|What does PEC stand for in electrical installation work?|Philippine Electrical Code
+I|What is the metal most commonly used for building wire conductors?|Copper

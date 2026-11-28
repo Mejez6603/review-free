@@ -1,7 +1,7 @@
 # Starter content: 50 topics, 100 questions each
 
 All questions are original practice questions. They are not official or leaked exam items.
-Status: `[x]` written, `[ ]` not yet.
+Status: `[x]` written, `[ ]` not yet, `[-]` skipped.
 
 ## Batch 1
 - [x] 1. LTO Driver's License Exam: Road Rules and Safety
@@ -18,32 +18,32 @@ Status: `[x]` written, `[ ]` not yet.
 - [x] 10. Nursing Licensure Exam: Fundamentals of Nursing
 
 ## Batch 3
-- [ ] 11. Bar Exam Review: Civil Law
-- [ ] 12. Physician Licensure Exam: Biochemistry
-- [ ] 13. Psychometrician Exam: Abnormal Psychology
-- [ ] 14. Teachers' Licensure Exam: Professional Education
-- [ ] 15. TESDA: Cookery NC II
+- [x] 11. Bar Exam Review: Civil Law
+- [x] 12. Physician Licensure Exam: Biochemistry
+- [x] 13. Psychometrician Exam: Abnormal Psychology
+- [x] 14. Teachers' Licensure Exam: Professional Education
+- [x] 15. TESDA: Cookery NC II
 
 ## Batch 4
-- [ ] 16. LTO Exam: Motorcycle Safety and Road Signs
-- [ ] 17. Civil Service Exam: Analytical Ability
-- [ ] 18. Bar Exam Review: Remedial Law
-- [ ] 19. Physician Licensure Exam: Pharmacology
-- [ ] 20. TESDA: Electrical Installation and Maintenance NC II
+- [x] 16. LTO Exam: Motorcycle Safety and Road Signs
+- [x] 17. Civil Service Exam: Analytical Ability
+- [x] 18. Bar Exam Review: Remedial Law
+- [x] 19. Physician Licensure Exam: Pharmacology
+- [x] 20. TESDA: Electrical Installation and Maintenance NC II
 
 ## Batch 5
-- [ ] 21. Bar Exam Review: Labor Law
-- [ ] 22. Physician Licensure Exam: Microbiology and Parasitology
-- [ ] 23. Psychometrician Exam: Psychological Assessment
-- [ ] 24. Teachers' Licensure Exam: General Education
-- [ ] 25. TESDA: Bread and Pastry Production NC II
+- [-] 21. Bar Exam Review: Labor Law
+- [-] 22. Physician Licensure Exam: Microbiology and Parasitology
+- [-] 23. Psychometrician Exam: Psychological Assessment
+- [-] 24. Teachers' Licensure Exam: General Education
+- [-] 25. TESDA: Bread and Pastry Production NC II
 
 ## Batch 6
-- [ ] 26. For Lawyers: Legal Ethics
-- [ ] 27. Physician Licensure Exam: Pathology
-- [ ] 28. Psychometrician Exam: Developmental Psychology
-- [ ] 29. Criminology Licensure Exam: Law Enforcement
-- [ ] 30. TESDA: Housekeeping NC II
+- [x] 26. For Lawyers: Legal Ethics
+- [x] 27. Physician Licensure Exam: Pathology
+- [x] 28. Psychometrician Exam: Developmental Psychology
+- [x] 29. Criminology Licensure Exam: Law Enforcement
+- [x] 30. TESDA: Housekeeping NC II (HELD in seed/held: not uploaded, not yet compared with the TESDA document)
 
 ## Batch 7
 - [ ] 31. Bar Exam Review: Political and Public International Law
