@@ -2,6 +2,16 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Splash animation now plays on every device
+================================================================
+  - Before: devices with animations turned off ("reduce motion")
+    saw only the finished logo.
+  - Now: the signature animation plays on them too. It is short,
+    stays in place and can be skipped with a tap, click or key.
+  - This replaces the "reduce motion" note in the entry below.
+  - Changed: src/components/layout/splash-screen.tsx
+
+================================================================
 2026-11-28 - MEJEZ STUDIO splash screen
 ================================================================
   - When the website is first opened, the signature writes itself and

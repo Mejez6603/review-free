@@ -6,7 +6,6 @@ import { SPLASH_SEEN_CLASS, SPLASH_SEEN_KEY } from '@/lib/splash/start-script';
 import { cn } from '@/lib/utils';
 
 const HOLD_MS = 400; // the finished logo stays this long
-const STILL_MS = 900; // for people who turn animations off
 const FADE_MS = 300;
 const LOAD_LIMIT_MS = 3000; // never keep a slow connection waiting for the logo
 
@@ -42,12 +41,8 @@ export function SplashScreen() {
       const render = canvas && createSignatureRenderer(canvas, image);
       if (!render) return leave();
 
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        render(ANIMATION_SECONDS);
-        holdTimer = setTimeout(leave, STILL_MS);
-        return;
-      }
-
+      // This plays even when the device asks for reduced motion, by the owner's choice:
+      // the logo only writes itself in place, it is short, and it can be skipped.
       let start: number | undefined;
       const step = (now: number) => {
         start ??= now;
