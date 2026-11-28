@@ -2,6 +2,18 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Added start.bat (Windows)
+================================================================
+  - Double-click start.bat to run the site on this computer. It
+    opens http://localhost:9002 when ready. Close the window to stop.
+  - Installs the packages first if they are missing.
+  - Uses the installed Node.js, or a portable copy in
+    <your user folder>\tools\node-...
+  - It uses the LIVE database, and the window shows a warning.
+  - .gitattributes keeps Windows line endings in .bat files.
+  - README: added a "Quick start on Windows" section.
+
+================================================================
 2026-11-28 - New logo, README pictures and project documents
 ================================================================
 LOGO

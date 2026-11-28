@@ -66,6 +66,10 @@ The included quizzes are practice questions, not official exam items. Check answ
 - Node.js 18.18 or newer
 - npm
 
+### Quick start on Windows
+
+Double-click `start.bat`. It installs the packages the first time, starts the site and opens <http://localhost:9002> in your browser. Close the window to stop it. It uses the same live database described in the warning below.
+
 ### Installation
 
 1. Clone the repo
