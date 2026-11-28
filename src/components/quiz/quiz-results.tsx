@@ -11,6 +11,7 @@ import { CheckCircle2, XCircle, RefreshCw, Trophy, Loader2 } from 'lucide-react'
 import { ShareQuizButton } from '@/components/quiz/share-quiz-button';
 import { ReportQuestionButton } from '@/components/quiz/report-question-button';
 import { AnswerExplanation } from '@/components/quiz/answer-explanation';
+import { MascotCheer } from '@/components/illustrations/quiz-mascots';
 import { hasRound, ROUND_SIZE } from '@/lib/quiz/round';
 import { cn } from '@/lib/utils';
 import {
@@ -123,7 +124,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
         <div className="max-w-4xl mx-auto space-y-6">
             <Card>
                 <CardHeader className="items-center text-center">
-                    <Trophy className="w-12 h-12 text-yellow-500" />
+                    <MascotCheer score={score} total={questions.length} />
                     <CardTitle className="text-3xl font-bold font-headline">Quiz Complete!</CardTitle>
                     <CardDescription>You've finished the "{quizTitle}" quiz.</CardDescription>
                 </CardHeader>

@@ -22,7 +22,7 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 | `components/layout/` | Site header and About button |
 | `components/quiz/` | Taking a quiz, results, sharing and quiz card actions |
 | `components/quiz-editor/` | Creating, importing and editing quizzes |
-| `components/illustrations/` | Animated mascot drawings |
+| `components/illustrations/` | Animated mascots: `mascot-stage.tsx` is the shared design; the other files hold each group and the quiz reactions |
 | `components/ui/` | Reusable interface building blocks (shadcn/ui; keep the original names) |
 | `lib/quiz/` | Quiz rules: data types, validation, scoring, filtering, importing, edit keys |
 | `lib/database/` | Firebase connection and all quiz reading and writing |

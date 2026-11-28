@@ -29,13 +29,14 @@ export default async function LeaderboardPage({ params }: { params: Promise<{ id
 
     return (
         <main className="flex-1 w-full flex items-center p-4 md:p-6 overflow-hidden">
-            <div className="grid lg:grid-cols-[1fr_minmax(0,1024px)_1fr] items-center gap-x-0 w-full mx-auto">
-                <div className="hidden lg:flex justify-end w-full h-full">
-                    <div className="w-[600px] h-[600px] -mr-32">
+            {/* The tables come first: the mascots only use the space left beside them, on wide screens. */}
+            <div className="grid xl:grid-cols-[minmax(0,1fr)_minmax(0,52rem)_minmax(0,1fr)] items-center gap-x-4 w-full max-w-[1900px] mx-auto">
+                <div className="hidden xl:flex items-center justify-end min-w-0">
+                    <div className="w-full max-w-[460px]">
                         <LeaderboardMascots />
                     </div>
                 </div>
-                <div className="w-full z-10">
+                <div className="w-full min-w-0 max-w-5xl mx-auto z-10">
                     <div className="text-center mb-8">
                         <h1 className="text-2xl sm:text-4xl font-bold tracking-tight font-headline break-words">{quiz.title}</h1>
                         <p className="text-lg text-muted-foreground mt-2">Leaderboard & Entries</p>
@@ -113,8 +114,8 @@ export default async function LeaderboardPage({ params }: { params: Promise<{ id
                         </Card>
                     </div>
                 </div>
-                 <div className="hidden lg:flex justify-start w-full h-full">
-                    <div className="w-[500px] h-[500px] -ml-32">
+                 <div className="hidden xl:flex items-center justify-start min-w-0">
+                    <div className="w-full max-w-[460px]">
                         <MascotCharacters />
                     </div>
                 </div>

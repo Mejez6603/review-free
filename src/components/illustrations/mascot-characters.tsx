@@ -1,142 +1,64 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+// The main mascot team (home page, leaderboard page and quiz results).
+import { MascotStage, roundedBox, type MascotSpec, type Mood } from '@/components/illustrations/mascot-stage';
 
-// A component for an eye that blinks randomly
-const BlinkingEye = ({ cx, cy, r = 5, color = "black" }: { cx: number; cy: number; r?: number; color?: string; }) => {
-  const [isBlinking, setIsBlinking] = useState(false);
+const WHITE = '#FFFFFF';
+const DARK = '#1F2937';
 
-  useEffect(() => {
-    let blinkTimeout: NodeJS.Timeout;
+// Drawn from back to front.
+export const TEAM: MascotSpec[] = [
+  {
+    name: 'Violet',
+    body: roundedBox(80, 10, 90, 170, 18),
+    colors: ['#A78BFA', '#6D28D9'],
+    ink: WHITE,
+    face: { x: 117, y: 38, gap: 28, eye: 8 },
+    top: 10,
+    lines: ['Hi there!', 'Ready to review?', 'You can do it!'],
+  },
+  {
+    name: 'Blue',
+    body: roundedBox(150, 52, 82, 160, 18),
+    colors: ['#60A5FA', '#1D4ED8'],
+    ink: WHITE,
+    face: { x: 191, y: 82, gap: 27, eye: 7.5 },
+    top: 52,
+    lines: ['Pick a quiz!', 'Practice helps.', 'One more try?'],
+  },
+  {
+    name: 'Orange',
+    body: 'M 10 220 A 110 110 0 0 1 230 220 Q 230 226 224 226 L 16 226 Q 10 226 10 220 Z',
+    colors: ['#FDBA74', '#EA580C'],
+    ink: DARK,
+    face: { x: 118, y: 168, gap: 56, eye: 9 },
+    top: 110,
+    lines: ['Hello, friend!', 'Keep going!', "Let's learn!"],
+  },
+  {
+    name: 'Lime',
+    body: 'M 182 196 a 37 37 0 1 0 74 0 a 37 37 0 1 0 -74 0 Z',
+    colors: ['#ECFCCB', '#BEF264'],
+    ink: DARK,
+    face: { x: 219, y: 188, gap: 23, eye: 6 },
+    top: 159,
+    lines: ['Hey!', 'Boing!', 'Nice to see you!'],
+  },
+];
 
-    const scheduleBlink = () => {
-      // Set a random interval for the next blink
-      const blinkInterval = Math.random() * 8000 + 2000; // 2-10 seconds
-      blinkTimeout = setTimeout(() => {
-        setIsBlinking(true);
-        // Set how long the eye stays closed
-        setTimeout(() => setIsBlinking(false), 150);
-        scheduleBlink();
-      }, blinkInterval);
-    };
+export const TEAM_VIEW = '2 -26 262 266';
 
-    scheduleBlink();
-
-    // Clean up the timer when the component is unmounted
-    return () => clearTimeout(blinkTimeout);
-  }, []);
-
-  // Render a line for a closed eye, otherwise a circle
-  if (isBlinking) {
-    return <path d={`M ${cx - r} ${cy} h ${r * 2}`} stroke={color} strokeWidth="2.5" fill="none" />;
-  }
-  return <circle cx={cx} cy={cy} r={r} fill={color} />;
-};
-
-
-// --- Smile Components ---
-const SmileW = ({ x, y }: { x: number; y: number; }) => (
-  <path d={`M ${x} ${y} q 8 8 16 0`} stroke="white" strokeWidth="2.5" fill="none" />
-);
-const Smile = ({ x, y }: { x: number; y: number; }) => (
-  <path d={`M ${x} ${y} q 8 8 16 0`} stroke="black" strokeWidth="2.5" fill="none" />
-);
-
-// --- Open Mouth Components ---
-const OpenSmileW = ({ x, y }: { x: number, y: number }) => (
-  <path d={`M ${x} ${y} l 8 8 l -16 0 Z`} fill="white" />
-);
-const OpenSmile = ({ x, y }: { x: number, y: number }) => (
-  <path d={`M ${x} ${y} l 8 8 l -16 0 Z`} fill="black" />
-);
-
-
-export const MascotCharacters = () => {
-  const [openMouths, setOpenMouths] = useState({
-    purple: false,
-    black: false,
-    orange: false,
-    yellow: false,
-  });
-
-  const handleCharacterClick = (character: keyof typeof openMouths) => {
-    setOpenMouths(prev => ({ ...prev, [character]: true }));
-    setTimeout(() => {
-      setOpenMouths(prev => ({ ...prev, [character]: false }));
-    }, 300); // Mouth stays open for 300ms
-  };
-
-  useEffect(() => {
-    const handleMouseMove = (event: MouseEvent) => {
-      const faces = document.querySelectorAll('.face-group');
-      faces.forEach(face => {
-        const faceElement = face as HTMLElement;
-        const rect = faceElement.getBoundingClientRect();
-        
-        // Use the center of the group as the anchor point
-        const anchorX = rect.left + rect.width / 2;
-        const anchorY = rect.top + rect.height / 2;
-        
-        const angle = Math.atan2(event.clientY - anchorY, event.clientX - anchorX);
-        const maxMove = 3;
-        
-        const x = Math.cos(angle) * maxMove;
-        const y = Math.sin(angle) * maxMove;
-
-        faceElement.style.transform = `translate(${x}px, ${y}px)`;
-        faceElement.style.transition = 'transform 0.1s ease-out';
-      });
-    };
-
-    window.addEventListener('mousemove', handleMouseMove);
-    return () => {
-      window.removeEventListener('mousemove', handleMouseMove);
-    };
-  }, []);
-
+export function MascotCharacters({ mood, celebrate, className }: { mood?: Mood; celebrate?: boolean; className?: string }) {
   return (
-    <div className="w-full cursor-pointer">
-        <svg viewBox="0 0 260 250" className="w-full h-full">
-            {/* Purple Rectangle Character */}
-            <g onClick={() => handleCharacterClick('purple')}>
-                <rect x="80" y="10" width="90" height="160" fill="#6D28D9" rx="8" />
-                <g className="face-group">
-                    <BlinkingEye cx={105} cy={30} r={6} color="white" />
-                    <BlinkingEye cx={130} cy={30} r={6} color="white" />
-                    {openMouths.purple ? <OpenSmileW x={118} y={42}/> : <SmileW x={110} y={40} />}
-                </g>
-            </g>
-
-            {/* Black Rectangle Character */}
-            <g onClick={() => handleCharacterClick('black')}>
-                <rect x="150" y="50" width="80" height="160" fill="#1E293B" rx="8" />
-                <g className="face-group">
-                    <BlinkingEye cx={170} cy={70} r={5} color="white" />
-                    <BlinkingEye cx={195} cy={70} r={5} color="white" />
-                    {openMouths.black ? <OpenSmileW x={183} y={82}/> : <SmileW x={175} y={80} />}
-                </g>
-            </g>
-            
-            {/* Orange Half Circle Character */}
-            <g onClick={() => handleCharacterClick('orange')}>
-                <path d="M 10 220 A 110 110 0 0 1 230 220 Z" fill="#F97316" />
-                <g className="face-group">
-                    <BlinkingEye cx={90} cy={180} r={5} color="black" />
-                    <BlinkingEye cx={150} cy={180} r={5} color="black" />
-                    {openMouths.orange ? <OpenSmile x={128} y={197}/> : <Smile x={112} y={195} />}
-                </g>
-            </g>
-            
-            {/* Yellow Circle Character */}
-            <g onClick={() => handleCharacterClick('yellow')}>
-                <circle cx="220" cy="200" r="35" fill="#D9E927" />
-                <g className="face-group">
-                    <BlinkingEye cx={210} cy={190} r={4} color="black" />
-                    <BlinkingEye cx={230} cy={190} r={4} color="black" />
-                    {openMouths.yellow ? <OpenSmile x={220} y={202}/> : <Smile x={212} y={200} />}
-                </g>
-            </g>
-        </svg>
+    <div className="w-full">
+      <MascotStage
+        mascots={TEAM}
+        viewBox={TEAM_VIEW}
+        floor={{ x: 133, y: 230, width: 250 }}
+        mood={mood}
+        celebrate={celebrate}
+        className={className}
+      />
     </div>
   );
-};
+}

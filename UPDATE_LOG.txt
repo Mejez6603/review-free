@@ -2,6 +2,42 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Mascots redesigned (a prototype, still in progress)
+================================================================
+LOOK (both mascot groups, one shared design)
+  - Soft shading, light outline, floor shadow and rosy cheeks.
+  - New eyes with moving pupils. Both eyes blink together.
+  - The dark blue mascot is now bright blue, so it shows in dark mode.
+
+MOVEMENT AND REACTIONS
+  - Mascots pop in, then gently breathe.
+  - Eyes follow the mouse, or the finger where mascots are visible.
+  - Hover: happy face. Tap, click or Enter: jump, wiggle, wink or
+    surprise, with a short speech bubble.
+  - These movements also play when "reduce motion" is on.
+
+QUIZZES AND RESULTS
+  - A small buddy beside each question: happy after a right answer,
+    encouraging after a wrong one.
+  - The team reacts on the results page and when a quick round or
+    practice ends: 100% "Perfect score!", 75%+ "Great job!" (both
+    hop), 50%+ "Good work! Keep going.", below that "Every try
+    helps. Let's review!". It replaces the trophy picture.
+
+LEADERBOARD PAGE
+  - Fixed: on medium-width screens the old large mascots squeezed the
+    tables. The mascots now use only the space beside the tables and
+    show on screens 1280 pixels wide or more.
+
+WHERE TO EDIT (src/components/illustrations/)
+  - mascot-stage.tsx: faces, shading, reactions (shared by all)
+  - mascot-characters.tsx and leaderboard-mascots.tsx: each mascot's
+    shape, colours, face position and speech lines
+  - quiz-mascots.tsx: quiz messages
+  - Movement speed and style: the "Mascots" part of
+    src/app/globals.css
+
+================================================================
 2026-11-28 - Splash animation now plays on every device
 ================================================================
   - Before: devices with animations turned off ("reduce motion")

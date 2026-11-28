@@ -110,3 +110,80 @@
     visibility: hidden;
   }
 }
+
+/* Mascots (see components/illustrations/mascot-stage.tsx). */
+.mascot-pop,
+.mascot-breathe,
+[class^='mascot-move-'],
+.mascot-bubble {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.mascot-pop {
+  animation: mascot-pop 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+}
+.mascot-breathe {
+  animation: mascot-breathe 3.4s ease-in-out infinite;
+}
+.mascot-move-jump {
+  animation: mascot-jump 0.7s ease-out;
+}
+.mascot-move-wiggle {
+  animation: mascot-wiggle 0.7s ease-in-out;
+}
+.mascot-move-celebrate {
+  animation: mascot-jump 0.7s ease-out 3 backwards;
+}
+.mascot-bubble {
+  animation: mascot-pop 0.25s ease-out;
+}
+.mascot-face {
+  transform: translate(calc(var(--look-x, 0) * 2px), calc(var(--look-y, 0) * 2px));
+  transition: transform 0.12s ease-out;
+}
+.mascot-pupil {
+  transform: translate(calc(var(--look-x, 0) * 2px), calc(var(--look-y, 0) * 2px));
+  transition: transform 0.12s ease-out;
+}
+.mascot-touchable {
+  cursor: pointer;
+  outline: none;
+}
+.mascot-touchable:focus-visible path:first-of-type {
+  stroke: hsl(var(--ring));
+  stroke-opacity: 1;
+  stroke-width: 4;
+}
+@keyframes mascot-pop {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.5);
+  }
+}
+@keyframes mascot-breathe {
+  50% {
+    transform: scale(1.015, 0.97);
+  }
+}
+@keyframes mascot-jump {
+  15% {
+    transform: scale(1.08, 0.9);
+  }
+  45% {
+    transform: translateY(-20px) scale(0.95, 1.07);
+  }
+  75% {
+    transform: scale(1.07, 0.92);
+  }
+}
+@keyframes mascot-wiggle {
+  20% {
+    transform: rotate(-7deg);
+  }
+  45% {
+    transform: rotate(6deg);
+  }
+  70% {
+    transform: rotate(-3deg);
+  }
+}

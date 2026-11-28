@@ -8,6 +8,7 @@ import { correctAnswerText, isCorrectAnswer, missedQuestions, practiceKey } from
 import { hasRound, ROUND_SIZE, type QuizMode } from '@/lib/quiz/round';
 import { ReportQuestionButton } from '@/components/quiz/report-question-button';
 import { AnswerExplanation } from '@/components/quiz/answer-explanation';
+import { MascotCheer, QuizBuddy } from '@/components/illustrations/quiz-mascots';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
@@ -230,6 +231,7 @@ export function QuizPlayer({ quiz, questions, mode = 'full' }: QuizPlayerProps) 
     return (
       <Card className="w-full max-w-2xl text-center">
         <CardHeader>
+          <MascotCheer score={shortScore} total={shuffledQuestions.length} />
           <CardTitle className="font-headline">{label} Complete</CardTitle>
           <CardDescription>
             You got {shortScore} out of {shuffledQuestions.length} right. {label} scores are not added to the leaderboard.
@@ -400,7 +402,11 @@ export function QuizPlayer({ quiz, questions, mode = 'full' }: QuizPlayerProps) 
             </div>
           )}
           {isAnswerRevealed && <AnswerExplanation text={currentQuestion.explanation} className="mt-4" />}
-          <div className="mt-4 flex justify-end">
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
+            <QuizBuddy
+              questionNumber={currentQuestionIndex}
+              correct={isAnswerRevealed ? isCorrectAnswer(currentQuestion, selectedAnswer) : undefined}
+            />
             <ReportQuestionButton key={currentQuestion.question} quizId={quiz.id} quizTitle={quiz.title} question={currentQuestion} />
           </div>
         </CardContent>
