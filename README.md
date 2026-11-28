@@ -91,7 +91,7 @@ A `GEMINI_API_KEY` environment variable is only needed if AI generation is turne
 .
 ├── content/        quiz question files (editor guide: content/README.md)
 ├── docs/           project documentation
-├── public/         background music
+├── public/         background music and splash logo
 ├── scripts/        quiz check and upload script
 ├── src/
 │   ├── app/        pages and server actions

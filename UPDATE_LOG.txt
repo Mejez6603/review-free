@@ -2,6 +2,26 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - MEJEZ STUDIO splash screen
+================================================================
+  - When the website is first opened, the signature writes itself and
+    "MEJEZ STUDIO" appears, then fades out (about 3 seconds).
+  - Shown once per browser tab. Reloading or moving between pages
+    does not repeat it. A tap, click or key skips it.
+  - Black on light in light mode, white on dark in dark mode.
+  - If the device has animations turned off ("reduce motion"; in
+    Windows: "Show animations in Windows" off), only the finished
+    logo is shown for about 1 second.
+  - Built from the original animation code instead of the GIF files:
+    sharper at any size, follows the theme and plays only once.
+  - The saved dark theme is now applied before the page appears, so
+    dark mode no longer starts with a light screen.
+  - Files: src/components/layout/splash-screen.tsx,
+    src/lib/splash/ (timing is at the top of
+    signature-animation.ts), public/splash/signature.png,
+    src/app/layout.tsx, src/app/globals.css
+
+================================================================
 2026-11-28 - Security headers, sitemap and robots.txt
 ================================================================
 SECURITY HEADERS (next.config.ts)

@@ -9,7 +9,7 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 | `src/` | Application source code |
 | `content/` | Quiz question files for editors (see [content/README.md](../content/README.md)) |
 | `scripts/` | Maintenance scripts run from a computer, not by the website |
-| `public/` | Files served as they are (background music) |
+| `public/` | Files served as they are (background music, splash logo image) |
 | `docs/` | Project documentation |
 | `firestore.rules` | Database security rules, published by hand in the Firebase console |
 | `UPDATE_LOG.txt` | Record of changes to the project |
@@ -28,6 +28,7 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 | `lib/database/` | Firebase connection and all quiz reading and writing |
 | `lib/documents/` | Reading uploaded documents and upload size limits |
 | `lib/config/` | Feature switches, such as AI generation (currently off), and the website name, address and description |
+| `lib/splash/` | The studio logo animation shown when the website is opened |
 | `lib/feedback/` | Sending feedback and question reports through Web3Forms |
 | `lib/hooks/` | Shared React hooks |
 | `lib/` (other files) | General helpers |

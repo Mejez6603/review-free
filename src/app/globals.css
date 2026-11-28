@@ -97,3 +97,16 @@
   .markdown-content td { @apply border border-border px-4 py-2; }
   .dark .markdown-content code:not(pre > code) { @apply bg-muted/50 text-foreground; }
 }
+
+/* Splash screen: skip it if already shown. If the page's code never runs, hide it anyway. */
+.splash-screen {
+  animation: splash-fallback 0s linear 8s forwards;
+}
+.splash-seen .splash-screen {
+  display: none;
+}
+@keyframes splash-fallback {
+  to {
+    visibility: hidden;
+  }
+}
