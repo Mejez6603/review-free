@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { BookOpenText, Moon, Sun, Volume1, Volume2, VolumeX } from 'lucide-react';
+import { Moon, Sun, Volume1, Volume2, VolumeX } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useEffect, useRef, useState } from 'react';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
@@ -131,7 +131,9 @@ export function AppHeader() {
       <div className="container mx-auto flex h-16 items-center justify-between gap-2 px-3 sm:px-4">
         <div className="flex items-center gap-3 sm:gap-8">
             <Link href="/" className="flex items-center gap-1.5 sm:gap-2 whitespace-nowrap font-bold text-base sm:text-lg">
-              <BookOpenText className="h-5 w-5 sm:h-6 sm:w-6 text-primary" />
+              {/* The logo is black, and turned white in dark mode. A plain img is enough for this small file. */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo/mark.png" alt="" width={36} height={36} className="h-8 w-8 sm:h-9 sm:w-9 dark:invert" />
               <span className="font-headline">Review Free</span>
             </Link>
             <nav>

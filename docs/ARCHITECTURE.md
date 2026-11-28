@@ -9,8 +9,9 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 | `src/` | Application source code |
 | `content/` | Quiz question files for editors (see [content/README.md](../content/README.md)) |
 | `scripts/` | Maintenance scripts run from a computer, not by the website |
-| `public/` | Files served as they are (background music, splash logo image) |
-| `docs/` | Project documentation |
+| `public/` | Files served as they are: background music, header logo (`logo/mark.png`), splash picture |
+| `docs/` | Project documentation; `docs/images/` holds the README pictures |
+| `LICENSE.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | License, contributor guide, behavior rules, reporting security problems |
 | `firestore.rules` | Database security rules, published by hand in the Firebase console |
 | `UPDATE_LOG.txt` | Record of changes to the project |
 
@@ -18,7 +19,7 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 
 | Path | What it holds |
 |---|---|
-| `app/` | Pages and server actions. **Folder names here become web addresses**, so renaming them changes links people have saved. |
+| `app/` | Pages and server actions, plus the website icons (`icon.png`, `apple-icon.png`, `favicon.ico`) and the link preview picture. **Folder names here become web addresses**, so renaming them changes links people have saved. |
 | `components/layout/` | Site header and About button |
 | `components/quiz/` | Taking a quiz, results, sharing and quiz card actions |
 | `components/quiz-editor/` | Creating, importing and editing quizzes |

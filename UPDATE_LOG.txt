@@ -2,6 +2,44 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - New logo, README pictures and project documents
+================================================================
+LOGO
+  - The MEJEZ signature replaces the book icon in the header. It is
+    black in light mode and white in dark mode.
+  - New browser tab icon and phone home-screen icon (white signature
+    on blue). The link preview picture now shows the signature.
+  - Files: public/logo/mark.png, src/app/icon.png,
+    src/app/apple-icon.png, src/app/favicon.ico,
+    src/app/opengraph-image.tsx,
+    src/components/layout/app-header.tsx
+  - Browsers and chat apps may keep showing the old icon or preview
+    picture for a while.
+  - The splash screen is unchanged.
+
+README
+  - Logo, quick links and four screenshots (docs/images/).
+  - Added the mascots, dark mode, music and opening animation to the
+    features, plus Contributing and License sections.
+    Acknowledgments kept as before.
+  - Screenshots show the site as of today. Retake them after large
+    design changes.
+
+NEW DOCUMENTS
+  - LICENSE.md: MIT, copyright MEJEZ STUDIO. The studio name and
+    signature logo are not covered, and third-party material keeps
+    its own terms.
+  - CONTRIBUTING.md: setup, live database warning, quiz source checks.
+  - CODE_OF_CONDUCT.md
+  - SECURITY.md: security problems are reported privately through the
+    website's Feedback tab. No email address is published.
+
+TO CONFIRM
+  - The copyright holder name in LICENSE.md.
+  - Where public/audio/background-music.mp3 came from and whether it
+    may be shared in a public repository.
+
+================================================================
 2026-11-28 - Mascots redesigned (a prototype, still in progress)
 ================================================================
 LOOK (both mascot groups, one shared design)
