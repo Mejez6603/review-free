@@ -3,7 +3,7 @@
 import { duplicateQuizAction } from '@/app/actions';
 import { ShareQuizButton } from '@/components/quiz/share-quiz-button';
 import { Button } from '@/components/ui/button';
-import { useToast } from '@/hooks/use-toast';
+import { useToast } from '@/lib/hooks/use-toast';
 import { saveEditKey } from '@/lib/quiz/edit-keys';
 import { CopyPlus, Loader2 } from 'lucide-react';
 import { useRouter } from 'next/navigation';

@@ -8,7 +8,7 @@ import { Label } from '@/components/ui/label';
 import { Loader2, Upload } from 'lucide-react';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { useToast } from '@/hooks/use-toast';
+import { useToast } from '@/lib/hooks/use-toast';
 import { saveEditKey } from '@/lib/quiz/edit-keys';
 import { MAX_FILE_BYTES, MAX_FILE_LABEL, SUPPORTED_EXTENSIONS } from '@/lib/documents/upload-limits';
 

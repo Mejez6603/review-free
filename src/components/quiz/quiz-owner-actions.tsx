@@ -13,7 +13,7 @@ import {
   AlertDialogTrigger,
 } from '@/components/ui/alert-dialog';
 import { Button } from '@/components/ui/button';
-import { useToast } from '@/hooks/use-toast';
+import { useToast } from '@/lib/hooks/use-toast';
 import { editLink, getEditKey, removeEditKey } from '@/lib/quiz/edit-keys';
 import { Link2, Loader2, Pencil, Trash2 } from 'lucide-react';
 import Link from 'next/link';

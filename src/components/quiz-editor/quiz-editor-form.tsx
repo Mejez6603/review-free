@@ -11,14 +11,14 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { createManualQuizAction, updateManualQuizAction } from '@/app/actions';
 import { useRouter } from 'next/navigation';
 import { saveEditKey } from '@/lib/quiz/edit-keys';
-import { useToast } from '@/hooks/use-toast';
+import { useToast } from '@/lib/hooks/use-toast';
 import { useState, useEffect } from 'react';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage, FormDescription } from '@/components/ui/form';
 import type { Quiz } from '@/lib/quiz/types';
 import { emptyQuizForm, quizFormSchema, toFormValues, toIdentificationField, toQuizData, type QuizFormValues } from '@/lib/quiz/form-values';
 import type { ImportResult } from '@/lib/quiz/import-parser';
 import { QuestionImportDialog } from '@/components/quiz-editor/question-import-dialog';
-import { useUnsavedChangesWarning } from '@/hooks/use-unsaved-changes-warning';
+import { useUnsavedChangesWarning } from '@/lib/hooks/use-unsaved-changes-warning';
 
 const LOCAL_STORAGE_KEY = 'manualQuizFormData';
 

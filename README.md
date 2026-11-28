@@ -82,8 +82,7 @@ You can start by creating a quiz in one of two ways:
 ├── src/
 │   ├── app/        pages and server actions
 │   ├── components/ layout, quiz, quiz-editor, illustrations, ui
-│   ├── hooks/
-│   ├── lib/        quiz, database, documents, config
+│   ├── lib/        quiz, database, documents, config, hooks
 │   └── ai/         AI generation (disabled for now)
 ├── UPDATE_LOG.txt
 ├── package.json

@@ -2,6 +2,20 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Fixed the failed Vercel build
+================================================================
+Cause: the three hooks files were moved from src/hooks/ to
+src/lib/hooks/, but the code still imported them from the old place
+("Module not found: Can't resolve '@/hooks/use-toast'").
+
+Fix: kept the new folder and changed
+  @/hooks/...  ->  @/lib/hooks/...
+in 7 source files, plus the "hooks" setting in components.json.
+Updated the structure sections in README.md and docs/ARCHITECTURE.md.
+
+Tip: after moving any file, run "npm run typecheck" before pushing.
+
+================================================================
 2026-11-28 - Folder and file names reorganized
 ================================================================
 Why: the team and editors had trouble reading the project structure.
