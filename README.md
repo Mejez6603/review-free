@@ -75,17 +75,22 @@ You can start by creating a quiz in one of two ways:
 
 ```
 .
-├── public/
+├── content/        quiz question files (editor guide: content/README.md)
+├── docs/           project documentation
+├── public/         background music
+├── scripts/        quiz check and upload script
 ├── src/
-│   ├── app/
-│   │   ├── (pages)
-│   ├── components/
-│   │   ├── ui/
-│   ├── lib/
-│   └── ai/
+│   ├── app/        pages and server actions
+│   ├── components/ layout, quiz, quiz-editor, illustrations, ui
+│   ├── hooks/
+│   ├── lib/        quiz, database, documents, config
+│   └── ai/         AI generation (disabled for now)
+├── UPDATE_LOG.txt
 ├── package.json
 └── next.config.ts
 ```
+
+Details are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Record every change in `UPDATE_LOG.txt`.
 
 ## Changelog
 

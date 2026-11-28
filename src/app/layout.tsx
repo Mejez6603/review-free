@@ -1,9 +1,9 @@
 import type {Metadata} from 'next';
 import './globals.css';
-import { AppHeader } from '@/components/app-header';
+import { AppHeader } from '@/components/layout/app-header';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
-import { AI_GENERATION_ENABLED } from '@/lib/features';
+import { AI_GENERATION_ENABLED } from '@/lib/config/feature-flags';
 
 export const metadata: Metadata = {
   title: 'Review Free',

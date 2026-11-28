@@ -1,0 +1,47 @@
+# Project Architecture
+
+Review Free is a Next.js (App Router) application that stores quizzes in Firebase Firestore.
+
+## Top level
+
+| Path | What it holds |
+|---|---|
+| `src/` | Application source code |
+| `content/` | Quiz question files for editors (see [content/README.md](../content/README.md)) |
+| `scripts/` | Maintenance scripts run from a computer, not by the website |
+| `public/` | Files served as they are (background music) |
+| `docs/` | Project documentation |
+| `firestore.rules` | Database security rules, published by hand in the Firebase console |
+| `UPDATE_LOG.txt` | Record of changes to the project |
+
+## Source code (`src/`)
+
+| Path | What it holds |
+|---|---|
+| `app/` | Pages and server actions. **Folder names here become web addresses**, so renaming them changes links people have saved. |
+| `components/layout/` | Site header and About button |
+| `components/quiz/` | Taking a quiz, results, sharing and quiz card actions |
+| `components/quiz-editor/` | Creating, importing and editing quizzes |
+| `components/illustrations/` | Animated mascot drawings |
+| `components/ui/` | Reusable interface building blocks (shadcn/ui; keep the original names) |
+| `lib/quiz/` | Quiz rules: data types, validation, scoring, filtering, importing, edit keys |
+| `lib/database/` | Firebase connection and all quiz reading and writing |
+| `lib/documents/` | Reading uploaded documents and upload size limits |
+| `lib/config/` | Feature switches, such as AI generation (currently off) |
+| `lib/` (other files) | General helpers |
+| `hooks/` | Shared React hooks |
+| `ai/` | AI quiz generation (disabled for now) |
+
+## How the parts connect
+
+1. A page in `app/` shows components from `components/`.
+2. Components that save or delete call server actions in `app/actions.ts`.
+3. Server actions validate with `lib/quiz/` and save through `lib/database/quiz-repository.ts`.
+4. Pages that only display data read through the same repository file.
+
+## Naming conventions
+
+- File and folder names use lowercase words joined by hyphens: `quiz-editor-form.tsx`.
+- A file is named after what it does. Its folder says which area it belongs to.
+- React components use PascalCase inside the file: `QuizEditorForm`.
+- Import with the `@/` alias, for example `@/lib/quiz/scoring`.

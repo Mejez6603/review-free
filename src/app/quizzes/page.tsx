@@ -1,15 +1,15 @@
 import Link from 'next/link';
-import { getAllQuizzes } from '@/lib/quiz-store';
+import { getAllQuizzes } from '@/lib/database/quiz-repository';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ListChecks, Play, Search, Users } from 'lucide-react';
-import { QuizOwnerActions } from '@/components/quiz-owner-actions';
+import { QuizOwnerActions } from '@/components/quiz/quiz-owner-actions';
 import Form from 'next/form';
 import { Input } from '@/components/ui/input';
 import { formatDistanceToNow } from 'date-fns';
 import { Badge } from '@/components/ui/badge';
-import { filterQuizzes, listSubjects } from '@/lib/quiz-filter';
-import { QuizCardActions } from '@/components/quiz-card-actions';
+import { filterQuizzes, listSubjects } from '@/lib/quiz/filtering';
+import { QuizCardActions } from '@/components/quiz/quiz-card-actions';
 
 export const dynamic = 'force-dynamic';
 

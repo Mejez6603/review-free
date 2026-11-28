@@ -1,0 +1,93 @@
+REVIEW FREE - UPDATE LOG
+Newest entries go at the top. Add an entry after every change to the project.
+
+================================================================
+2026-11-28 - Folder and file names reorganized
+================================================================
+Why: the team and editors had trouble reading the project structure.
+No page address or feature was intentionally changed.
+
+FOLDERS
+  seed/questions/            -> content/quizzes/<exam category>/
+  seed/held/                 -> content/on-hold/
+  seed/skipped/              -> content/incomplete/
+  seed/ (private key files)  -> content/private/   (ignored by Git)
+  seed/seed.ts               -> scripts/upload-quizzes.ts
+  seed/topics.md             -> content/QUIZ_CATALOG.md
+
+QUIZ FILES (contents unchanged)
+  01-lto-road-rules                          -> lto-exam/road-rules-and-safety
+  16-lto-motorcycle-and-road-signs           -> lto-exam/motorcycle-safety-and-road-signs
+  02-civil-service-general-information       -> civil-service-exam/general-information
+  07-civil-service-verbal-ability            -> civil-service-exam/verbal-ability
+  08-civil-service-numerical-ability         -> civil-service-exam/numerical-ability
+  17-civil-service-analytical-ability        -> civil-service-exam/analytical-ability
+  03-bar-criminal-law                        -> bar-exam/criminal-law
+  09-bar-constitutional-law                  -> bar-exam/constitutional-law
+  11-bar-civil-law                           -> bar-exam/civil-law
+  18-bar-remedial-law                        -> bar-exam/remedial-law
+  26-lawyers-legal-ethics                    -> bar-exam/legal-ethics
+  04-physician-anatomy-physiology            -> physician-licensure/anatomy-and-physiology
+  12-physician-biochemistry                  -> physician-licensure/biochemistry
+  19-physician-pharmacology                  -> physician-licensure/pharmacology
+  27-physician-pathology                     -> physician-licensure/pathology
+  05-psychometrician-general-psychology      -> psychometrician-licensure/general-psychology
+  13-psychometrician-abnormal-psychology     -> psychometrician-licensure/abnormal-psychology
+  28-psychometrician-developmental-psychology -> psychometrician-licensure/developmental-psychology
+  10-nursing-fundamentals                    -> nursing-licensure/fundamentals-of-nursing
+  14-teachers-professional-education         -> teachers-licensure/professional-education
+  29-criminology-law-enforcement             -> criminology-licensure/law-enforcement
+  06-tesda-computer-systems-servicing        -> tesda/computer-systems-servicing-nc2
+  15-tesda-cookery                           -> tesda/cookery-nc2
+  20-tesda-electrical-installation           -> tesda/electrical-installation-and-maintenance-nc2
+  held/30-tesda-housekeeping                 -> on-hold/tesda-housekeeping-nc2
+  skipped/21-bar-labor-law                   -> incomplete/bar-exam-labor-law
+
+COMPONENTS (src/components/)
+  app-header, about-button   -> layout/
+  quiz-player, quiz-results, quiz-card-actions,
+  quiz-owner-actions, share-quiz-button
+                             -> quiz/
+  edit-quiz-gate             -> quiz-editor/edit-quiz-gate
+  manual-quiz-form           -> quiz-editor/quiz-editor-form
+  question-import            -> quiz-editor/question-import-dialog
+  file-upload-form           -> quiz-editor/ai-quiz-upload-form
+  animated-shapes            -> illustrations/mascot-characters
+  new-animated-shapes        -> illustrations/leaderboard-mascots
+
+COMPONENT NAMES IN CODE
+  ManualQuizForm -> QuizEditorForm
+  QuestionImport -> QuestionImportDialog
+  FileUploadForm -> AiQuizUploadForm
+  AnimatedShapes -> MascotCharacters
+  NewAnimatedShapes -> LeaderboardMascots
+
+LIBRARY (src/lib/)
+  types              -> quiz/types
+  quiz-schema        -> quiz/schema
+  quiz-form          -> quiz/form-values
+  quiz-filter        -> quiz/filtering
+  quiz-questions     -> quiz/question-list
+  scoring            -> quiz/scoring
+  question-import    -> quiz/import-parser
+  edit-keys          -> quiz/edit-keys
+  quiz-store         -> database/quiz-repository
+  firebase           -> database/firebase-client
+  document-extractor -> documents/document-extractor
+  upload-limits      -> documents/upload-limits
+  features           -> config/feature-flags
+
+OTHER
+  public/music/000001.mp3 -> public/audio/background-music.mp3
+  .gitignore now ignores content/private/
+  The upload script reads the category sub-folders; saved edit keys
+  were re-labelled with the new file paths (24 of 24 match).
+  Added docs/ARCHITECTURE.md and content/README.md (editor guide).
+  Updated the Project Structure section of README.md.
+
+================================================================
+2026-11-28 - Earlier the same day: quiz corrections
+================================================================
+  7 questions corrected, in the files and on the live website:
+  Civil Law (3), LTO Road Rules (1), Motorcycle Safety (1),
+  Criminal Law wording (1), Constitutional Law wording (1).

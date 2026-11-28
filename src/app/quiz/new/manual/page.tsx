@@ -1,4 +1,4 @@
-import { ManualQuizForm } from '@/components/manual-quiz-form';
+import { QuizEditorForm } from '@/components/quiz-editor/quiz-editor-form';
 
 export default function ManualQuizPage() {
   return (
@@ -8,7 +8,7 @@ export default function ManualQuizPage() {
             <h1 className="text-4xl font-bold tracking-tight font-headline">Create Quiz Manually</h1>
             <p className="text-lg text-muted-foreground mt-2">Design your quiz from scratch.</p>
         </div>
-        <ManualQuizForm />
+        <QuizEditorForm />
       </div>
     </main>
   );

@@ -1,7 +1,7 @@
-import { getQuiz } from '@/lib/quiz-store';
+import { getQuiz } from '@/lib/database/quiz-repository';
 import { notFound } from 'next/navigation';
-import { QuizPlayer } from '@/components/quiz-player';
-import { toQuestions } from '@/lib/quiz-questions';
+import { QuizPlayer } from '@/components/quiz/quiz-player';
+import { toQuestions } from '@/lib/quiz/question-list';
 
 type QuizPageProps = {
     params: Promise<{ id: string }>;

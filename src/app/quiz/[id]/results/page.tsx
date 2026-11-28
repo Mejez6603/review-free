@@ -1,6 +1,6 @@
-import { getQuiz } from '@/lib/quiz-store';
+import { getQuiz } from '@/lib/database/quiz-repository';
 import { notFound } from 'next/navigation';
-import { QuizResults } from '@/components/quiz-results';
+import { QuizResults } from '@/components/quiz/quiz-results';
 
 export default async function ResultsPage({ params }: { params: Promise<{ id: string }> }) {
     const quiz = await getQuiz((await params).id);

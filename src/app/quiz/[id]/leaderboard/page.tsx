@@ -1,11 +1,11 @@
-import { getQuiz } from '@/lib/quiz-store';
+import { getQuiz } from '@/lib/database/quiz-repository';
 import { notFound } from 'next/navigation';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { formatDistanceToNow } from 'date-fns';
 import { Trophy, Clock } from 'lucide-react';
-import { NewAnimatedShapes } from '@/components/new-animated-shapes';
-import { AnimatedShapes } from '@/components/animated-shapes';
+import { LeaderboardMascots } from '@/components/illustrations/leaderboard-mascots';
+import { MascotCharacters } from '@/components/illustrations/mascot-characters';
 import { ScrollArea } from '@/components/ui/scroll-area';
 
 function formatTime(ms: number) {
@@ -32,7 +32,7 @@ export default async function LeaderboardPage({ params }: { params: Promise<{ id
             <div className="grid lg:grid-cols-[1fr_minmax(0,1024px)_1fr] items-center gap-x-0 w-full mx-auto">
                 <div className="hidden lg:flex justify-end w-full h-full">
                     <div className="w-[600px] h-[600px] -mr-32">
-                        <NewAnimatedShapes />
+                        <LeaderboardMascots />
                     </div>
                 </div>
                 <div className="w-full z-10">
@@ -115,7 +115,7 @@ export default async function LeaderboardPage({ params }: { params: Promise<{ id
                 </div>
                  <div className="hidden lg:flex justify-start w-full h-full">
                     <div className="w-[500px] h-[500px] -ml-32">
-                        <AnimatedShapes />
+                        <MascotCharacters />
                     </div>
                 </div>
             </div>

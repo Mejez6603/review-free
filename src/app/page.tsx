@@ -4,15 +4,15 @@ import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { PenSquare, Wand2, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { AnimatedShapes } from '@/components/animated-shapes';
-import { AI_GENERATION_ENABLED } from '@/lib/features';
+import { MascotCharacters } from '@/components/illustrations/mascot-characters';
+import { AI_GENERATION_ENABLED } from '@/lib/config/feature-flags';
 
 export default function Home() {
   return (
     <main className="flex-1 w-full flex items-center justify-center p-4">
       <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl mx-auto">
         <div className="hidden lg:flex justify-center">
-          <AnimatedShapes />
+          <MascotCharacters />
         </div>
         <div className="flex justify-center w-full">
           <div className="w-full max-w-lg space-y-8">

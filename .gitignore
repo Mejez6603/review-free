@@ -44,5 +44,6 @@ next-env.d.ts
 firebase-debug.log
 firestore-debug.log
 
-# private quiz edit keys from seed/seed.ts
+# private quiz edit keys from scripts/upload-quizzes.ts
+/content/private/
 /seed/*.local.*

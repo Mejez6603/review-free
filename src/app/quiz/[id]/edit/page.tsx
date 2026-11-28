@@ -1,6 +1,6 @@
-import { getQuiz } from '@/lib/quiz-store';
+import { getQuiz } from '@/lib/database/quiz-repository';
 import { notFound } from 'next/navigation';
-import { EditQuizGate } from '@/components/edit-quiz-gate';
+import { EditQuizGate } from '@/components/quiz-editor/edit-quiz-gate';
 
 export default async function EditQuizPage({ params }: { params: Promise<{ id: string }> }) {
     const quiz = await getQuiz((await params).id);

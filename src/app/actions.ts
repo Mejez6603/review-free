@@ -1,12 +1,12 @@
 'use server';
 
 import { generateQuizFromFile } from '@/ai/flows/quiz-generation-from-file';
-import { addQuizEntry, deleteQuiz, isPermissionDenied, saveQuiz, updateQuiz, verifyEditKey, getQuiz } from '@/lib/quiz-store';
-import { DocumentError, extractDocument } from '@/lib/document-extractor';
-import { MAX_FILE_BYTES, MAX_FILE_LABEL } from '@/lib/upload-limits';
-import { AI_GENERATION_ENABLED } from '@/lib/features';
+import { addQuizEntry, deleteQuiz, isPermissionDenied, saveQuiz, updateQuiz, verifyEditKey, getQuiz } from '@/lib/database/quiz-repository';
+import { DocumentError, extractDocument } from '@/lib/documents/document-extractor';
+import { MAX_FILE_BYTES, MAX_FILE_LABEL } from '@/lib/documents/upload-limits';
+import { AI_GENERATION_ENABLED } from '@/lib/config/feature-flags';
 import { z } from 'zod';
-import { quizDataSchema, type QuizData } from '@/lib/quiz-schema';
+import { quizDataSchema, type QuizData } from '@/lib/quiz/schema';
 import { revalidatePath } from 'next/cache';
 
 export type FormState = {
