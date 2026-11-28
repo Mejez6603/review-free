@@ -66,6 +66,10 @@ The included quizzes are practice questions, not official exam items. Check answ
 
 `firestore.rules` protects quizzes so only someone with a quiz's edit key can change or delete it. Vercel does not publish this file. After changing it, copy it into the Firebase console (Firestore Database, then Rules) and press **Publish**.
 
+## Security Headers
+
+`next.config.ts` tells the browser what the site may load. If you add an outside service, such as a script, font, picture, API, analytics or embedded video, add its address to the Content-Security-Policy list there. Otherwise the browser blocks it.
+
 ## Deployment with Vercel
 
 This project is connected to Vercel, so pushing to the `main` branch updates the live website.

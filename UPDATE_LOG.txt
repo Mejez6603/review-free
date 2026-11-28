@@ -2,6 +2,31 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Security headers, sitemap and robots.txt
+================================================================
+SECURITY HEADERS (next.config.ts)
+  - Added: Content-Security-Policy, X-Content-Type-Options,
+    X-Frame-Options, Referrer-Policy, Permissions-Policy,
+    Cross-Origin-Opener-Policy, Cross-Origin-Resource-Policy.
+  - Other websites can no longer show Review Free inside a frame.
+  - The link preview picture can still be loaded by other sites.
+  - Removed the "X-Powered-By: Next.js" header.
+  - IMPORTANT: if you add an outside service (script, font,
+    picture, API, analytics, ads or embedded video), add its address
+    to the Content-Security-Policy list in next.config.ts, or the
+    browser will block it.
+
+SEARCH ENGINES
+  - /sitemap.xml lists the home page, the quiz list and every quiz.
+    No edit pages. (src/app/sitemap.ts)
+  - /robots.txt points to the sitemap and asks search engines to
+    skip edit and results pages. (src/app/robots.ts)
+
+NOT ADDED
+  - Cross-Origin-Embedder-Policy: not needed by this site.
+  - security.txt: needs a public contact; not decided yet.
+
+================================================================
 2026-11-28 - Link previews, question reports, quick round, explanations
 ================================================================
 DESCRIPTION AND README
