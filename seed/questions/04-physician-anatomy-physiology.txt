@@ -1,0 +1,104 @@
+@title Physician Licensure Exam: Anatomy and Physiology
+@subject Physician Licensure Exam
+@tags practice, for doctors, anatomy, physiology
+
+M|Which heart chamber pumps blood into the systemic circulation?|Left ventricle|Right ventricle|Left atrium|Right atrium
+M|Which vessels carry oxygenated blood from the lungs to the heart?|Pulmonary veins|Pulmonary arteries|Venae cavae|Coronary sinus
+M|Which valve lies between the left atrium and left ventricle?|Mitral valve|Tricuspid valve|Aortic valve|Pulmonary valve
+M|Which structure is the normal pacemaker of the heart?|Sinoatrial node|Atrioventricular node|Bundle of His|Purkinje fibers
+M|Where is conduction normally delayed to allow ventricular filling?|Atrioventricular node|Sinoatrial node|Right bundle branch|Purkinje fibers
+M|What does the P wave on an ECG represent?|Atrial depolarization|Ventricular depolarization|Ventricular repolarization|Atrial repolarization
+M|What does the QRS complex represent?|Ventricular depolarization|Atrial depolarization|Ventricular repolarization|AV nodal delay only
+M|What does the T wave represent?|Ventricular repolarization|Atrial depolarization|Ventricular depolarization|SA node firing
+M|How is cardiac output calculated?|Heart rate times stroke volume|Stroke volume divided by heart rate|Blood pressure times heart rate|End-diastolic volume times heart rate
+M|What does the Frank-Starling mechanism state?|Greater ventricular filling increases the force of contraction within limits|Faster heart rate always lowers output|Stroke volume does not depend on filling|Afterload increases stroke volume
+M|The first heart sound is produced mainly by closure of which valves?|Mitral and tricuspid valves|Aortic and pulmonary valves|Mitral and aortic valves|Tricuspid and pulmonary valves
+M|Which artery usually supplies the anterior part of the interventricular septum?|Left anterior descending artery|Right marginal artery|Left circumflex artery|Posterior descending artery
+M|Which vessels have the greatest total cross-sectional area?|Capillaries|Aorta|Large arteries|Venae cavae
+M|Which vessels are the main site of systemic vascular resistance?|Arterioles|Capillaries|Large veins|Aorta
+M|Where are the main arterial baroreceptors located?|Carotid sinus and aortic arch|Pulmonary veins and liver|Femoral artery and spleen|Coronary sinus and kidney
+M|Which cells produce pulmonary surfactant?|Type II pneumocytes|Type I pneumocytes|Goblet cells|Alveolar macrophages
+M|What is the main function of surfactant?|Reducing alveolar surface tension|Carrying oxygen|Filtering bacteria from blood|Increasing airway resistance
+M|Which is the principal muscle of quiet inspiration?|Diaphragm|Internal intercostals|Rectus abdominis|Sternocleidomastoid
+M|Which nerve supplies the diaphragm?|Phrenic nerve|Vagus nerve|Long thoracic nerve|Thoracodorsal nerve
+M|How is most carbon dioxide transported in the blood?|As bicarbonate|Dissolved in plasma|Bound to hemoglobin|As carbon monoxide
+M|Which change shifts the oxygen-hemoglobin dissociation curve to the right?|Increased hydrogen ion concentration|Decreased temperature|Decreased 2,3-BPG|Decreased carbon dioxide
+M|Which bronchus is more likely to receive an aspirated foreign body?|Right main bronchus|Left main bronchus|Both equally|Lingular bronchus
+M|How many lobes does the right lung normally have?|Three|Two|Four|Five
+M|What is the volume of air moved in or out during a normal quiet breath called?|Tidal volume|Vital capacity|Residual volume|Inspiratory reserve volume
+M|Which lung volume cannot be measured by simple spirometry?|Residual volume|Tidal volume|Inspiratory reserve volume|Expiratory reserve volume
+M|What is the functional unit of the kidney?|Nephron|Neuron|Alveolus|Lobule
+M|Where is most filtered sodium and water reabsorbed?|Proximal convoluted tubule|Distal convoluted tubule|Collecting duct|Thin ascending limb
+M|Which segment of the nephron is largely impermeable to water but actively reabsorbs salt?|Thick ascending limb of the loop of Henle|Proximal tubule|Descending limb of the loop of Henle|Collecting duct with ADH present
+M|On which part of the nephron does antidiuretic hormone mainly act?|Collecting duct|Glomerulus|Proximal tubule|Descending limb
+M|Which cells release renin?|Juxtaglomerular cells|Podocytes|Principal cells|Intercalated cells
+M|Which hormone increases sodium reabsorption and potassium secretion in the distal nephron?|Aldosterone|Atrial natriuretic peptide|Calcitonin|Glucagon
+M|Which substance is commonly used experimentally to measure glomerular filtration rate accurately?|Inulin|Glucose|Albumin|Para-aminohippurate
+M|Under normal conditions, where is filtered glucose reabsorbed?|Proximal tubule|Loop of Henle|Distal tubule|Bladder
+M|Which cells of the stomach secrete hydrochloric acid?|Parietal cells|Chief cells|G cells|Mucous neck cells
+M|What do gastric chief cells secrete?|Pepsinogen|Intrinsic factor|Gastrin|Secretin
+M|Which substance is needed for vitamin B12 absorption?|Intrinsic factor|Pepsin|Bile pigment|Amylase
+M|Where is vitamin B12 mainly absorbed?|Terminal ileum|Duodenum|Stomach|Colon
+M|Where is most dietary iron absorbed?|Duodenum|Terminal ileum|Colon|Esophagus
+M|Which hormone mainly stimulates pancreatic bicarbonate secretion?|Secretin|Gastrin|Insulin|Motilin
+M|Which hormone causes gallbladder contraction?|Cholecystokinin|Secretin|Somatostatin|Ghrelin
+M|Which organ produces bile?|Liver|Gallbladder|Pancreas|Spleen
+M|Which vessel brings nutrient-rich blood from the intestines to the liver?|Hepatic portal vein|Hepatic artery|Hepatic vein|Inferior mesenteric artery
+M|Which cells of the pancreatic islets secrete insulin?|Beta cells|Alpha cells|Delta cells|Acinar cells
+M|Which cells of the pancreatic islets secrete glucagon?|Alpha cells|Beta cells|Delta cells|PP cells
+M|Which hormone is secreted by the zona glomerulosa of the adrenal cortex?|Aldosterone|Cortisol|Epinephrine|Androstenedione
+M|Which part of the adrenal gland secretes catecholamines?|Medulla|Zona glomerulosa|Zona fasciculata|Zona reticularis
+M|Which hormone raises blood calcium by acting on bone and kidney?|Parathyroid hormone|Calcitonin|Thyroxine|Insulin
+M|Which hormones are released by the posterior pituitary?|Oxytocin and antidiuretic hormone|Growth hormone and prolactin|TSH and ACTH|FSH and LH
+M|A surge of which hormone triggers ovulation?|Luteinizing hormone|Progesterone|Prolactin|Human placental lactogen
+M|Which hormone mainly maintains the endometrium during the luteal phase?|Progesterone|Oxytocin|Inhibin|Testosterone
+M|Where does fertilization usually occur?|Ampulla of the uterine tube|Uterine cavity|Cervix|Ovary
+M|Which testicular cells produce testosterone?|Leydig cells|Sertoli cells|Spermatogonia|Epididymal cells
+M|Which part of the neuron usually conducts impulses away from the cell body?|Axon|Dendrite|Nissl body|Nucleolus
+M|Which cells form myelin in the central nervous system?|Oligodendrocytes|Schwann cells|Astrocytes|Microglia
+M|What is the rapid depolarization phase of a nerve action potential mainly due to?|Sodium influx|Potassium influx|Chloride efflux|Calcium efflux
+M|Which neurotransmitter is released at the skeletal neuromuscular junction?|Acetylcholine|Dopamine|Serotonin|Glycine
+M|Which ion binds troponin C to start skeletal muscle contraction?|Calcium|Sodium|Potassium|Magnesium
+M|Which part of the brain mainly coordinates balance and movement?|Cerebellum|Hypothalamus|Occipital lobe|Hippocampus
+M|Which lobe contains the primary visual cortex?|Occipital lobe|Frontal lobe|Parietal lobe|Temporal lobe
+M|Which area is most associated with speech production?|Broca area|Wernicke area|Primary visual cortex|Cerebellar vermis
+M|Which part of the brain is a major regulator of body temperature, hunger and thirst?|Hypothalamus|Thalamus|Medulla|Pons
+M|How many pairs of cranial nerves do humans have?|12|10|31|33
+M|Which cranial nerve supplies the lateral rectus muscle?|Abducens nerve|Oculomotor nerve|Trochlear nerve|Optic nerve
+M|Which cranial nerve supplies the muscles of facial expression?|Facial nerve|Trigeminal nerve|Glossopharyngeal nerve|Hypoglossal nerve
+M|Injury to which nerve commonly causes wrist drop?|Radial nerve|Median nerve|Ulnar nerve|Axillary nerve
+M|Which nerve passes through the carpal tunnel?|Median nerve|Radial nerve|Ulnar nerve|Musculocutaneous nerve
+M|Which is the longest bone in the human body?|Femur|Tibia|Humerus|Fibula
+M|Which carpal bone is most commonly fractured?|Scaphoid|Pisiform|Capitate|Trapezoid
+M|Which ligament mainly prevents the tibia from moving too far forward on the femur?|Anterior cruciate ligament|Posterior cruciate ligament|Medial collateral ligament|Patellar ligament
+T|Arteries always carry oxygenated blood.|False
+T|The left lung normally has two lobes.|True
+T|Mature human red blood cells normally have no nucleus.|True
+T|Most gas exchange takes place in the alveoli.|True
+T|The parasympathetic nervous system generally increases heart rate.|False
+T|The vagus nerve is cranial nerve X.|True
+T|Insulin generally lowers blood glucose.|True
+T|The gallbladder produces bile.|False
+T|Albumin is normally filtered freely in large amounts by the glomerulus.|False
+T|Skeletal muscle fibers are multinucleated.|True
+T|Schwann cells form myelin in the peripheral nervous system.|True
+T|Expiration during quiet breathing is mostly passive.|True
+T|The right side of the heart pumps blood to the lungs.|True
+T|Hemoglobin binds carbon monoxide less strongly than it binds oxygen.|False
+T|The spleen helps remove old red blood cells from circulation.|True
+T|The adult spinal cord usually extends to the level of the fifth sacral vertebra.|False
+T|ADH lowers water reabsorption in the kidney.|False
+T|Pancreatic lipase helps digest dietary fat.|True
+T|The humerus is a bone of the forearm.|False
+T|Platelets are important in primary hemostasis.|True
+I|What is the largest artery in the human body?|Aorta
+I|What protein in red blood cells carries most of the oxygen?|Hemoglobin|haemoglobin
+I|What is the flap of cartilage that helps keep food out of the airway during swallowing?|Epiglottis
+I|What is the tiny air sac where gas exchange occurs?|Alveolus|alveoli
+I|What is the largest internal organ in the body?|Liver
+I|What hormone from the pancreas lowers blood glucose?|Insulin
+I|What is the junction between two neurons called?|Synapse
+I|What is the contractile unit of a myofibril called?|Sarcomere
+I|What is the capillary tuft that filters blood in the nephron?|Glomerulus
+I|What is the dome-shaped muscle that separates the chest from the abdomen?|Diaphragm
+M|Which red blood cell type is usually called the universal donor?|O negative|AB positive|A positive|B negative

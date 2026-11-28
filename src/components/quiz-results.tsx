@@ -7,8 +7,8 @@ import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { CheckCircle2, XCircle, Clipboard, RefreshCw, Trophy, Loader2 } from 'lucide-react';
-import { useToast } from '@/hooks/use-toast';
+import { CheckCircle2, XCircle, RefreshCw, Trophy, Loader2 } from 'lucide-react';
+import { ShareQuizButton } from '@/components/share-quiz-button';
 import { cn } from '@/lib/utils';
 import {
   ChartContainer,
@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/chart";
 import { PieChart, Pie, Cell } from "recharts";
 import { saveQuizEntryAction } from '@/app/actions';
+import { correctAnswerText, isCorrectAnswer, missedQuestions, practiceKey, userAnswerText } from '@/lib/scoring';
 
 type QuizResultsProps = {
     quizId: string;
@@ -26,7 +27,6 @@ type QuizResultsProps = {
 
 export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
     const router = useRouter();
-    const { toast } = useToast();
     const [score, setScore] = useState(0);
     const [questions, setQuestions] = useState<Question[]>([]);
     const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
@@ -53,19 +53,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                 setUserAnswers(answers);
                 setQuestions(storedQuestions);
 
-                let correctCount = 0;
-                storedQuestions.forEach((q: Question, index: number) => {
-                    const userAnswer = answers[index];
-                    let isCorrect = false;
-                    if (q.type === 'multiple-choice') {
-                        isCorrect = userAnswer === q.correctAnswerIndex;
-                    } else {
-                        isCorrect = userAnswer === q.correctAnswer;
-                    }
-                    if (isCorrect) {
-                        correctCount++;
-                    }
-                });
+                const correctCount = storedQuestions.length - missedQuestions(storedQuestions, answers).length;
                 setScore(correctCount);
 
                 const startTime = parseInt(startTimeStr, 10);
@@ -97,18 +85,16 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
         }
     }, [quizId, router]);
 
-    const handleShare = () => {
-        const url = `${window.location.origin}/quiz/${quizId}`;
-        navigator.clipboard.writeText(url);
-        toast({
-            title: 'Link Copied!',
-            description: 'The quiz link has been copied to your clipboard.',
-        });
-    };
-
     const handleTryAgain = () => {
         // Data is already cleared, so just redirect to start the quiz again
         router.push(`/quiz/${quizId}`);
+    };
+
+    const missed = missedQuestions(questions, userAnswers);
+
+    const handleRetryMissed = () => {
+        localStorage.setItem(practiceKey(quizId), JSON.stringify(missed));
+        router.push(`/quiz/${quizId}?mode=practice`);
     };
 
     const scorePercentage = useMemo(() => {
@@ -159,16 +145,18 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                                 <RefreshCw className="mr-2 h-4 w-4" />
                                 Try Again
                             </Button>
+                            {missed.length > 0 && (
+                                <Button variant="outline" onClick={handleRetryMissed}>
+                                    Retry Missed ({missed.length})
+                                </Button>
+                            )}
                             <Button variant="secondary" asChild>
                                 <Link href={`/quiz/${quizId}/leaderboard`}>
                                     <Trophy className="mr-2 h-4 w-4" />
                                     Leaderboard
                                 </Link>
                             </Button>
-                            <Button variant="secondary" onClick={handleShare}>
-                                <Clipboard className="mr-2 h-4 w-4" />
-                                Share Quiz
-                            </Button>
+                            <ShareQuizButton quizId={quizId} quizTitle={quizTitle} />
                         </div>
                     </div>
                 </CardContent>
@@ -182,23 +170,7 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                     <Accordion type="single" collapsible className="w-full">
                         {questions.map((q, index) => {
                             const userAnswer = userAnswers[index];
-                            let isCorrect: boolean;
-                            let correctAnswerText: string;
-
-                            if (q.type === 'multiple-choice') {
-                                isCorrect = userAnswer === q.correctAnswerIndex;
-                                correctAnswerText = q.options[q.correctAnswerIndex];
-                            } else {
-                                isCorrect = userAnswer === q.correctAnswer;
-                                correctAnswerText = q.correctAnswer ? 'True' : 'False';
-                            }
-
-                            let userAnswerText: string;
-                            if (q.type === 'multiple-choice') {
-                                userAnswerText = typeof userAnswer === 'number' ? q.options[userAnswer] : 'Not answered';
-                            } else {
-                                userAnswerText = typeof userAnswer === 'boolean' ? (userAnswer ? 'True' : 'False') : 'Not answered';
-                            }
+                            const isCorrect = isCorrectAnswer(q, userAnswer);
 
                             return (
                                 <AccordionItem value={`item-${index}`} key={index}>
@@ -209,8 +181,8 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                                         </div>
                                     </AccordionTrigger>
                                     <AccordionContent className="space-y-2 text-sm pl-10">
-                                        <p>Your answer: <span className={cn(isCorrect ? 'text-green-700' : 'text-red-700', 'font-semibold')}>{userAnswerText}</span></p>
-                                        {!isCorrect && <p>Correct answer: <span className="font-semibold text-green-700">{correctAnswerText}</span></p>}
+                                        <p>Your answer: <span className={cn(isCorrect ? 'text-green-700' : 'text-red-700', 'font-semibold')}>{userAnswerText(q, userAnswer)}</span></p>
+                                        {!isCorrect && <p>Correct answer: <span className="font-semibold text-green-700">{correctAnswerText(q)}</span></p>}
                                     </AccordionContent>
                                 </AccordionItem>
                             );

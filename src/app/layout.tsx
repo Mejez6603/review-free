@@ -3,6 +3,7 @@ import './globals.css';
 import { AppHeader } from '@/components/app-header';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
+import { AI_GENERATION_ENABLED } from '@/lib/features';
 
 export const metadata: Metadata = {
   title: 'Review Free',
@@ -20,7 +21,7 @@ Our platform is built for ease of use, allowing you to go from document to inter
 
 ## Core Features
 
--   **AI-Powered Quiz Generation**: This is the heart of Review Free. Upload your study materials in various formats (\`.pptx\`, \`.docx\`, \`.xlsx\`, \`.pdf\`), and our advanced AI will analyze the content and automatically create a set of relevant multiple-choice and true/false questions. It saves you hours of work and helps you focus on what's important: learning.
+-   **AI-Powered Quiz Generation**${AI_GENERATION_ENABLED ? '' : ' _(temporarily unavailable)_'}: This is the heart of Review Free. Upload your study materials in various formats (\`.pptx\`, \`.docx\`, \`.xlsx\`, \`.pdf\`), and our advanced AI will analyze the content and automatically create a set of relevant multiple-choice and true/false questions. It saves you hours of work and helps you focus on what's important: learning.
 
 -   **Manual Quiz Creation & Editing**: For those who prefer a hands-on approach, our intuitive editor allows you to build quizzes from scratch. You can write your own questions, define multiple-choice options, set the correct answers, and craft true/false statements. You can also edit any quiz, whether it was created manually or by the AI.
 

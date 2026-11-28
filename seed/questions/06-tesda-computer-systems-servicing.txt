@@ -1,0 +1,104 @@
+@title TESDA: Computer Systems Servicing NC II
+@subject TESDA
+@tags practice, computer servicing, NC II
+
+M|Which component is known as the brain of the computer?|Central processing unit|Power supply unit|Hard disk drive|Network card
+M|Which component supplies the proper DC voltages to the parts of a desktop computer?|Power supply unit|Heat sink|BIOS chip|Video card
+M|Which memory loses its contents when the computer is turned off?|RAM|ROM|SSD|Flash drive
+M|Which main circuit board connects the CPU, memory and expansion cards?|Motherboard|Daughter card|Backplane cable|Riser bracket
+M|What should you use to protect components from static electricity while working?|Anti-static wrist strap|Rubber band|Woolen gloves|Metal ring
+M|What should you do before opening a computer case for repair?|Turn it off and unplug it from the power source|Leave it running so you can see the fault|Remove only the monitor cable|Spray the inside with water
+M|What is usually applied between the CPU and its heat sink?|Thermal paste|Machine oil|Super glue|Contact cleaner
+M|What does a heat sink do?|Draws heat away from a component|Stores data permanently|Converts AC to DC|Amplifies the network signal
+M|Which firmware starts the hardware and begins the boot process?|BIOS or UEFI|Device manager|Task scheduler|Web browser
+M|What is the test the computer performs on its hardware right after power-on?|POST|PING|PATA|PXE
+M|What does the small battery on the motherboard mainly keep running?|The real-time clock and firmware settings memory|The CPU fan|The monitor backlight|The hard disk motor
+M|The system date and time reset every time the computer is unplugged. What is the most likely cause?|A weak CMOS battery|A broken keyboard|A loose network cable|A full recycle bin
+M|Which storage device has no moving parts?|Solid state drive|Hard disk drive|DVD drive|Floppy disk drive
+M|Which interface is commonly used to connect internal drives in modern desktop computers?|SATA|VGA|PS/2|RJ-11
+M|Which slot is commonly used for a modern dedicated graphics card?|PCI Express x16|ISA|DIMM|SATA port
+M|Into which slot is desktop RAM installed?|DIMM slot|PCIe x1 slot|M.2 Wi-Fi header|USB header
+M|Which type of memory module is typically used in laptops?|SO-DIMM|Full-size DIMM|SIMM 30-pin|RIMM
+M|Which video connector carries digital video and audio and is common on TVs and monitors?|HDMI|VGA|PS/2|Parallel port
+M|Which video connector is an older analog standard with 15 pins?|VGA|HDMI|DisplayPort|USB-C
+M|Which connector is used on a typical twisted-pair Ethernet cable?|RJ-45|RJ-11|BNC|HDMI
+M|Which connector is commonly used for ordinary telephone lines?|RJ-11|RJ-45|SC|DB-9
+M|Which tool is used to attach an RJ-45 connector to a cable?|Crimping tool|Soldering gun|Torque wrench|Feeler gauge
+M|Which tool is used to seat wires into a patch panel or keystone jack?|Punch down tool|Wire brush|Heat gun|Allen wrench
+M|Which device checks that each wire of a network cable is correctly connected?|LAN cable tester|Light meter|Tachometer|Thermometer
+M|In the T568B standard, what is the color of pin 1?|White-orange|White-green|Blue|Brown
+M|In the T568A standard, what is the color of pin 1?|White-green|White-orange|White-blue|Orange
+M|How many wires are inside a standard Cat5e cable?|8|4|6|10
+M|What is the usual maximum length of a copper Ethernet link segment?|100 meters|10 meters|500 meters|1000 meters
+M|Which cable type has the same wiring standard on both ends?|Straight-through cable|Crossover cable|Rollover cable|Coaxial cable
+M|Which cable uses T568A on one end and T568B on the other?|Crossover cable|Straight-through cable|HDMI cable|Console cable
+M|Which cable sends data as pulses of light?|Fiber optic cable|Coaxial cable|Unshielded twisted pair|Ribbon cable
+M|Which device forwards frames within a local network using MAC addresses?|Switch|Modem|Repeater|Hub
+M|Which device forwards packets between different networks?|Router|Switch|Hub|Patch panel
+M|Which device sends incoming data out of all its other ports?|Hub|Router|Managed switch|Firewall
+M|Which device lets wireless clients join a wired network?|Wireless access point|Patch panel|KVM switch|Optical drive
+M|What is the length in bits of an IPv4 address?|32|16|64|128
+M|What is the length in bits of an IPv6 address?|128|32|48|64
+M|What is the length in bits of a MAC address?|48|32|64|128
+M|Which of these is a private IPv4 address?|192.168.1.10|8.8.8.8|1.1.1.1|203.0.113.5
+M|Which address is the IPv4 loopback address?|127.0.0.1|192.168.0.1|255.255.255.0|0.0.0.255
+M|What subnet mask matches a /24 prefix?|255.255.255.0|255.255.0.0|255.0.0.0|255.255.255.255
+M|How many usable host addresses are in a typical /24 IPv4 network?|254|256|255|128
+M|Which service automatically gives IP addresses to client computers?|DHCP|DNS|FTP|SMTP
+M|Which service translates domain names into IP addresses?|DNS|DHCP|NAT|SNMP
+M|A computer shows an address beginning with 169.254. What does this usually mean?|It could not get an address from a DHCP server|It has a public internet address|Its monitor is faulty|It is using a VPN successfully
+M|Which command tests whether another host can be reached?|ping|format|chkdsk|dir
+M|Which Windows command shows the computer's IP configuration?|ipconfig|diskpart|tasklist|cls
+M|Which command shows the path packets take to a destination in Windows?|tracert|netuser|sfc|attrib
+M|Which Windows command scans and repairs protected system files?|sfc /scannow|ipconfig /all|ping -t|format c:
+M|Which command checks a disk for file system errors in Windows?|chkdsk|hostname|ver|arp
+M|Which port is used by HTTPS by default?|443|80|21|25
+M|Which port is used by HTTP by default?|80|443|23|110
+M|Which Windows tool lists hardware and shows devices with driver problems?|Device Manager|Paint|Calculator|Notepad
+M|Which Windows tool shows running processes and their resource use?|Task Manager|Disk Cleanup|Character Map|Snipping Tool
+M|Which software lets the operating system communicate with a piece of hardware?|Device driver|Spreadsheet|Antivirus definition|Screen saver
+M|Which file system is the normal choice for a modern Windows system drive?|NTFS|FAT12|ext4|CDFS
+M|What does formatting a drive generally do?|Prepares it with a file system and makes old files unavailable|Increases its physical capacity|Repairs a broken connector|Installs more RAM
+M|What should you do first before reinstalling an operating system for a client?|Back up the client's important data|Delete all partitions immediately|Remove the CPU|Disable the power supply fan
+M|Which server role manages user accounts and logins in a Windows domain?|Active Directory Domain Services|Print Spooler|Windows Media Player|Paint 3D
+M|What is a shared folder mainly used for?|Letting authorized network users access files|Cooling the server|Charging devices|Increasing screen size
+M|Which type of printer uses toner?|Laser printer|Inkjet printer|Dot matrix printer|Thermal receipt printer
+M|Which printer type uses an inked ribbon struck by pins?|Dot matrix printer|Laser printer|Inkjet printer|3D printer
+M|A computer powers on but beeps repeatedly and shows no display. Which should you check early?|RAM seating|Mouse pad|Desktop wallpaper|Printer paper
+M|A computer shuts down by itself after a few minutes of use. Which cause should you check first?|Overheating|Keyboard layout|Screen resolution|File names
+M|Which problem is most likely if there is no power at all, with no fans or lights?|Power source or power supply problem|A missing printer driver|A weak Wi-Fi signal|A full browser cache
+M|In the 5S workplace practice, what does the first S, Seiri, mean?|Sort|Shine|Sustain|Standardize
+M|What should you do with old circuit boards and batteries?|Dispose of them through proper e-waste handling|Burn them|Throw them into a drain|Bury them in the yard
+M|Which fire extinguisher is suitable for energized electrical equipment?|Carbon dioxide extinguisher|Water extinguisher|Wet chemical for cooking oil|A bucket of water
+M|After finishing a repair, what is an important last step?|Test the unit and document the work done|Leave the case parts loose|Erase the client's files|Skip informing the client
+M|What does PPE stand for in occupational safety?|Personal protective equipment|Primary power electronics|Public power extension|Portable processor enclosure
+T|RAM is a type of volatile memory.|True
+T|It is safe to open a power supply unit and touch its parts right after unplugging it.|False
+T|A new CPU can be installed in any socket if you press hard enough.|False
+T|Static electricity can damage electronic components without any visible spark.|True
+T|An SSD generally reads data faster than a traditional hard disk drive.|True
+T|A switch and a router do exactly the same job.|False
+T|Two computers on the same network should be given the same IP address.|False
+T|Fiber optic cables are immune to ordinary electromagnetic interference.|True
+T|A device driver may need updating after an operating system upgrade.|True
+T|Installing two antivirus programs with real-time scanning always doubles protection.|False
+T|The keyboard is an input device.|True
+T|The monitor is normally an input device.|False
+T|A firewall can block unwanted network traffic.|True
+T|Wi-Fi networks should be left without a password for better security.|False
+T|One gigabyte is larger than one megabyte.|True
+T|The CPU socket must match the processor type.|True
+T|Compressed air can be used carefully to remove dust inside a powered-off computer.|True
+T|Defragmentation is normally needed to speed up a solid state drive.|False
+T|A backup stored only on the same drive protects well against drive failure.|False
+T|Labeling cables helps with troubleshooting and maintenance.|True
+I|What three-letter abbreviation names the computer's main temporary working memory?|RAM|Random Access Memory
+I|What three-letter abbreviation names the part that converts AC power to DC inside a desktop case?|PSU|Power Supply Unit
+I|What four-letter name is given to the self-test run at startup?|POST|Power-On Self-Test
+I|What command is commonly used to test connectivity to another host?|ping
+I|What protocol automatically assigns IP addresses? Give its abbreviation.|DHCP|Dynamic Host Configuration Protocol
+I|What system translates website names into IP addresses? Give its abbreviation.|DNS|Domain Name System
+I|What is the common name of the 8-pin modular connector used for Ethernet?|RJ-45|RJ45|8P8C
+I|What device connects your home network to other networks and chooses where packets go?|Router
+I|What do you call malicious software that demands payment to restore your files?|Ransomware
+I|What is the main circuit board of a computer called?|Motherboard|mainboard|system board

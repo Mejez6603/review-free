@@ -13,8 +13,8 @@ function formatTime(ms: number) {
   return `${seconds}s`;
 }
 
-export default async function LeaderboardPage({ params }: { params: { id: string } }) {
-    const quiz = await getQuiz(params.id);
+export default async function LeaderboardPage({ params }: { params: Promise<{ id: string }> }) {
+    const quiz = await getQuiz((await params).id);
 
     if (!quiz) {
         notFound();
@@ -37,22 +37,22 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                 </div>
                 <div className="w-full z-10">
                     <div className="text-center mb-8">
-                        <h1 className="text-4xl font-bold tracking-tight font-headline">{quiz.title}</h1>
+                        <h1 className="text-2xl sm:text-4xl font-bold tracking-tight font-headline break-words">{quiz.title}</h1>
                         <p className="text-lg text-muted-foreground mt-2">Leaderboard & Entries</p>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                         <Card>
-                            <CardHeader>
+                            <CardHeader className="p-4 sm:p-6">
                                 <CardTitle className="flex items-center gap-2"><Trophy className="text-yellow-500" /> Leaderboard</CardTitle>
                                 <CardDescription>Top scores for this quiz.</CardDescription>
                             </CardHeader>
-                            <CardContent>
+                            <CardContent className="px-1 pb-2 sm:px-6 sm:pb-6">
                                 <ScrollArea className="h-[400px]">
-                                    <Table>
+                                    <Table className="[&_td]:px-2 [&_th]:px-2 sm:[&_td]:px-3 sm:[&_th]:px-3">
                                         <TableHeader>
                                             <TableRow>
-                                                <TableHead className="w-[50px]">Rank</TableHead>
+                                                <TableHead className="w-10">Rank</TableHead>
                                                 <TableHead>Username</TableHead>
                                                 <TableHead className="text-right">Score</TableHead>
                                                 <TableHead className="text-right">Time</TableHead>
@@ -62,7 +62,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                                             {leaderboard.length > 0 ? leaderboard.map((entry, index) => (
                                                 <TableRow key={entry.id}>
                                                     <TableCell className="font-medium">{index + 1}</TableCell>
-                                                    <TableCell>{entry.username}</TableCell>
+                                                    <TableCell className="break-words [overflow-wrap:anywhere]">{entry.username}</TableCell>
                                                     <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
                                                     <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>
                                                 </TableRow>
@@ -78,13 +78,13 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                         </Card>
 
                         <Card>
-                            <CardHeader>
+                            <CardHeader className="p-4 sm:p-6">
                                 <CardTitle className="flex items-center gap-2"><Clock /> All Entries</CardTitle>
                                 <CardDescription>A log of every completed quiz attempt.</CardDescription>
                             </CardHeader>
-                            <CardContent>
+                            <CardContent className="px-1 pb-2 sm:px-6 sm:pb-6">
                                 <ScrollArea className="h-[400px]">
-                                    <Table>
+                                    <Table className="[&_td]:px-2 [&_th]:px-2 sm:[&_td]:px-3 sm:[&_th]:px-3">
                                         <TableHeader>
                                             <TableRow>
                                                 <TableHead>Username</TableHead>
@@ -96,7 +96,7 @@ export default async function LeaderboardPage({ params }: { params: { id: string
                                         <TableBody>
                                             {quiz.entries.length > 0 ? [...quiz.entries].sort((a,b) => b.completedAt.getTime() - a.completedAt.getTime()).map((entry) => (
                                                 <TableRow key={entry.id}>
-                                                    <TableCell>{entry.username}</TableCell>
+                                                    <TableCell className="break-words [overflow-wrap:anywhere]">{entry.username}</TableCell>
                                                     <TableCell>{formatDistanceToNow(entry.completedAt, { addSuffix: true })}</TableCell>
                                                     <TableCell className="text-right">{entry.score}/{entry.totalQuestions}</TableCell>
                                                     <TableCell className="text-right">{formatTime(entry.timeTakenMs)}</TableCell>

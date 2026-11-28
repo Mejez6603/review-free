@@ -1,9 +1,9 @@
 import { getQuiz } from '@/lib/quiz-store';
 import { notFound } from 'next/navigation';
-import { ManualQuizForm } from '@/components/manual-quiz-form';
+import { EditQuizGate } from '@/components/edit-quiz-gate';
 
-export default async function EditQuizPage({ params }: { params: { id: string } }) {
-    const quiz = await getQuiz(params.id);
+export default async function EditQuizPage({ params }: { params: Promise<{ id: string }> }) {
+    const quiz = await getQuiz((await params).id);
 
     if (!quiz) {
         notFound();
@@ -16,7 +16,9 @@ export default async function EditQuizPage({ params }: { params: { id: string } 
                     <h1 className="text-4xl font-bold tracking-tight font-headline">Edit Quiz</h1>
                     <p className="text-lg text-muted-foreground mt-2">Modify your quiz questions and title.</p>
                 </div>
-                <ManualQuizForm initialData={quiz} />
+                <div className="flex flex-col items-center [&>form]:w-full">
+                    <EditQuizGate quiz={quiz} />
+                </div>
             </div>
         </main>
     );

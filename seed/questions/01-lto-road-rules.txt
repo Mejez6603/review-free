@@ -1,0 +1,104 @@
+@title LTO Driver's License Exam: Road Rules and Safety
+@subject LTO Exam
+@tags practice, driver's license, road safety
+
+M|What is the main law known as the Land Transportation and Traffic Code of the Philippines?|Republic Act No. 4136|Republic Act No. 8750|Republic Act No. 10054|Republic Act No. 10913
+M|What does a steady red traffic light mean?|Stop before the stop line and wait|Slow down and proceed|Proceed if no officer is present|Sound the horn and proceed
+M|What should you do when the traffic light turns yellow and you can still stop safely?|Stop before the stop line|Speed up to clear the intersection|Stop in the middle of the intersection|Sound your horn and continue
+M|What does a flashing red traffic light mean?|Come to a full stop, then proceed when safe|Slow down without stopping|The road is permanently closed|Proceed because you have the right of way
+M|What does a flashing yellow traffic light mean?|Slow down and proceed with caution|Come to a full stop and wait for green|Parking is allowed|Make a U-turn
+M|What is the usual shape of a stop sign?|Octagon|Inverted triangle|Circle|Rectangle
+M|What is the usual shape of a give way (yield) sign?|Inverted triangle|Octagon|Diamond|Square
+M|What do circular road signs with a red border usually indicate?|A prohibition or restriction|A tourist destination|The distance to the next town|The location of a hospital
+M|What do triangular signs with a red border, point facing up, usually indicate?|A warning of a hazard ahead|A parking area|A place to rest|The end of all restrictions
+M|What do rectangular guide or informative signs mainly provide?|Directions and useful information|A command to stop|A ban on overtaking|A weight penalty
+M|What does a solid double yellow line in the middle of the road mean?|Overtaking across the line is not allowed from either side|Both sides may overtake|Parking is allowed on the line|The road is one way
+M|What may you do at a broken white lane line?|Change lanes when it is safe|Never cross it|Park on top of it|Use it as a stop line
+M|What does a solid white line separating lanes tell drivers?|Avoid changing lanes there|Change lanes freely|Stop immediately|Turn around
+M|Where should you stop when facing a red light at a marked intersection?|Behind the stop line|On the pedestrian crossing|In the middle of the intersection|Beside the traffic light post beyond the line
+M|What is a yellow box junction meant to prevent?|Vehicles blocking the intersection|Pedestrians crossing|Motorcycles turning|Drivers using headlights
+M|Under RA 4136, what is the maximum speed for passenger cars on open country roads with no blind corners?|80 km/h|60 km/h|100 km/h|120 km/h
+M|Under RA 4136, what is the maximum speed for motor trucks and buses on open country roads?|50 km/h|80 km/h|90 km/h|100 km/h
+M|Under RA 4136, what is the maximum speed when passing a school zone?|20 km/h|30 km/h|40 km/h|60 km/h
+M|Under RA 4136, what is the maximum speed on city and municipal streets with light traffic when no designated through street?|30 km/h|50 km/h|60 km/h|80 km/h
+M|Under RA 4136, what is the maximum speed on through streets or boulevards that are clear of traffic?|40 km/h|20 km/h|70 km/h|90 km/h
+M|Two vehicles reach an intersection without signals at about the same time. Under RA 4136, who generally yields?|The vehicle on the left yields to the vehicle on the right|The vehicle on the right yields to the vehicle on the left|The larger vehicle never yields|The slower vehicle always goes first
+M|A vehicle is already inside an uncontrolled intersection as you approach. What should you do?|Yield to the vehicle already in the intersection|Accelerate to go first|Flash your lights and proceed|Block its path
+M|What should you do when an ambulance with its siren on approaches?|Move to the right side and give way|Follow closely behind it|Race ahead of it|Stop in the middle of the road
+M|Which of these is a place where overtaking is prohibited?|At a curve where your view ahead is blocked|On a long straight road with a clear view and broken line|In an overtaking lane with no traffic|On an open road with no oncoming vehicles
+M|Why is overtaking near the crest of a hill dangerous?|You cannot see oncoming traffic|The road is always narrower|Your brakes stop working|The engine will overheat
+M|Under RA 4136, parking is prohibited within what distance of a fire hydrant?|4 meters|1 meter|10 meters|20 meters
+M|Under RA 4136, parking is prohibited within what distance of the intersection of curb lines?|6 meters|2 meters|15 meters|30 meters
+M|Which parking position is prohibited?|Double parking beside a vehicle already parked at the curb|Parking in a marked parking slot|Parking in a private garage|Parking in a designated pay parking area
+M|May you park in front of a private driveway?|No, it is prohibited|Yes, at any time|Yes, if the hazard lights are on|Yes, if the vehicle is small
+M|What is the minimum age to get a student driver's permit?|16 years old|14 years old|18 years old|21 years old
+M|What is the minimum age for a non-professional driver's license?|17 years old|15 years old|19 years old|21 years old
+M|What is the minimum age for a professional driver's license?|18 years old|16 years old|21 years old|23 years old
+M|Which agency issues driver's licenses in the Philippines?|Land Transportation Office|Land Transportation Franchising and Regulatory Board|Metropolitan Manila Development Authority|Department of Public Works and Highways
+M|Which law penalizes drunk and drugged driving?|Republic Act No. 10586|Republic Act No. 10913|Republic Act No. 8750|Republic Act No. 10666
+M|Which law is the Anti-Distracted Driving Act?|Republic Act No. 10913|Republic Act No. 10586|Republic Act No. 4136|Republic Act No. 10054
+M|Which law is the Seat Belts Use Act?|Republic Act No. 8750|Republic Act No. 10054|Republic Act No. 10586|Republic Act No. 11229
+M|Which law requires motorcycle riders to wear standard protective helmets?|Republic Act No. 10054|Republic Act No. 8750|Republic Act No. 10913|Republic Act No. 4136
+M|Under the Motorcycle Helmet Act, who must wear a helmet while the motorcycle is on the road?|Both the driver and the back rider|Only the driver|Only the back rider|Only riders on national highways
+M|Which law deals with children riding on motorcycles?|Republic Act No. 10666|Republic Act No. 10586|Republic Act No. 10913|Republic Act No. 8750
+M|Which is one condition for a child to ride as a motorcycle passenger?|The child can comfortably reach the foot peg|The child sits in front of the driver|The child rides without a helmet|The child holds only the side mirror
+M|Which law is the Child Safety in Motor Vehicles Act?|Republic Act No. 11229|Republic Act No. 10666|Republic Act No. 10054|Republic Act No. 10586
+M|While waiting at a red light, how may you use a hand-held phone for texting?|You may not; it is prohibited|Freely, because the car is stopped|Only for short messages|Only if no officer is watching
+M|What is the safest way to take an important call while driving?|Pull over in a safe, legal place first|Hold the phone with your shoulder|Answer while changing lanes|Hold the phone low so it is hidden
+M|What does the three-second rule help you keep?|A safe following distance|The correct tire pressure|The right parking angle|A legal horn duration
+M|How should you change your following distance in heavy rain?|Increase it|Decrease it|Keep it the same as on dry roads|Follow the lights closely
+M|What is hydroplaning?|Tires riding on a film of water and losing grip|Water entering the fuel tank|The windshield fogging up|Brakes drying after rain
+M|What should you do if your vehicle starts to hydroplane?|Ease off the accelerator and keep the steering steady|Brake as hard as you can|Turn the wheel sharply|Shift to reverse
+M|What should you do first if a tire blows out while driving?|Hold the steering wheel firmly and slow down gradually|Slam on the brakes|Switch off the engine at once|Turn sharply to the shoulder
+M|What should you do if your brake pedal suddenly loses pressure?|Pump the brakes, downshift and use the hand brake gradually|Accelerate to cool the brakes|Open the doors and jump out|Turn the ignition to lock while moving
+M|Which headlight setting should you use when meeting an oncoming vehicle at night?|Low beam|High beam|No lights|Hazard lights only
+M|What should you do if an oncoming vehicle's high beam dazzles you?|Slow down and look toward the right edge of your lane|Stare into the lights|Close your eyes briefly|Turn on your own high beam and speed up
+M|What are hazard warning lights mainly for?|Warning others that your vehicle is stopped or has an emergency|Allowing illegal parking|Showing that you will go straight in the rain|Asking others to overtake
+M|When should you use your turn signal?|Before turning or changing lanes, early enough to warn others|Only after completing the turn|Only at night|Only when an officer is present
+M|What hand signal shows a left turn?|Left arm extended straight out|Left arm bent upward|Left arm pointing downward|Both hands off the wheel
+M|What hand signal shows a right turn?|Left arm bent upward|Left arm extended straight out|Left arm pointing downward|Waving a flag
+M|What hand signal shows that you are stopping or slowing?|Left arm extended downward|Left arm extended straight out|Left arm bent upward|Tapping the roof
+M|What is a vehicle's blind spot?|An area the driver cannot see in the mirrors|A broken headlight|A dark part of the windshield tint|A road with no lamp posts
+M|What should you do to check a blind spot before changing lanes?|Turn your head and look over your shoulder|Rely only on the rearview mirror|Sound the horn and move|Open the window
+M|Before a trip, you do the BLOWBAGETS check. What does the letter W stand for?|Water|Windshield|Wheels|Weight
+M|What do the two letters B in the BLOWBAGETS vehicle check stand for?|Battery and brakes|Bumper and bell|Belt and body|Bulb and box
+M|Why should you check tire pressure when the tires are cold?|The reading is more accurate|The valve is easier to open|Cold tires cannot leak|The tread becomes deeper
+M|What does a red engine temperature warning mean?|The engine may be overheating and you should stop safely|The fuel tank is full|The air conditioner is on|The headlights are on high beam
+M|What should you avoid doing when an engine has just overheated?|Opening the radiator cap right away|Stopping in a safe place|Switching off the air conditioner|Waiting for the engine to cool
+M|At a pedestrian crossing with people crossing, what must you do?|Stop and let them cross|Sound the horn so they hurry|Drive between them slowly|Overtake the stopped vehicle ahead
+M|What is the safest action when the vehicle ahead stops at a pedestrian crossing?|Stop too and do not overtake it|Overtake it on the left|Overtake it on the right|Flash your lights and pass
+M|What should you do at a railway crossing with no barrier?|Stop, look and listen before crossing|Speed across without looking|Stop on the tracks to check|Follow the vehicle ahead closely
+M|What should you do if traffic ahead means you might stop on railway tracks?|Wait before the tracks until there is room|Move onto the tracks and wait|Sound the horn continuously on the tracks|Park beside the rails
+M|What is defensive driving?|Anticipating hazards and others' mistakes to avoid crashes|Driving aggressively to protect your lane|Blocking vehicles that try to overtake|Always driving at the maximum speed
+M|What is the best thing to do when you feel sleepy while driving?|Stop in a safe place and rest|Turn up the music and continue|Drive faster to arrive sooner|Open a window and keep going for hours
+M|How does alcohol affect a driver?|It slows reaction time and weakens judgment|It sharpens vision|It improves coordination|It has no effect after a meal
+M|What should you do when another driver is acting aggressively?|Stay calm and give them space|Tailgate them|Block their lane|Get out and confront them
+T|It is lawful to drive while under the influence of alcohol as long as you drive slowly.|False
+T|Seat belts should be worn by the driver and the front-seat passenger.|True
+T|It is safe to overtake at an intersection if you sound your horn.|False
+T|A green light means you may go only when the way is clear.|True
+T|Pedestrians on a marked crossing should be given way.|True
+T|High beam headlights should be used when closely following another vehicle at night.|False
+T|Braking distance becomes longer as speed increases.|True
+T|Wet roads shorten the distance needed to stop.|False
+T|A student driver may drive alone without a licensed driver beside them.|False
+T|You should carry your driver's license when driving.|True
+T|Hazard lights give you the right to park in a no parking zone.|False
+T|Drivers must follow the directions of an authorized traffic enforcer even when they differ from the traffic light.|True
+T|Counterflowing is a safe way to avoid traffic.|False
+T|Worn out tire treads reduce grip, especially on wet roads.|True
+T|Using the horn is allowed and encouraged beside hospitals in silent zones.|False
+T|Mirrors alone show every vehicle around you.|False
+T|A driver involved in a road crash with injuries should stop and help get assistance.|True
+T|A motorcycle rider may legally carry a baby in their arms.|False
+T|Tailgating reduces the time you have to react.|True
+T|Coffee quickly removes alcohol from the body.|False
+I|What three-letter abbreviation names the government office that issues driver's licenses?|LTO|Land Transportation Office
+I|What word is written on the red octagonal road sign?|STOP
+I|What three-letter abbreviation names the system that stops wheels from locking during hard braking?|ABS|Anti-lock Braking System
+I|What do you call the area around a vehicle that cannot be seen in the mirrors?|Blind spot|blindspot
+I|What safety device must a car driver fasten across the body before driving?|Seat belt|seatbelt|safety belt
+I|What protective headgear must motorcycle riders wear?|Helmet|motorcycle helmet|crash helmet
+I|What do you call the condition where tires lose contact with the road because of a layer of water?|Hydroplaning|aquaplaning
+I|What instrument on the dashboard shows how fast the vehicle is going?|Speedometer
+I|What do you call marked white stripes where pedestrians cross?|Pedestrian crossing|pedestrian lane|zebra crossing|crosswalk

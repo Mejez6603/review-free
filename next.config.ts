@@ -1,9 +1,11 @@
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  typescript: {
-    ignoreBuildErrors: true,
+  experimental: {
+    // Allow document uploads (see MAX_FILE_BYTES). The default limit is 1 MB.
+    serverActions: {
+      bodySizeLimit: '4.5mb',
+    },
   },
   eslint: {
     ignoreDuringBuilds: true,

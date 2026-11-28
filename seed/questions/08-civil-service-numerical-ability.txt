@@ -1,0 +1,104 @@
+@title Civil Service Exam: Numerical Ability
+@subject Civil Service Exam
+@tags practice, math, numerical
+
+M|What is 478 + 365?|843|833|743|853
+M|What is 1,000 - 387?|613|623|713|603
+M|What is 47 × 23?|1,081|1,071|981|1,181
+M|What is 1,344 ÷ 12?|112|102|122|114
+M|What is 8 + 6 × 5?|38|70|43|19
+M|What is (18 - 6) ÷ 4 + 7?|10|9|13|1
+M|What is 3/4 + 1/8?|7/8|4/12|1/2|5/8
+M|What is 5/6 - 1/3?|1/2|4/3|2/3|1/3
+M|What is 2/3 × 9/10?|3/5|11/13|2/5|20/27
+M|What is 3/5 ÷ 9/10?|2/3|27/50|3/2|1/3
+M|Which is the largest fraction?|5/6|3/4|7/10|2/3
+M|What is 0.75 written as a fraction in lowest terms?|3/4|7/5|1/75|4/3
+M|What is 5/8 written as a decimal?|0.625|0.58|0.85|0.6
+M|What is 12.5 + 7.85?|20.35|19.35|20.90|9.10
+M|What is 15.2 - 8.75?|6.45|7.45|6.55|23.95
+M|What is 2.5 × 0.4?|1|0.1|10|2.9
+M|What is 7.2 ÷ 0.9?|8|0.8|80|6.3
+M|What is 25% of 360?|90|75|85|144
+M|What is 15% of 800?|120|80|150|12
+M|45 is what percent of 180?|25%|20%|40%|45%
+M|30 is 20% of what number?|150|6|60|600
+M|A price rises from 200 pesos to 250 pesos. What is the percent increase?|25%|20%|50%|125%
+M|A price drops from 500 pesos to 400 pesos. What is the percent decrease?|20%|25%|10%|80%
+M|A shirt priced at 600 pesos is sold at a 15% discount. What is the sale price?|510 pesos|585 pesos|515 pesos|90 pesos
+M|An item costs 400 pesos and is sold for 480 pesos. What is the profit as a percent of cost?|20%|16%|80%|120%
+M|What is 12% value-added tax on a net price of 1,500 pesos?|180 pesos|150 pesos|120 pesos|1,680 pesos
+M|What is the simple interest on 10,000 pesos at 5% per year for 3 years?|1,500 pesos|500 pesos|15,000 pesos|1,576 pesos
+M|What is the ratio 18:24 in lowest terms?|3:4|4:3|2:3|9:11
+M|If 5 notebooks cost 175 pesos, how much do 8 notebooks cost?|280 pesos|240 pesos|300 pesos|1,400 pesos
+M|If 4 workers can finish a job in 12 days, how long will 6 equally fast workers take?|8 days|18 days|10 days|6 days
+M|A map uses a scale of 1 cm to 5 km. How far apart are two towns that are 7.5 cm apart on the map?|37.5 km|12.5 km|35 km|75 km
+M|A sum of 900 pesos is divided in the ratio 4:5. What is the larger share?|500 pesos|400 pesos|450 pesos|720 pesos
+M|What is the average of 12, 18, 24 and 30?|21|20|24|84
+M|The average of five numbers is 16. What is their sum?|80|21|16|90
+M|A student scores 80, 85 and 90. What fourth score gives an average of 88?|97|88|95|92
+M|What is the median of 7, 3, 9, 5 and 11?|7|9|5|8
+M|What is the mode of 4, 6, 6, 7, 8, 6 and 4?|6|4|7|8
+M|What is the range of 14, 9, 21, 17 and 12?|12|9|21|7
+M|What is the next number in the series 2, 4, 8, 16, ____?|32|24|20|18
+M|What is the next number in the series 3, 7, 11, 15, ____?|19|18|20|21
+M|What is the next number in the series 1, 4, 9, 16, 25, ____?|36|30|35|49
+M|What is the next number in the series 1, 1, 2, 3, 5, 8, ____?|13|11|12|16
+M|What is the next number in the series 100, 91, 82, 73, ____?|64|63|65|62
+M|What is the next number in the series 2, 6, 12, 20, 30, ____?|42|40|36|44
+M|What is the next number in the series 81, 27, 9, 3, ____?|1|0|2|6
+M|Solve for x: x + 17 = 42.|25|59|35|24
+M|Solve for x: 5x = 135.|27|25|130|675
+M|Solve for x: 3x - 7 = 20.|9|13|4|81
+M|Solve for x: 2(x + 4) = 30.|11|13|19|7
+M|Solve for x: x/6 = 14.|84|20|8|74
+M|If 4x + 3 = 2x + 15, what is x?|6|9|3|12
+M|The sum of two consecutive whole numbers is 57. What is the larger number?|29|28|30|27
+M|A number tripled and then increased by 5 equals 50. What is the number?|15|45|18|17
+M|Maria is twice as old as Ben. Their ages add up to 36. How old is Maria?|24|12|18|22
+M|A car travels 240 km in 4 hours. What is its average speed?|60 km/h|80 km/h|40 km/h|96 km/h
+M|At 75 km/h, how long does it take to travel 300 km?|4 hours|3 hours|5 hours|6 hours
+M|How far does a bus travel in 2.5 hours at 48 km/h?|120 km|100 km|96 km|144 km
+M|How many minutes are in 3.25 hours?|195|205|325|185
+M|A meeting starts at 9:45 AM and lasts 2 hours and 30 minutes. When does it end?|12:15 PM|11:75 AM|12:30 PM|11:15 AM
+M|What is the area of a rectangle 12 m long and 7 m wide?|84 square meters|38 square meters|19 square meters|168 square meters
+M|What is the perimeter of a rectangle 15 cm by 9 cm?|48 cm|24 cm|135 cm|54 cm
+M|What is the area of a triangle with base 10 cm and height 8 cm?|40 square cm|80 square cm|18 square cm|36 square cm
+M|What is the area of a square with a side of 13 cm?|169 square cm|52 square cm|26 square cm|139 square cm
+M|What is the volume of a box measuring 5 cm by 4 cm by 3 cm?|60 cubic cm|12 cubic cm|47 cubic cm|94 cubic cm
+M|Using 3.14 for pi, what is the circumference of a circle with a radius of 5 cm?|31.4 cm|15.7 cm|78.5 cm|314 cm
+M|What is the square root of 225?|15|25|12.5|45
+M|What is 2 raised to the power of 6?|64|12|36|32
+M|What is the least common multiple of 6 and 8?|24|48|14|2
+M|What is the greatest common factor of 36 and 48?|12|6|24|144
+M|What is -6 × -7?|42|-42|13|-13
+T|7/8 is greater than 5/6.|True
+T|0.5% is the same as 0.5.|False
+T|The number 51 is a prime number.|False
+T|The number 2 is the only even prime number.|True
+T|A number is divisible by 3 if the sum of its digits is divisible by 3.|True
+T|The product of two negative numbers is negative.|False
+T|One kilometer equals 1,000 meters.|True
+T|One kilogram equals 100 grams.|False
+T|Raising a price by 10% and then lowering it by 10% returns it to the original price.|False
+T|The interior angles of a triangle add up to 180 degrees.|True
+T|A right angle measures 90 degrees.|True
+T|The square root of 144 is 14.|False
+T|Any nonzero number raised to the power of zero equals 1.|True
+T|Dividing a number by zero gives zero.|False
+T|3/5 is equal to 60%.|True
+T|The median is always the same as the mean.|False
+T|One leap year has 366 days.|True
+T|An obtuse angle is less than 90 degrees.|False
+T|1.25 is equal to 5/4.|True
+T|The number 91 is divisible by 7.|True
+I|What is 12 × 12? Answer with a number.|144
+I|What is 50% of 90? Answer with a number.|45
+I|What is the next prime number after 13? Answer with a number.|17
+I|How many seconds are in 5 minutes? Answer with a number.|300
+I|Solve: 1,000 ÷ 8. Answer with a number.|125
+I|What is 9 squared? Answer with a number.|81
+I|What is the average of 10 and 20? Answer with a number.|15
+I|How many degrees are in a full circle? Answer with a number.|360
+I|What do you call a whole number greater than 1 with exactly two positive factors?|Prime number|prime
+I|What do you call the distance around a circle?|Circumference

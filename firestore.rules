@@ -1,16 +1,46 @@
 rules_version = '2';
 
+// Anyone can read and take quizzes. Only someone holding a quiz's edit key can change or delete it.
+//
+// Each quiz has a hidden document, quizzes/{quizId}/private/owner, containing { key, at }.
+// Nobody can read it. Every change to a quiz must rewrite that document, with the same key,
+// in the same batch. "at == request.time" proves it was rewritten in this very batch.
 service cloud.firestore {
   match /databases/{database}/documents {
-    
-    // Allow public read access to quizzes and their entries
+
+    // True when this batch also proved knowledge of the quiz's edit key.
+    function provedOwner(quizId) {
+      return getAfter(/databases/$(database)/documents/quizzes/$(quizId)/private/owner).data.at == request.time;
+    }
+
     match /quizzes/{quizId} {
       allow read: if true;
-      allow write: if true; // In production, restrict this to authenticated users
-      
+      allow create, update, delete: if provedOwner(quizId);
+
+      match /private/owner {
+        allow read, delete: if false;
+
+        // A key can only be set while the quiz itself is being created.
+        // This stops anyone from claiming a quiz that already exists.
+        allow create: if !exists(/databases/$(database)/documents/quizzes/$(quizId))
+          && existsAfter(/databases/$(database)/documents/quizzes/$(quizId))
+          && request.resource.data.keys().hasOnly(['key', 'at'])
+          && request.resource.data.key is string
+          && request.resource.data.key.size() >= 32
+          && request.resource.data.at == request.time;
+
+        // The write is only accepted when it repeats the stored key.
+        allow update: if request.resource.data.keys().hasOnly(['key', 'at'])
+          && request.resource.data.key == resource.data.key
+          && request.resource.data.at == request.time;
+      }
+
       match /entries/{entryId} {
         allow read: if true;
-        allow write: if true; // In production, restrict this to authenticated users
+        // Players can add a result but cannot change one.
+        allow create: if exists(/databases/$(database)/documents/quizzes/$(quizId));
+        // Results are removed only when the owner deletes the quiz.
+        allow delete: if provedOwner(quizId);
       }
     }
   }

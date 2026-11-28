@@ -1,0 +1,104 @@
+@title Civil Service Exam: Verbal Ability
+@subject Civil Service Exam
+@tags practice, english, grammar, vocabulary
+
+M|Choose the word closest in meaning to ABUNDANT.|Plentiful|Scarce|Costly|Ancient
+M|Choose the word closest in meaning to DILIGENT.|Hardworking|Careless|Silent|Proud
+M|Choose the word closest in meaning to CANDID.|Frank|Secretive|Sweet|Cautious
+M|Choose the word closest in meaning to LUCID.|Clear|Confusing|Lucky|Heavy
+M|Choose the word closest in meaning to FRUGAL.|Thrifty|Wasteful|Fruitful|Generous
+M|Choose the word closest in meaning to OBSOLETE.|Outdated|Modern|Hidden|Solid
+M|Choose the word closest in meaning to MITIGATE.|Lessen|Worsen|Imitate|Delay
+M|Choose the word closest in meaning to METICULOUS.|Very careful|Very fast|Very loud|Very kind
+M|Choose the word closest in meaning to RELUCTANT.|Unwilling|Eager|Reliable|Relaxed
+M|Choose the word closest in meaning to AMBIGUOUS.|Having more than one meaning|Very ambitious|Completely certain|Extremely large
+M|Choose the word most nearly opposite in meaning to EXPAND.|Contract|Enlarge|Extend|Explain
+M|Choose the word most nearly opposite in meaning to TRANSPARENT.|Opaque|Clear|Obvious|Glassy
+M|Choose the word most nearly opposite in meaning to HOSTILE.|Friendly|Angry|Distant|Aggressive
+M|Choose the word most nearly opposite in meaning to ARTIFICIAL.|Natural|Synthetic|Artistic|Manufactured
+M|Choose the word most nearly opposite in meaning to VERBOSE.|Concise|Wordy|Spoken|Lengthy
+M|Choose the word most nearly opposite in meaning to ACCEPT.|Reject|Receive|Admit|Approve
+M|Choose the word most nearly opposite in meaning to TEMPORARY.|Permanent|Brief|Passing|Seasonal
+M|Choose the word most nearly opposite in meaning to HUMBLE.|Arrogant|Modest|Simple|Meek
+M|Bird is to nest as bee is to ____.|Hive|Honey|Flower|Wing
+M|Doctor is to hospital as teacher is to ____.|School|Chalk|Lesson|Student
+M|Pen is to writer as brush is to ____.|Painter|Paint|Canvas|Color
+M|Hot is to cold as up is to ____.|Down|High|Above|Top
+M|Kitten is to cat as calf is to ____.|Cow|Horse|Goat|Sheep
+M|Page is to book as petal is to ____.|Flower|Garden|Leaf|Stem
+M|Thermometer is to temperature as clock is to ____.|Time|Weight|Distance|Speed
+M|Fish is to school as wolf is to ____.|Pack|Flock|Herd|Swarm
+M|Author is to novel as composer is to ____.|Symphony|Piano|Concert hall|Audience
+M|Choose the correct sentence about the box of pencils.|The box of pencils is on the table.|The box of pencils are on the table.|The box of pencils were on the table now.|The box of pencils be on the table.
+M|Neither the manager nor the employees ____ aware of the change.|were|was|is|has been
+M|Each of the applicants ____ required to bring a valid ID.|is|are|were|have been
+M|The committee ____ its report to the office yesterday.|submitted|submit|submitting|has submit
+M|She has been working in the agency ____ 2015.|since|for|from|during
+M|We have waited in line ____ two hours.|for|since|from|at
+M|The meeting will be held ____ Monday morning.|on|in|at|to
+M|He arrived at the office ____ eight o'clock.|at|on|in|by means of
+M|If I ____ you, I would accept the offer.|were|am|was being|will be
+M|If it rains tomorrow, we ____ the activity.|will postpone|postponed|would have postponed|had postponed
+M|By the time we arrived, the program ____.|had already started|has already start|already starts|will already start
+M|The documents ____ by the clerk before noon yesterday.|were filed|filing|has filed|was file
+M|Between you and ____, the plan needs more work.|me|I|myself|mine
+M|The supervisor asked Ana and ____ to finish the report.|him|he|his|himself
+M|____ going to attend the seminar next week?|Who's|Whose|Whom|Who're
+M|The agency released ____ annual report.|its|it's|its'|their's
+M|Of the two proposals, this one is the ____.|better|best|more better|most good
+M|This is the ____ building in the city.|tallest|taller|most tall|more tallest
+M|He speaks English ____.|fluently|fluent|fluency|more fluent
+M|Choose the correctly spelled word for "to make room for".|Accommodate|Acommodate|Accomodate|Acomodate
+M|Which spelling of the word meaning "required" is correct?|Necessary|Neccessary|Necesary|Neccesary
+M|Which spelling of the word meaning "to happen again" is correct?|Recur|Reoccure|Recure|Recurr
+M|Which spelling of the word for a person who manages a group of workers is correct?|Supervisor|Superviser|Supervizor|Supervissor
+M|Which spelling of the word meaning "a list of dates for the year" is correct?|Calendar|Calender|Calandar|Calander
+M|Which spelling of the word meaning "meant to be kept secret" is correct?|Confidential|Confidencial|Confidentail|Confidental
+M|What does the idiom "break the ice" mean?|To ease tension and start a conversation|To damage property|To cool a drink|To end a friendship
+M|What does the idiom "once in a blue moon" mean?|Very rarely|Every night|At midnight only|Very quickly
+M|What does the idiom "hit the books" mean?|To study hard|To throw books away|To publish a book|To visit a library once
+M|What does the idiom "under the weather" mean?|Feeling slightly ill|Standing in the rain|Feeling very happy|Working outdoors
+M|What does the idiom "on the same page" mean?|In agreement or sharing the same understanding|Reading together|Writing one report|Standing side by side
+M|What does the idiom "red tape" mean in government work?|Excessive procedures that cause delay|A warning sign at a crime scene|A budget deficit|A formal award
+M|Choose the best word: The new policy will ____ all employees.|affect|effect|affection|effective
+M|Choose the best word: The medicine had a good ____ on the patient.|effect|affect|affecting|effected
+M|Choose the best word: Please ____ me where to sign.|advise|advice|advised of|advising
+M|Choose the best word: The school ____ gave the opening remarks.|principal|principle|principally|principled
+M|Choose the best word: The office needs new ____ such as paper and envelopes.|stationery|stationary|station|stationed
+M|Choose the best word: We should ____ the old files before disposal.|review|revue|reveal of|reversal
+M|Which sentence uses punctuation correctly?|We bought paper, ink, and folders.|We bought, paper ink and folders.|We bought paper ink, and, folders.|We, bought paper ink and folders
+M|Which of these words should always begin with a capital letter?|Monday|office|holiday|document
+M|Which sentence avoids a double negative?|I do not have any extra copies.|I don't have no extra copies.|I haven't got no extra copies.|I can't find none of the copies.
+M|Which sentence shows correct parallel structure?|The job requires typing, filing and answering calls.|The job requires typing, to file and answering calls.|The job requires to type, filing and answer calls.|The job requires typing, files and to answer calls.
+M|Arrange the ideas logically: (1) Submit the form. (2) Get the form. (3) Wait for the result. (4) Fill out the form.|2, 4, 1, 3|1, 2, 3, 4|4, 2, 3, 1|2, 1, 4, 3
+M|Arrange the ideas logically: (1) The seedling grew. (2) Ana planted a seed. (3) She picked its fruit. (4) The tree flowered.|2, 1, 4, 3|1, 2, 3, 4|2, 4, 1, 3|3, 4, 1, 2
+T|The word "informations" is the standard plural of "information".|False
+T|A noun names a person, place, thing or idea.|True
+T|An adverb can modify a verb.|True
+T|A pronoun is a word used in place of a noun.|True
+T|The sentence "She don't like delays" is correct in standard English.|False
+T|"Their" shows possession.|True
+T|"There" and "they're" always have the same meaning.|False
+T|In the sentence "The staff worked quietly", the word "quietly" is an adverb.|True
+T|A complete sentence normally needs a subject and a verb.|True
+T|The word "benevolent" means wishing harm to others.|False
+T|"Synonym" refers to a word with a similar meaning.|True
+T|"Antonym" refers to a word with the same spelling.|False
+T|The past tense of "bring" is "brang" in standard English.|False
+T|The plural of "criterion" is "criteria".|True
+T|The sentence "Everyone has submitted the form" uses correct agreement.|True
+T|The phrase "more easier" is correct in formal writing.|False
+T|A conjunction can join words, phrases or clauses.|True
+T|The prefix "mis-" often means wrongly.|True
+T|In "I could of gone", the word "of" is correct.|False
+T|A question in direct form normally ends with a question mark.|True
+I|What is the plural form of the word "child"?|children
+I|What is the past tense of the verb "go"?|went
+I|What is the past participle of the verb "write"?|written
+I|What part of speech names a person, place, thing or idea?|Noun
+I|What part of speech describes or modifies a noun?|Adjective
+I|What part of speech expresses an action or a state of being?|Verb
+I|What is the opposite of the word "increase"?|decrease|reduce|decline
+I|What do you call a word that has the same or nearly the same meaning as another?|Synonym
+I|What is the plural form of the word "analysis"?|analyses
+I|What punctuation mark is used to show possession, as in "the clerk's desk"?|Apostrophe

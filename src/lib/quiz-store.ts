@@ -1,6 +1,6 @@
 import { db } from './firebase';
-import { collection, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, query, orderBy } from 'firebase/firestore';
-import type { Quiz, QuizEntry } from './types';
+import { collection, doc, getDoc, getDocs, addDoc, query, orderBy, writeBatch, serverTimestamp, type DocumentData, type WriteBatch } from 'firebase/firestore';
+import type { Quiz, QuizContent, QuizEntry } from './types';
 
 // A robust function to parse date values from Firestore
 function parseFirestoreDate(rawDate: any): Date {
@@ -20,6 +20,18 @@ function parseFirestoreDate(rawDate: any): Date {
     }
     // Fallback for any other format
     return new Date(0);
+}
+
+// Older quizzes lack some fields, so every field gets a safe default.
+function parseQuizFields(data: DocumentData) {
+    return {
+        title: String(data.title || 'Untitled Quiz'),
+        subject: typeof data.subject === 'string' ? data.subject : '',
+        tags: Array.isArray(data.tags) ? data.tags.filter(tag => typeof tag === 'string') : [],
+        multipleChoiceQuestions: data.multipleChoiceQuestions || [],
+        trueFalseQuestions: data.trueFalseQuestions || [],
+        identificationQuestions: data.identificationQuestions || [],
+    };
 }
 
 const quizzesCollection = collection(db, 'quizzes');
@@ -51,9 +63,7 @@ export async function getQuiz(id: string): Promise<Quiz | undefined> {
         
         return { 
             id: docSnap.id, 
-            title: data.title || 'Untitled Quiz',
-            multipleChoiceQuestions: data.multipleChoiceQuestions || [],
-            trueFalseQuestions: data.trueFalseQuestions || [],
+            ...parseQuizFields(data),
             createdAt: createdAt,
             entries
         } as Quiz;
@@ -73,9 +83,7 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
 
             quizzes.push({ 
                 id: doc.id,
-                title: data.title || 'Untitled Quiz',
-                multipleChoiceQuestions: data.multipleChoiceQuestions || [],
-                trueFalseQuestions: data.trueFalseQuestions || [],
+                ...parseQuizFields(data),
                 createdAt: createdAt,
                 entries: [] 
             } as Quiz);
@@ -86,20 +94,73 @@ export async function getAllQuizzes(): Promise<Quiz[]> {
     return quizzes;
 }
 
-export async function saveQuiz(quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz> {
+// See firestore.rules: every change to a quiz must include this proof in the same batch.
+// The database rejects the whole batch if the key is wrong.
+function addOwnerProof(batch: WriteBatch, quizId: string, editKey: string) {
+    batch.set(doc(db, 'quizzes', quizId, 'private', 'owner'), { key: editKey, at: serverTimestamp() });
+}
+
+function createEditKey(): string {
+    return Array.from(crypto.getRandomValues(new Uint8Array(32)), byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+export function isPermissionDenied(error: unknown): boolean {
+    return (error as { code?: unknown } | null)?.code === 'permission-denied';
+}
+
+export async function saveQuiz(quizData: QuizContent): Promise<{ quiz: Quiz; editKey: string }> {
     const newQuizData = {
         ...quizData,
         createdAt: new Date(),
     };
-    const docRef = await addDoc(quizzesCollection, newQuizData);
+    const docRef = doc(quizzesCollection);
+    const editKey = createEditKey();
+
+    const batch = writeBatch(db);
+    batch.set(docRef, newQuizData);
+    addOwnerProof(batch, docRef.id, editKey);
+    await batch.commit();
+
     return {
-        ...newQuizData,
-        id: docRef.id,
-        entries: [],
+        quiz: { ...parseQuizFields(newQuizData), createdAt: newQuizData.createdAt, id: docRef.id, entries: [] },
+        editKey,
     };
 }
 
-export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'createdAt' | 'entries'>): Promise<Quiz | undefined> {
+/** Checks an edit key without changing the quiz. */
+export async function verifyEditKey(id: string, editKey: string): Promise<boolean> {
+    const batch = writeBatch(db);
+    addOwnerProof(batch, id, editKey);
+    try {
+        await batch.commit();
+        return true;
+    } catch (error) {
+        if (isPermissionDenied(error)) return false;
+        throw error;
+    }
+}
+
+export async function deleteQuiz(id: string, editKey: string): Promise<void> {
+    const docRef = doc(db, 'quizzes', id);
+
+    // Firestore does not delete a document's subcollections, so remove the results first.
+    // The groups are small because Firestore limits how many documents rules may look up per batch.
+    const entries = (await getDocs(collection(docRef, 'entries'))).docs;
+    for (let start = 0; start < entries.length; start += 15) {
+        const batch = writeBatch(db);
+        addOwnerProof(batch, id, editKey);
+        entries.slice(start, start + 15).forEach(entry => batch.delete(entry.ref));
+        await batch.commit();
+    }
+
+    // The hidden owner document stays behind on purpose: it keeps this quiz ID from being reused.
+    const batch = writeBatch(db);
+    addOwnerProof(batch, id, editKey);
+    batch.delete(docRef);
+    await batch.commit();
+}
+
+export async function updateQuiz(id: string, quizData: QuizContent, editKey: string): Promise<Quiz | undefined> {
     const docRef = doc(db, 'quizzes', id);
     const docSnap = await getDoc(docRef);
 
@@ -108,16 +169,17 @@ export async function updateQuiz(id: string, quizData: Omit<Quiz, 'id' | 'create
     }
     
     // We only update the core quiz data, not entries or createdAt.
-    await updateDoc(docRef, quizData);
+    const batch = writeBatch(db);
+    addOwnerProof(batch, id, editKey);
+    batch.update(docRef, quizData);
+    await batch.commit();
     
     const data = docSnap.data();
     const createdAt = parseFirestoreDate(data.createdAt);
 
     return {
         id: id,
-        title: quizData.title || data.title || 'Untitled Quiz',
-        multipleChoiceQuestions: quizData.multipleChoiceQuestions || data.multipleChoiceQuestions || [],
-        trueFalseQuestions: quizData.trueFalseQuestions || data.trueFalseQuestions || [],
+        ...parseQuizFields({ ...data, ...quizData }),
         createdAt: createdAt,
         entries: [], // Not returning entries on update for efficiency
     };

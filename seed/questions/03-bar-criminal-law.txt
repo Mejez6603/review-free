@@ -1,0 +1,104 @@
+@title Bar Exam Review: Criminal Law
+@subject Bar Exam
+@tags practice, for lawyers, revised penal code
+
+M|What is Act No. 3815 known as?|The Revised Penal Code|The Civil Code|The Rules of Court|The Administrative Code
+M|When did the Revised Penal Code take effect?|January 1, 1932|July 4, 1946|February 2, 1987|August 30, 1950
+M|Which principle means there is no crime when no law punishes the act?|Nullum crimen, nulla poena sine lege|Res ipsa loquitur|Stare decisis|Caveat emptor
+M|When are penal laws given retroactive effect under Article 22?|When they favor a guilty person who is not a habitual criminal|Whenever the prosecution requests it|When they increase the penalty|They are never retroactive
+M|Which characteristic of criminal law makes it binding on all who live or sojourn in Philippine territory?|Generality|Territoriality|Prospectivity|Legality
+M|Which characteristic limits penal laws, as a rule, to offenses committed within Philippine territory?|Territoriality|Generality|Prospectivity|Retroactivity
+M|How are felonies committed under Article 3?|By means of deceit (dolo) or fault (culpa)|Only by deliberate intent|Only by negligence|Only by omission
+M|Which is an element of an intentional felony?|Freedom, intelligence and intent|Premeditation, treachery and profit|Motive, opportunity and confession|Damage, demand and delay
+M|Under Article 4, is a person liable for a felony different from what they intended?|Yes, criminal liability attaches even if the wrongful act done differs from that intended|No, liability requires the exact intended result|Only civil liability arises|Only if the victim consents
+M|What is aberratio ictus?|Mistake in the blow|Mistake in identity|Injury greater than intended|Impossible crime
+M|What is error in personae?|Mistake in the identity of the victim|Mistake in the blow|A result graver than intended|A mistake of law
+M|What is praeter intentionem?|The result is graver than what was intended|The offender hits the wrong person because of poor aim|The offender mistakes one person for another|The act cannot produce any result
+M|When is a felony consummated?|When all the elements necessary for its execution and accomplishment are present|When the offender first thinks of it|When the offender buys the tools|When a complaint is filed
+M|When is a felony frustrated?|All acts of execution are performed but the felony is not produced for causes independent of the offender's will|The offender voluntarily stops before finishing|Only preparatory acts are done|The offender confesses
+M|When is there an attempted felony?|The offender begins execution by overt acts but does not perform all acts of execution for a cause other than their own voluntary desistance|The offender performs all acts of execution|The offender only plans in their mind|The offender voluntarily desists
+M|When are light felonies punishable, as a general rule?|Only when consummated, except those against persons or property|At all stages|Only when attempted|Never
+M|When are conspiracy and proposal to commit a felony punishable?|Only when the law specially provides a penalty|Always|Only for light felonies|Never
+M|When does conspiracy exist?|When two or more persons agree on the commission of a felony and decide to commit it|When one person plans alone|When witnesses fail to report a crime|When two persons are present at a crime scene
+M|Which of these is a justifying circumstance?|Self-defense|Insanity|Voluntary surrender|Treachery
+M|What is the first and indispensable element of self-defense?|Unlawful aggression|Lack of sufficient provocation|Reasonable necessity of the means|Voluntary surrender
+M|What are the three elements of self-defense?|Unlawful aggression, reasonable necessity of the means used and lack of sufficient provocation|Intent, motive and opportunity|Treachery, premeditation and cruelty|Provocation, passion and obfuscation
+M|Which article of the RPC lists the justifying circumstances?|Article 11|Article 12|Article 13|Article 14
+M|Which article of the RPC lists the exempting circumstances?|Article 12|Article 11|Article 13|Article 15
+M|Which article lists the mitigating circumstances?|Article 13|Article 12|Article 14|Article 16
+M|Which article lists the aggravating circumstances?|Article 14|Article 13|Article 15|Article 11
+M|What is the main difference between justifying and exempting circumstances?|In justifying circumstances the act is lawful; in exempting circumstances there is a crime but no criminal liability|Justifying circumstances only lower the penalty|Exempting circumstances make the act lawful|There is no difference
+M|Which of these is an exempting circumstance?|Acting under the impulse of an uncontrollable fear of an equal or greater injury|Self-defense|Voluntary surrender|Evident premeditation
+M|Under RA 9344 as amended, a child of what age at the time of the offense is exempt from criminal liability?|Fifteen years old or under|Nine years old or under only|Eighteen years old or under in all cases|Twelve years old or under only
+M|Which is an alternative circumstance under Article 15?|Intoxication|Treachery|Self-defense|Voluntary surrender
+M|Which are the three alternative circumstances?|Relationship, intoxication and degree of instruction and education|Age, sex and nationality|Time, place and weapon|Treachery, cruelty and ignominy
+M|When is intoxication mitigating?|When it is not habitual and not intended to give courage to commit the felony|When it is habitual|When it was planned to commit the crime|It is always aggravating
+M|Which circumstance exists when the offender uses means that directly ensure execution without risk from the victim's defense?|Treachery|Ignominy|Recidivism|Passion
+M|What is ignominy?|A circumstance that adds disgrace to the material injury|A delay in filing the complaint|A previous conviction|A lack of intent
+M|Who is a recidivist under Article 14?|One who, at trial for one crime, has been previously convicted by final judgment of another crime in the same title of the Code|One who has been arrested twice|One who escaped from jail|One who was previously acquitted
+M|What is quasi-recidivism?|Committing a felony after conviction by final judgment but before or while serving the sentence|A second arrest without conviction|A repeated civil violation|A crime committed by a first offender
+M|Who are criminally liable for grave and less grave felonies?|Principals, accomplices and accessories|Principals only|Principals and witnesses|Accomplices and complainants
+M|Who are liable for light felonies?|Principals and accomplices|Accessories only|Principals and accessories|Witnesses
+M|Which is NOT one of the kinds of principals under Article 17?|Principals by acquiescence|Principals by direct participation|Principals by inducement|Principals by indispensable cooperation
+M|Who is an accomplice?|One who, not being a principal, cooperates in the offense by previous or simultaneous acts|One who only learns of the crime from the news|One who directly takes part as author|One who testifies for the State
+M|An accessory's participation takes place at what time?|Subsequent to the commission of the crime|Before the crime is planned|Only during the execution|Only upon sentencing
+M|What penalty is prohibited by RA 9346?|The death penalty|Reclusion perpetua|Fines|Destierro
+M|What is the duration of reclusion temporal?|Twelve years and one day to twenty years|Six years and one day to twelve years|Twenty years and one day to forty years|Six months and one day to six years
+M|What is the duration of prision mayor?|Six years and one day to twelve years|Twelve years and one day to twenty years|Six months and one day to six years|One month and one day to six months
+M|What is the duration of prision correccional?|Six months and one day to six years|Six years and one day to twelve years|One day to thirty days|One month and one day to six months
+M|What is the duration of arresto mayor?|One month and one day to six months|One day to thirty days|Six months and one day to six years|Six years and one day to twelve years
+M|What is the duration of arresto menor?|One day to thirty days|One month and one day to six months|Thirty-one days to one year|Six months and one day to six years
+M|What does the penalty of destierro involve?|Prohibition from entering designated places within a set distance|Imprisonment for life|Payment of a fine only|Loss of citizenship
+M|In how many years do crimes punishable by reclusion perpetua prescribe?|Twenty years|Ten years|Fifteen years|Five years
+M|In how many years do crimes punishable by a correctional penalty generally prescribe?|Ten years|Fifteen years|Twenty years|Two years
+M|In how long do light offenses prescribe?|Two months|Six months|One year|Five years
+M|In how long do oral defamation and slander by deed prescribe?|Six months|Two months|Five years|Ten years
+M|Which totally extinguishes criminal liability?|Death of the convict, as to personal penalties|Voluntary surrender|Plea of not guilty|Posting of bail
+M|Which article of the RPC defines consummated, frustrated and attempted felonies?|Article 6|Article 3|Article 4|Article 11
+M|What is the difference between amnesty and pardon as to concurrence of Congress?|Amnesty needs the concurrence of Congress, while pardon does not|Pardon needs concurrence, while amnesty does not|Both need concurrence|Neither is granted by the President
+M|What is a complex crime under Article 48?|A single act constituting two or more grave or less grave felonies, or an offense that is a necessary means to commit another|Any two unrelated crimes tried together|A crime with many witnesses|A crime committed over many years
+M|What is an impossible crime?|An act that would be an offense against persons or property if not for its inherent impossibility or inadequate means|A crime with no available witness|A felony that was frustrated by the police|A crime that has prescribed
+M|Which law is the Indeterminate Sentence Law?|Act No. 4103|Act No. 3815|Republic Act No. 6425|Commonwealth Act No. 616
+M|Which law governs probation for adult offenders?|Presidential Decree No. 968|Presidential Decree No. 1612|Presidential Decree No. 1829|Presidential Decree No. 532
+M|What is the Anti-Fencing Law?|Presidential Decree No. 1612|Presidential Decree No. 968|Presidential Decree No. 532|Presidential Decree No. 1689
+M|What is the Comprehensive Dangerous Drugs Act of 2002?|RA 9165|RA 7080|RA 3019|RA 9262
+M|Which law penalizes plunder?|RA 7080|RA 9165|RA 8353|RA 9208
+M|Which law is the Anti-Violence Against Women and Their Children Act?|RA 9262|RA 7610|RA 9208|RA 7877
+M|What is B.P. Blg. 22 commonly known as?|The Bouncing Checks Law|The Anti-Hazing Law|The Anti-Carnapping Law|The Cybercrime Law
+M|What is robbery's key element that distinguishes it from theft?|Violence against or intimidation of persons, or force upon things|Intent to gain|Taking of personal property|Lack of the owner's consent
+M|Which is an element of theft?|Taking of personal property belonging to another without consent|Use of violence against the owner|Taking of real property only|Return of the property on demand
+M|What crime is committed by a public officer who appropriates public funds for which they are accountable?|Malversation|Estafa|Direct bribery|Falsification
+M|What crime is committed by a public officer who agrees to perform a criminal act in exchange for a gift?|Direct bribery|Malversation|Perjury|Sedition
+M|What crime is committed by knowingly making an untruthful statement under oath on a material matter?|Perjury|Libel|Estafa|Contempt
+M|Which element distinguishes murder from homicide?|A qualifying circumstance such as treachery|The death of the victim|The use of any weapon|The filing of a complaint
+M|What is libel?|Public and malicious imputation made in writing or similar means that tends to dishonor a person|A spoken insult only|Physical assault in public|Taking property by deceit
+M|What is evidence required for conviction of treason, aside from a confession in open court?|Testimony of two witnesses at least to the same overt act|One witness of good reputation|A sworn affidavit only|Circumstantial rumor
+T|Mistake of fact in good faith may relieve a person of criminal liability.|True
+T|Motive is always an essential element of every crime.|False
+T|In felonies by dolo, criminal intent is presumed from the commission of an unlawful act.|True
+T|Under the principle of conspiracy, the act of one conspirator is the act of all.|True
+T|Unlawful aggression is unnecessary when claiming complete self-defense.|False
+T|Voluntary surrender is a mitigating circumstance.|True
+T|Treachery generally applies to crimes against persons.|True
+T|An accessory is liable for a light felony.|False
+T|A penal law that increases a penalty applies to acts committed before it took effect.|False
+T|Voluntary desistance before performing all acts of execution can prevent liability for an attempted felony.|True
+T|A voluntary confession of guilt in court before the prosecution presents its evidence is mitigating.|True
+T|Insanity is classified as a justifying circumstance.|False
+T|Special aggravating circumstances such as quasi-recidivism can be offset by ordinary mitigating circumstances.|False
+T|Mala in se offenses are wrong by their very nature.|True
+T|In mala prohibita offenses, good faith is generally always a complete defense.|False
+T|The death of an accused before final judgment extinguishes criminal liability.|True
+T|A court may punish an act that no law defines as a crime if the judge finds it immoral.|False
+T|A spouse who steals from the other spouse is generally criminally liable for theft with no exemption.|False
+T|Piracy may be punished even if committed outside the usual territorial limits stated in the law.|True
+T|Prescription of a crime generally begins on the day the crime is discovered by the offended party, the authorities or their agents.|True
+I|What Latin or Spanish term in the RPC refers to deceit or deliberate intent?|Dolo
+I|What term in the RPC refers to fault or negligence as a means of committing a felony?|Culpa
+I|What is the Spanish term for treachery?|Alevosia|alevosía
+I|What penalty keeps a convict from entering a specified place within a set radius?|Destierro
+I|What is the crime of unlawfully killing a person with a qualifying circumstance such as treachery, when it is not parricide or infanticide?|Murder
+I|What is the killing of one's own father, mother, child or spouse called under the RPC?|Parricide
+I|What act of the President, with the concurrence of Congress, usually forgives political offenses of a group?|Amnesty
+I|What is the Latin term for the body of the crime, meaning proof that a crime was committed?|Corpus delicti
+I|What Latin term refers to a person's guilty mind?|Mens rea

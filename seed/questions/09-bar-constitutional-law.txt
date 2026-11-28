@@ -1,0 +1,104 @@
+@title Bar Exam Review: Constitutional Law
+@subject Bar Exam
+@tags practice, for lawyers, constitution
+
+M|Which doctrine allows courts to strike down acts that conflict with the Constitution, based on the supremacy of the Constitution?|Judicial review|Parliamentary sovereignty|Executive privilege|Political patronage
+M|The expanded judicial power under Article VIII, Section 1 includes determining which of these?|Grave abuse of discretion amounting to lack or excess of jurisdiction by any branch or instrumentality of the Government|The wisdom of every law|Foreign policy preferences|The outcome of future elections
+M|Which is a requisite for the exercise of judicial review?|An actual case or controversy|A request for advice from Congress|A public opinion survey|A hypothetical question from a law student
+M|What is the term for the right of a party to bring a case because of a personal and substantial interest?|Locus standi|Res judicata|Lis pendens|Stare decisis
+M|What does the requirement that the constitutional question be the lis mota mean?|The case cannot be decided without resolving the constitutional question|The question was raised by a lawyer of long standing|The case was filed within a month|The question was decided before
+M|Which question is generally left to the discretion of the political branches?|A political question|A justiciable controversy|A question of jurisdiction over land|A question of due process violation
+M|What is the effect of the operative fact doctrine?|Acts done under a law before it was declared void may be recognized in fairness|A void law becomes valid|Courts cannot declare laws void|Only future cases can be filed
+M|Which doctrine holds that a case no longer presenting a live controversy may be dismissed?|Mootness|Ripeness of evidence|Double jeopardy|Prejudicial question
+M|When may courts still decide a moot case?|When it is capable of repetition yet evading review, among other recognized exceptions|Whenever a party insists|Never under any circumstance|Only when both parties are government agencies
+M|What principle bars the State from being sued without its consent?|State immunity from suit|Executive privilege|Sovereign equality of citizens|Parens patriae
+M|What is the doctrine of parens patriae?|The State's role as guardian of persons unable to protect themselves|The President's immunity|The power to expropriate|The rule on citizenship by blood
+M|Which doctrine makes generally accepted principles of international law part of the law of the land?|Incorporation clause|Transformation by ordinance|Doctrine of necessary implication|Archipelagic doctrine
+M|Which doctrine treats the waters around and between the islands as part of internal waters?|Archipelagic doctrine|Incorporation doctrine|Regalian doctrine|Doctrine of effective occupation
+M|Under which doctrine do all lands of the public domain belong to the State?|Regalian doctrine|Archipelagic doctrine|Parens patriae|Eminent domain doctrine
+M|Which principle generally prevents Congress from passing on its lawmaking power to another body?|Non-delegation of legislative power|Checks and balances in reverse|Presidential immunity|Judicial restraint
+M|What are the two usual tests for a valid delegation of legislative power?|Completeness test and sufficient standard test|Clear and present danger test and balancing test|Lemon test and strict scrutiny|Rational basis test and golden rule
+M|What is required of every bill regarding its subject?|It must embrace only one subject expressed in its title|It may cover unlimited unrelated subjects|It needs no title|It must be written only in Filipino
+M|How many readings on separate days must a bill generally pass in each House?|Three|One|Two|Five
+M|When may the separate-days reading requirement be dispensed with?|When the President certifies the bill's necessity to meet a public calamity or emergency|Whenever a committee chair prefers|During any election year|When the bill is short
+M|How many days does the President have to veto a bill after receiving it before it becomes law by inaction?|30 days|10 days|60 days|90 days
+M|In what kinds of bills may the President veto particular items?|Appropriation, revenue and tariff bills|All bills without limit|Only franchise bills|Only local bills
+M|What is the power of Congress to conduct inquiries to help it make laws called?|Inquiry in aid of legislation|Question hour only|Impeachment trial|Judicial review
+M|A verified impeachment complaint immediately becomes the Articles of Impeachment if it is filed by what share of all House Members?|At least one-third|At least one-half plus one|At least two-thirds|At least three-fourths
+M|What vote of all the members of the Senate is needed to convict in impeachment?|Two-thirds|One-third|A simple majority of those present|Three-fourths
+M|Which is a ground for impeachment under the Constitution?|Betrayal of public trust|Unpopularity|Poor public speaking|Membership in a minority party
+M|What is the most severe judgment in an impeachment case?|Removal from office and disqualification to hold any office|Imprisonment for life|A fine equal to salary|Loss of citizenship
+M|Which officials are removable by impeachment?|President, Vice President, Supreme Court Justices, Constitutional Commission members and the Ombudsman|All government employees|Only elected local officials|Only members of Congress
+M|What is the maximum initial period of martial law or suspension of the privilege of the writ of habeas corpus proclaimed by the President?|60 days|30 days|90 days|One year
+M|Within how many hours must the President report to Congress after proclaiming martial law?|48 hours|24 hours|72 hours|12 hours
+M|On what grounds may the President proclaim martial law?|Invasion or rebellion, when public safety requires it|Any labor strike|Economic recession|Election disputes
+M|Within how many days must the Supreme Court decide on the sufficiency of the factual basis of martial law?|30 days|10 days|60 days|90 days
+M|Which needs the concurrence of at least two-thirds of all the Senators to be valid and effective?|A treaty or international agreement entered into by the Government|An appointment of an Executive Secretary|A pardon granted after conviction|An order calling out the armed forces
+M|When may the President grant pardons?|After conviction by final judgment|Before a case is filed|During trial only|Only before sentencing
+M|In which cases may the President NOT grant pardon, reprieve or commutation?|Cases of impeachment|Cases of theft|Cases of estafa|Cases of homicide
+M|Which presidential power allows calling out the armed forces to prevent or suppress lawless violence?|Calling-out power|Veto power|Appointing power|Diplomatic power
+M|Which body acts on many presidential appointments that require confirmation?|Commission on Appointments|Judicial and Bar Council|Civil Service Commission|Commission on Audit
+M|Which body recommends nominees for judicial appointments?|Judicial and Bar Council|Commission on Appointments|Integrated Bar of the Philippines alone|Department of Justice alone
+M|The guarantee that no person shall be deprived of life, liberty or property without it is called what?|Due process of law|Executive clemency|Eminent domain|Judicial immunity
+M|Which are the two aspects of due process?|Substantive and procedural|Civil and military|Direct and indirect|Original and appellate
+M|What are the basic requirements of procedural due process in most proceedings?|Notice and an opportunity to be heard|A jury trial and an oral argument|Bail and parole|A public vote
+M|What does equal protection allow?|Reasonable classification that meets accepted requisites|Any arbitrary classification|No classification at all|Classification based on personal dislike
+M|Which is a requisite of valid classification?|It must rest on substantial distinctions|It must apply only to existing conditions forever|It need not be related to the law's purpose|It must favor one named person
+M|Who may issue a search warrant or warrant of arrest?|A judge, upon probable cause personally determined|A prosecutor alone|A police chief|A barangay captain
+M|What happens to evidence obtained in violation of the right against unreasonable searches?|It is inadmissible for any purpose in any proceeding|It is admissible if relevant|It is admissible with an apology|It is admissible only on appeal
+M|Which is a recognized instance of a valid warrantless search?|Search incident to a lawful arrest|Search on mere suspicion of any house|Search because an officer is curious|Search ordered by a private person
+M|Which test is associated with restricting speech only when it poses a serious and imminent evil the State may prevent?|Clear and present danger test|Completeness test|Rational basis test|Control test
+M|What is generally presumed about prior restraint on expression?|It is presumed unconstitutional|It is presumed valid|It needs no justification|It applies only to newspapers
+M|What are the two religion clauses in the Bill of Rights?|Non-establishment and free exercise|Tithing and worship|Separation and taxation|Tolerance and censorship
+M|What right is invoked against being tried again for the same offense after a valid acquittal?|Right against double jeopardy|Right to bail|Right to speedy disposition|Right against ex post facto law
+M|When is bail NOT a matter of right before conviction?|When charged with an offense punishable by reclusion perpetua and the evidence of guilt is strong|Whenever the accused is poor|In any theft case|When the complainant objects
+M|Which law is a bill of attainder?|A law that inflicts punishment without a judicial trial|A law that grants a tax exemption|A law that creates a holiday|A law that reorganizes an office
+M|Which rights belong to a person under custodial investigation?|The right to remain silent and to have competent and independent counsel, preferably of their own choice|The right to vote and to run for office|The right to choose the investigator|The right to refuse arrest
+M|How may rights under custodial investigation be waived?|Only in writing and in the presence of counsel|By silence|Verbally to any officer|By signing a blank paper
+M|When may the right to travel be impaired?|In the interest of national security, public safety or public health, as may be provided by law|Never, under any circumstance|Whenever any public officer wishes|Only when the traveler agrees
+M|What does the non-impairment clause protect?|Obligations of contracts|Salaries of private employees only|Political promises|Tax rates
+M|What are the two requirements for valid taking under eminent domain?|Public use and just compensation|Public bidding and a plebiscite|Notice to Congress and a fine|Consent of the owner and a donation
+M|Which writ protects the right to privacy in relation to data about a person?|Writ of habeas data|Writ of amparo|Writ of kalikasan|Writ of mandamus
+M|Which writ addresses extralegal killings and enforced disappearances or threats of them?|Writ of amparo|Writ of habeas data|Writ of certiorari|Writ of execution
+M|Which writ addresses environmental damage of a magnitude affecting two or more cities or provinces?|Writ of kalikasan|Writ of amparo|Writ of habeas corpus|Writ of quo warranto
+M|Which principle does Philippine citizenship at birth mainly follow?|Jus sanguinis|Jus soli|Jus gentium|Lex loci
+M|Who is a natural-born citizen under the Constitution?|A citizen from birth without having to perform any act to acquire or perfect citizenship|Anyone naturalized before age 30|Any permanent resident|A foreigner married to a citizen
+M|Which law allows natural-born Filipinos who lost citizenship through naturalization abroad to retain or reacquire it?|RA 9225|RA 9165|RA 7160|RA 6713
+M|When is an amendment to the Constitution valid?|When ratified by a majority of the votes cast in a plebiscite|When the President alone approves it|When the Supreme Court signs it|When local governments approve it by resolution
+M|Which is a way to propose amendments to the Constitution?|Congress acting as a constituent assembly by a vote of three-fourths of all its members|A presidential decree in peacetime|A Supreme Court resolution|A cabinet memorandum
+M|What percentage of all registered voters must sign a petition for a people's initiative to amend the Constitution?|At least 12 percent|At least 5 percent|At least 25 percent|At least 50 percent
+M|In a people's initiative, what percentage of registered voters in every legislative district must also be represented?|At least 3 percent|At least 1 percent|At least 10 percent|At least 12 percent
+M|Which body is the sole judge of contests on the election, returns and qualifications of Senators?|Senate Electoral Tribunal|Commission on Elections|Sandiganbayan|Court of Appeals
+M|Which sitting official is generally immune from suit during their tenure under established doctrine?|The President|Every city councilor|Every police officer|Every department clerk
+M|What is the doctrine that the acts of department secretaries are presumed acts of the President unless disapproved?|Qualified political agency|Command responsibility|Faithful execution waiver|Presidential immunity
+M|What limit applies to local autonomy regarding presidential power over local governments?|The President exercises general supervision, not control|The President exercises full control|The President has no relation to them|Congress appoints local mayors
+T|The Supreme Court may give advisory opinions on bills still being debated.|False
+T|A statute is presumed constitutional.|True
+T|The State may be sued if it gives its consent.|True
+T|Freedom to believe is absolute, while freedom to act on belief may be regulated.|True
+T|Warrantless arrest is never allowed in any situation.|False
+T|The privilege of the writ of habeas corpus and the writ itself are exactly the same thing.|False
+T|A state of martial law suspends the operation of the Constitution.|False
+T|No religious test shall be required for the exercise of civil or political rights.|True
+T|Private property may be taken for public use without compensation if the owner is wealthy.|False
+T|The right to information on matters of public concern is recognized subject to limitations provided by law.|True
+T|An ex post facto law may be validly passed if it is popular.|False
+T|The rights of the accused include the right to be informed of the nature and cause of the accusation.|True
+T|Excessive fines shall not be imposed.|True
+T|Free access to courts shall not be denied to any person because of poverty.|True
+T|A person's custodial confession taken without counsel is generally admissible if it is true.|False
+T|No impeachment proceedings may be initiated against the same official more than once within one year.|True
+T|Congress may by law increase the appellate jurisdiction of the Supreme Court without its advice and concurrence.|False
+T|The Commission on Human Rights is created by the Constitution.|True
+T|The President may appoint members of Congress to the Cabinet while they keep their seats.|False
+T|Local government units enjoy local autonomy.|True
+I|What Latin term means legal standing to sue?|Locus standi
+I|What Latin term refers to citizenship by blood?|Jus sanguinis
+I|What Latin term refers to citizenship by place of birth?|Jus soli
+I|What doctrine means courts should follow settled precedents?|Stare decisis
+I|What writ is used to question unlawful restraint of a person's liberty?|Habeas corpus|writ of habeas corpus
+I|What is the power of the State to take private property for public use upon just compensation?|Eminent domain|expropriation
+I|What article of the 1987 Constitution contains the Bill of Rights? Answer with the Roman numeral.|III|Article III|3
+I|What is the formal accusation process by which the House charges a high official for removal?|Impeachment
+I|What term describes a law that punishes an act that was not a crime when it was done?|Ex post facto law|ex post facto
+I|What Latin term refers to the very cause of the controversy?|Lis mota

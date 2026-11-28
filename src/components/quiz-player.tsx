@@ -3,6 +3,8 @@
 import type { Quiz, Question, UserAnswers } from '@/lib/types';
 import { useState, useMemo, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { correctAnswerText, isCorrectAnswer, missedQuestions, practiceKey } from '@/lib/scoring';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
@@ -25,9 +27,32 @@ import { Input } from "@/components/ui/input"
 type QuizPlayerProps = {
   quiz: Quiz;
   questions: Question[];
+  /** Retry only missed questions. Nothing is added to the leaderboard. */
+  practice?: boolean;
 };
 
-export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
+type SavedProgress = {
+  // The quiz as it was when this attempt began, so an edited quiz starts over.
+  signature: string;
+  questions: Question[];
+  index: number;
+  answers: UserAnswers;
+  revealed: number[];
+};
+
+const progressKey = (quizId: string) => `quiz_progress_${quizId}`;
+
+const shuffle = <T,>(items: T[]): T[] => [...items].sort(() => Math.random() - 0.5);
+
+function readJson<T>(key: string): T | undefined {
+  try {
+    return JSON.parse(localStorage.getItem(key) ?? 'null') ?? undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProps) {
   const router = useRouter();
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
@@ -38,17 +63,63 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const [username, setUsername] = useState('');
   const [isUsernamePromptOpen, setIsUsernamePromptOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+  const [practiceScore, setPracticeScore] = useState<number | null>(null);
 
   useEffect(() => {
+    if (practice) {
+      // Only keep saved questions that are still part of the quiz.
+      const current = new Set(questions.map(q => JSON.stringify(q)));
+      const saved = (readJson<Question[]>(practiceKey(quiz.id)) ?? [])
+        .filter(q => current.has(JSON.stringify(q)));
+      if (saved.length === 0) {
+        router.replace(`/quiz/${quiz.id}`);
+        return;
+      }
+      setShuffledQuestions(shuffle(saved));
+      setIsLoading(false);
+      return;
+    }
+
     const storedUsername = localStorage.getItem(`quiz_username_${quiz.id}`);
     if (storedUsername) {
       setUsername(storedUsername);
     } else {
       setIsUsernamePromptOpen(true);
     }
-    setShuffledQuestions([...questions].sort(() => Math.random() - 0.5));
+
+    const progress = readJson<SavedProgress>(progressKey(quiz.id));
+    if (storedUsername && progress && progress.signature === JSON.stringify(questions)) {
+      setShuffledQuestions(progress.questions);
+      setCurrentQuestionIndex(progress.index);
+      setUserAnswers(progress.answers);
+      setRevealedAnswers(new Set(progress.revealed));
+    } else {
+      setShuffledQuestions(shuffle(questions));
+    }
     setIsLoading(false);
-  }, [quiz.id, questions]);
+  }, [quiz.id, questions, practice, router]);
+
+  // Remember the attempt so refreshing the page does not lose it.
+  useEffect(() => {
+    if (practice || shuffledQuestions.length === 0) return;
+    const progress: SavedProgress = {
+      signature: JSON.stringify(questions),
+      questions: shuffledQuestions,
+      index: currentQuestionIndex,
+      answers: userAnswers,
+      revealed: [...revealedAnswers],
+    };
+    localStorage.setItem(progressKey(quiz.id), JSON.stringify(progress));
+  }, [practice, quiz.id, questions, shuffledQuestions, currentQuestionIndex, userAnswers, revealedAnswers]);
+
+  const restartPractice = (nextQuestions: Question[]) => {
+    localStorage.setItem(practiceKey(quiz.id), JSON.stringify(nextQuestions));
+    setShuffledQuestions(shuffle(nextQuestions));
+    setCurrentQuestionIndex(0);
+    setUserAnswers({});
+    setRevealedAnswers(new Set());
+    setPracticeScore(null);
+  };
 
 
   const currentQuestion = useMemo(() => shuffledQuestions[currentQuestionIndex], [currentQuestionIndex, shuffledQuestions]);
@@ -68,15 +139,18 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
   const progress = useMemo(() => ((currentQuestionIndex) / shuffledQuestions.length) * 100, [currentQuestionIndex, shuffledQuestions.length]);
   const selectedAnswer = userAnswers[currentQuestionIndex];
   const isAnswerRevealed = revealedAnswers.has(currentQuestionIndex);
+  const hasAnswer = typeof selectedAnswer === 'string' ? selectedAnswer.trim() !== '' : selectedAnswer !== undefined;
 
   const handleAnswerChange = (value: string) => {
     if (isAnswerRevealed) return;
 
-    let answer: number | boolean;
+    let answer: UserAnswers[number];
     if (currentQuestion.type === 'multiple-choice') {
       answer = parseInt(value, 10);
-    } else {
+    } else if (currentQuestion.type === 'true-false') {
       answer = value === 'true';
+    } else {
+      answer = value;
     }
 
     setUserAnswers(prev => ({
@@ -87,12 +161,15 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
 
   const goToNext = () => {
     if (!isAnswerRevealed) {
-      if (selectedAnswer === undefined) return;
+      if (!hasAnswer) return;
       setRevealedAnswers(prev => new Set(prev).add(currentQuestionIndex));
     } else {
       if (currentQuestionIndex < shuffledQuestions.length - 1) {
         setCurrentQuestionIndex(prev => prev + 1);
+      } else if (practice) {
+        setPracticeScore(shuffledQuestions.length - missedQuestions(shuffledQuestions, userAnswers).length);
       } else {
+        localStorage.removeItem(progressKey(quiz.id));
         localStorage.setItem(`quiz_answers_${quiz.id}`, JSON.stringify(userAnswers));
         localStorage.setItem(`quiz_questions_${quiz.id}`, JSON.stringify(shuffledQuestions));
         router.push(`/quiz/${quiz.id}/results`);
@@ -128,6 +205,31 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
                 <Skeleton className="h-10 w-full" />
             </CardContent>
         </Card>
+    );
+  }
+
+  if (practiceScore !== null) {
+    const missed = missedQuestions(shuffledQuestions, userAnswers);
+    return (
+      <Card className="w-full max-w-2xl text-center">
+        <CardHeader>
+          <CardTitle className="font-headline">Practice Complete</CardTitle>
+          <CardDescription>
+            You got {practiceScore} out of {shuffledQuestions.length} right. Practice scores are not added to the leaderboard.
+          </CardDescription>
+        </CardHeader>
+        <CardFooter className="flex flex-wrap justify-center gap-2">
+          {missed.length > 0 && (
+            <Button onClick={() => restartPractice(missed)}>Retry Missed ({missed.length})</Button>
+          )}
+          <Button variant="secondary" asChild>
+            <Link href={`/quiz/${quiz.id}`}>Take Full Quiz</Link>
+          </Button>
+          <Button variant="outline" asChild>
+            <Link href="/quizzes">All Quizzes</Link>
+          </Button>
+        </CardFooter>
+      </Card>
     );
   }
 
@@ -167,13 +269,13 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
           <div className="flex justify-between items-start mb-2">
               <div>
                   <CardTitle className="mb-1 font-headline">{quiz.title}</CardTitle>
-                  <CardDescription>Question {currentQuestionIndex + 1} of {shuffledQuestions.length}</CardDescription>
+                  <CardDescription>{practice && 'Practice: '}Question {currentQuestionIndex + 1} of {shuffledQuestions.length}</CardDescription>
               </div>
           </div>
           <Progress value={progress} className="w-full" />
         </CardHeader>
         <CardContent className="min-h-[250px]">
-          <h2 className="text-lg font-semibold mb-4">{currentQuestion.question}</h2>
+          <h2 className="text-lg font-semibold mb-4 break-words">{currentQuestion.question}</h2>
           {currentQuestion.type === 'multiple-choice' && (
             <RadioGroup onValueChange={handleAnswerChange} value={selectedAnswer !== undefined ? String(selectedAnswer) : ''} className="space-y-2" disabled={isAnswerRevealed}>
               {shuffledOptions.map((option) => {
@@ -236,13 +338,42 @@ export function QuizPlayer({ quiz, questions }: QuizPlayerProps) {
                 </RadioGroup>
               );
           })()}
+          {currentQuestion.type === 'identification' && (
+            <div className="space-y-3">
+              <Input
+                // A new key per question moves the cursor into the box each time.
+                key={currentQuestionIndex}
+                autoFocus
+                aria-label="Your answer"
+                placeholder="Type your answer"
+                autoComplete="off"
+                value={typeof selectedAnswer === 'string' ? selectedAnswer : ''}
+                onChange={(e) => handleAnswerChange(e.target.value)}
+                onKeyDown={(e) => {
+                  // Enter checks the answer. Moving on still takes a click, so the result is not skipped.
+                  if (e.key === 'Enter' && !e.nativeEvent.isComposing && !isAnswerRevealed) goToNext();
+                }}
+                readOnly={isAnswerRevealed}
+              />
+              {isAnswerRevealed && (isCorrectAnswer(currentQuestion, selectedAnswer) ? (
+                <p role="status" className="flex items-center gap-2 font-medium text-green-700 dark:text-green-500">
+                  <CheckCircle2 className="h-5 w-5 shrink-0" /> Correct!
+                </p>
+              ) : (
+                <p role="status" className="flex items-start gap-2 font-medium text-red-700 dark:text-red-500">
+                  <XCircle className="h-5 w-5 shrink-0" />
+                  <span className="break-words">Not quite. Correct answer: {correctAnswerText(currentQuestion)}</span>
+                </p>
+              ))}
+            </div>
+          )}
         </CardContent>
         <CardFooter className="flex justify-between">
           <Button variant="outline" onClick={goToPrevious} disabled={currentQuestionIndex === 0}>
               <ArrowLeft className="mr-2 h-4 w-4" />
               Previous
           </Button>
-          <Button onClick={goToNext} disabled={selectedAnswer === undefined}>
+          <Button onClick={goToNext} disabled={!hasAnswer}>
             {isAnswerRevealed 
               ? (currentQuestionIndex === shuffledQuestions.length - 1 ? 'Finish' : 'Next')
               : 'Check Answer'

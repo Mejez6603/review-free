@@ -1,0 +1,104 @@
+@title Psychometrician Exam: General Psychology
+@subject Psychology
+@tags practice, psychology, board review
+
+M|What is psychology most commonly defined as?|The scientific study of behavior and mental processes|The study of society only|The treatment of physical disease|The study of ancient beliefs
+M|Who established the first formal psychology laboratory in Leipzig in 1879?|Wilhelm Wundt|William James|Sigmund Freud|John B. Watson
+M|Which school of thought focused on breaking consciousness into basic elements?|Structuralism|Functionalism|Behaviorism|Gestalt psychology
+M|Which school asked what mental processes are for?|Functionalism|Structuralism|Psychoanalysis|Gestalt psychology
+M|Who is closely associated with functionalism?|William James|Edward Titchener|Max Wertheimer|Carl Rogers
+M|Who argued that psychology should study only observable behavior?|John B. Watson|Carl Jung|Abraham Maslow|Wilhelm Wundt
+M|Which approach holds that the whole is different from the sum of its parts?|Gestalt psychology|Structuralism|Behaviorism|Biological psychology
+M|Which perspective stresses unconscious conflicts?|Psychodynamic|Behavioral|Cognitive|Humanistic
+M|Which perspective stresses free will and personal growth?|Humanistic|Behavioral|Biological|Psychodynamic
+M|Which research method can best show cause and effect?|Experiment|Correlational study|Case study|Naturalistic observation
+M|In an experiment, what is the variable that the researcher manipulates?|Independent variable|Dependent variable|Confounding variable|Control variable
+M|In an experiment, what is the variable that is measured as the outcome?|Dependent variable|Independent variable|Random variable|Constant
+M|What is random assignment mainly used for?|Making groups comparable before treatment|Selecting a topic|Increasing the number of variables|Removing the need for measurement
+M|What does a correlation of -0.90 indicate?|A strong negative relationship|A weak negative relationship|No relationship|Proof that one variable causes the other
+M|What is the middle score in an ordered distribution?|Median|Mean|Mode|Range
+M|Which measure is the most frequently occurring score?|Mode|Mean|Median|Standard deviation
+M|Which part of a neuron mainly receives messages from other neurons?|Dendrites|Axon terminals|Myelin sheath|Node of Ranvier
+M|Which neurotransmitter is closely linked to reward and movement?|Dopamine|Histamine|Glycine|Insulin
+M|Which brain structure is strongly involved in fear processing?|Amygdala|Cerebellum|Medulla|Corpus callosum
+M|Which structure is critical for forming new explicit memories?|Hippocampus|Pons|Medulla|Occipital lobe
+M|What connects the two cerebral hemispheres?|Corpus callosum|Brainstem|Thalamus|Cerebellum
+M|Which division of the autonomic nervous system prepares the body for fight or flight?|Sympathetic|Parasympathetic|Somatic|Central
+M|What is the conversion of physical energy into neural signals called?|Transduction|Perception|Accommodation|Habituation
+M|What is the minimum stimulation needed to detect a stimulus 50 percent of the time?|Absolute threshold|Difference threshold|Subliminal limit|Response criterion
+M|Which law relates the just noticeable difference to the size of the original stimulus?|Weber's law|Yerkes-Dodson law|Law of effect|Hick's law
+M|Which photoreceptors are mainly responsible for color vision?|Cones|Rods|Ganglion cells|Bipolar cells
+M|Which stage of sleep is most associated with vivid dreaming?|REM sleep|NREM stage 1|NREM stage 2|NREM stage 3
+M|What is the biological clock that follows a roughly 24-hour cycle called?|Circadian rhythm|Ultradian cycle|Infradian cycle|Refractory period
+M|In Pavlov's experiments, what was the unconditioned stimulus?|Food|The sound before conditioning|Salivation to the sound|The experimenter's notes
+M|In classical conditioning, what is a previously neutral stimulus that comes to trigger a response?|Conditioned stimulus|Unconditioned stimulus|Unconditioned response|Reinforcer
+M|What is the weakening of a conditioned response when the conditioned stimulus is repeatedly presented alone?|Extinction|Generalization|Acquisition|Discrimination
+M|Who is most associated with operant conditioning?|B. F. Skinner|Ivan Pavlov|Albert Bandura|Jean Piaget
+M|What does negative reinforcement do?|Increases a behavior by removing something unpleasant|Decreases a behavior by adding something unpleasant|Decreases a behavior by removing something pleasant|Has no effect on behavior
+M|Taking away a teenager's phone to reduce a behavior is an example of what?|Negative punishment|Positive punishment|Negative reinforcement|Positive reinforcement
+M|Which reinforcement schedule rewards after an unpredictable number of responses?|Variable ratio|Fixed ratio|Fixed interval|Variable interval
+M|Who is known for the Bobo doll studies of observational learning?|Albert Bandura|Harry Harlow|Edward Thorndike|Stanley Milgram
+M|Who proposed the law of effect?|Edward Thorndike|Ivan Pavlov|Noam Chomsky|Kurt Lewin
+M|What are the three basic processes of memory?|Encoding, storage and retrieval|Sensation, emotion and motivation|Attention, sleep and dreaming|Input, reflex and output
+M|About how many items did George Miller suggest short-term memory can hold?|Seven, plus or minus two|Two, plus or minus one|Twenty, plus or minus five|Fifty, plus or minus ten
+M|Grouping digits into meaningful units to remember more is called what?|Chunking|Priming|Rehearsal loop|Interference
+M|Memory for how to ride a bicycle is an example of what?|Procedural memory|Episodic memory|Semantic memory|Sensory memory
+M|Memory for personal experiences tied to time and place is what?|Episodic memory|Procedural memory|Semantic memory|Iconic memory
+M|When old information disrupts recall of new information, what is it called?|Proactive interference|Retroactive interference|Anterograde amnesia|Repression
+M|Who is known for the forgetting curve?|Hermann Ebbinghaus|Elizabeth Loftus|Alfred Binet|Karen Horney
+M|Better recall of the first and last items in a list is called what?|Serial position effect|Spacing effect|Halo effect|Mere exposure effect
+M|What is a mental shortcut used to make judgments quickly?|Heuristic|Algorithm|Schema failure|Syllogism
+M|The tendency to search for information that supports existing beliefs is what?|Confirmation bias|Hindsight bias|Anchoring bias|Self-serving bias
+M|Who developed one of the first practical intelligence tests with Theodore Simon?|Alfred Binet|Lewis Terman|David Wechsler|Francis Galton
+M|Who proposed the theory of multiple intelligences?|Howard Gardner|Charles Spearman|Robert Yerkes|Raymond Cattell
+M|Who proposed a general intelligence factor known as g?|Charles Spearman|Howard Gardner|Louis Thurstone|Robert Sternberg
+M|Which term means a test gives consistent results?|Reliability|Validity|Standardization|Norming
+M|Which term means a test measures what it claims to measure?|Validity|Reliability|Objectivity|Difficulty
+M|In Maslow's hierarchy, which needs are at the base?|Physiological needs|Esteem needs|Safety needs|Self-actualization needs
+M|Which theory says emotion follows our awareness of bodily responses?|James-Lange theory|Cannon-Bard theory|Schachter-Singer theory|Opponent-process theory
+M|Which theory says physiological arousal plus a cognitive label produces emotion?|Two-factor theory|James-Lange theory|Cannon-Bard theory|Drive reduction theory
+M|What does the Yerkes-Dodson law relate?|Arousal and performance|Age and memory|Stimulus and sensation|Reward and punishment
+M|In Piaget's theory, in which stage does object permanence develop?|Sensorimotor|Preoperational|Concrete operational|Formal operational
+M|In which Piagetian stage does abstract reasoning typically emerge?|Formal operational|Sensorimotor|Preoperational|Concrete operational
+M|What is Erikson's first psychosocial conflict?|Trust versus mistrust|Identity versus role confusion|Initiative versus guilt|Industry versus inferiority
+M|Which Erikson conflict is central in adolescence?|Identity versus role confusion|Intimacy versus isolation|Integrity versus despair|Autonomy versus shame and doubt
+M|Who studied attachment using the Strange Situation procedure?|Mary Ainsworth|Anna Freud|Mary Whiton Calkins|Melanie Klein
+M|In Freud's model, which part of personality operates on the pleasure principle?|Id|Ego|Superego|Conscience
+M|Which part of personality operates on the reality principle in Freud's model?|Ego|Id|Superego|Libido
+M|Which is one of the Big Five personality traits?|Conscientiousness|Intelligence|Optimism bias|Repression
+M|Which defense mechanism places one's own unacceptable feelings onto others?|Projection|Sublimation|Denial|Regression
+M|Who developed client-centered therapy?|Carl Rogers|Aaron Beck|Joseph Wolpe|Albert Ellis
+M|Who is the pioneer of cognitive therapy for depression?|Aaron Beck|Carl Jung|Fritz Perls|Viktor Frankl
+M|Which experiment is Stanley Milgram known for?|Obedience to authority|Conformity to line lengths|A simulated prison|Learned helplessness in dogs
+M|Who studied conformity using line length judgments?|Solomon Asch|Philip Zimbardo|Leon Festinger|Martin Seligman
+M|What is the tendency to overemphasize personality and underestimate the situation when judging others?|Fundamental attribution error|Cognitive dissonance|Social loafing|Groupthink
+T|Correlation alone does not prove causation.|True
+T|Rods are mainly responsible for seeing color.|False
+T|Negative reinforcement is the same thing as punishment.|False
+T|Classical conditioning involves learning associations between stimuli.|True
+T|The parasympathetic nervous system generally helps the body rest and digest.|True
+T|A reliable test is automatically valid.|False
+T|The mean is sensitive to extreme scores.|True
+T|Memory works like an exact video recording that never changes.|False
+T|People use only ten percent of their brains.|False
+T|Phineas Gage's injury contributed to knowledge about the frontal lobes.|True
+T|Informed consent is part of ethical research with human participants.|True
+T|Participants should be debriefed when a study has used deception.|True
+T|The bystander effect means help becomes more likely as more onlookers are present.|False
+T|Leon Festinger proposed the theory of cognitive dissonance.|True
+T|Short-term memory has unlimited capacity.|False
+T|The placebo effect can change how people report their symptoms.|True
+T|Social loafing means people tend to work harder in groups than alone.|False
+T|A control group provides a basis for comparison in an experiment.|True
+T|Heritability estimates tell exactly how much of one person's trait is caused by genes.|False
+T|Habituation is a decreased response to a repeated stimulus.|True
+I|Who is the founder of psychoanalysis?|Sigmund Freud|Freud
+I|What Russian physiologist is known for classical conditioning experiments with dogs?|Ivan Pavlov|Pavlov
+I|Who proposed the hierarchy of needs?|Abraham Maslow|Maslow
+I|What Swiss psychologist proposed four stages of cognitive development?|Jean Piaget|Piaget
+I|What is the basic cell of the nervous system?|Neuron|nerve cell
+I|What is the tiny gap between neurons across which neurotransmitters travel?|Synaptic gap|synaptic cleft|synapse
+I|What is the arithmetic average of a set of scores called?|Mean|arithmetic mean
+I|What is the term for a harmless inactive treatment given to a comparison group?|Placebo
+I|What term refers to thinking about one's own thinking?|Metacognition
+I|What sleep disorder involves persistent difficulty falling or staying asleep?|Insomnia

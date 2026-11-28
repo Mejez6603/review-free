@@ -1,0 +1,104 @@
+@title Nursing Licensure Exam: Fundamentals of Nursing
+@subject Nursing Licensure Exam
+@tags practice, nursing, board review
+
+M|What are the five common steps of the nursing process in order?|Assessment, diagnosis, planning, implementation, evaluation|Planning, assessment, diagnosis, evaluation, implementation|Diagnosis, assessment, planning, evaluation, implementation|Assessment, planning, evaluation, diagnosis, implementation
+M|In which step of the nursing process are patient data collected?|Assessment|Planning|Implementation|Evaluation
+M|In which step does the nurse judge whether the goals were met?|Evaluation|Assessment|Diagnosis|Planning
+M|Which is an example of subjective data?|The patient says, "I feel dizzy."|Blood pressure of 130/80 mmHg|A temperature of 38.2 degrees Celsius|A visible skin rash
+M|Which is an example of objective data?|A measured pulse rate of 96 beats per minute|The patient reports nausea|The patient says the pain is sharp|The patient feels anxious
+M|Who is considered the founder of modern nursing?|Florence Nightingale|Clara Barton|Virginia Henderson|Dorothea Orem
+M|Which theorist is known for the Self-Care Deficit Theory?|Dorothea Orem|Jean Watson|Sister Callista Roy|Hildegard Peplau
+M|Which theorist is known for the Theory of Human Caring?|Jean Watson|Florence Nightingale|Madeleine Leininger|Betty Neuman
+M|Which theorist is associated with Transcultural Nursing?|Madeleine Leininger|Dorothea Orem|Imogene King|Martha Rogers
+M|Which theorist developed the Adaptation Model?|Sister Callista Roy|Faye Abdellah|Lydia Hall|Ida Orlando
+M|Which theorist emphasized the nurse-patient interpersonal relationship?|Hildegard Peplau|Myra Levine|Martha Rogers|Dorothy Johnson
+M|Which law is the Philippine Nursing Act of 2002?|RA 9173|RA 7164|RA 7305|RA 8981
+M|What is the most effective single measure to prevent the spread of infection?|Hand hygiene|Wearing a mask at all times|Using antibiotics for everyone|Keeping windows closed
+M|When washing with soap and water, the CDC advises scrubbing the hands for at least how long?|20 seconds|2 seconds|5 seconds|10 minutes
+M|When must soap and water be used instead of alcohol hand rub?|When hands are visibly soiled|Before touching a clean chart|After reading a monitor|When the nurse is in a hurry
+M|Which precaution applies to every patient regardless of diagnosis?|Standard precautions|Airborne precautions|Protective isolation|Droplet precautions
+M|Which type of precaution is used for pulmonary tuberculosis?|Airborne precautions|Contact precautions only|Droplet precautions only|No special precautions
+M|Which respirator is typically needed by staff caring for a patient with active pulmonary tuberculosis?|N95 respirator|Cloth mask|Face shield alone|Surgical cap
+M|Which is a typical order for removing personal protective equipment?|Gloves, goggles, gown, then mask|Mask, gown, goggles, then gloves|Gown, mask, gloves, then goggles|Goggles, mask, gloves, then gown
+M|Which describes surgical asepsis?|Keeping an area free of all microorganisms, including spores|Reducing the number of organisms only|Cleaning with water alone|Wearing a uniform
+M|Which breaks a sterile field?|Turning your back to it|Keeping items above waist level|Using sterile forceps|Opening the outer wrapper away from you first
+M|How wide is the border around a sterile field that is considered unsterile?|1 inch or 2.5 cm|6 inches|There is no border|1 millimeter
+M|How should a used needle be disposed of?|Place it directly into a puncture-resistant sharps container without recapping|Recap it with two hands|Bend it before throwing it in the trash|Leave it on the tray
+M|What is the commonly cited normal adult resting pulse rate?|60 to 100 beats per minute|30 to 50 beats per minute|100 to 140 beats per minute|120 to 160 beats per minute
+M|What is the commonly cited normal adult resting respiratory rate?|12 to 20 breaths per minute|4 to 8 breaths per minute|24 to 36 breaths per minute|40 to 60 breaths per minute
+M|Which pulse site is most often checked in an adult during routine vital signs?|Radial|Femoral|Popliteal|Posterior tibial
+M|Which pulse site is auscultated with a stethoscope over the heart?|Apical|Radial|Brachial|Carotid
+M|Which pulse is usually checked in an unresponsive adult?|Carotid|Radial|Dorsalis pedis|Temporal
+M|Which artery is commonly used when measuring blood pressure in the arm?|Brachial artery|Radial vein|Femoral artery|Carotid artery
+M|What happens to a blood pressure reading if the cuff is too narrow?|It is falsely high|It is falsely low|It is unaffected|It reads zero
+M|What is the term for a breathing rate faster than normal?|Tachypnea|Bradypnea|Apnea|Orthopnea
+M|What is the term for difficulty breathing unless sitting upright?|Orthopnea|Eupnea|Tachycardia|Hypoxia
+M|What is the term for a heart rate below 60 beats per minute in an adult?|Bradycardia|Tachycardia|Hypotension|Arrhythmia of the lungs
+M|What is the term for a high body temperature caused by a raised set point?|Fever|Hypothermia|Cyanosis|Diaphoresis
+M|Which position has the patient sitting up at about 45 to 60 degrees?|Fowler position|Supine position|Prone position|Trendelenburg position
+M|Which position has the patient lying flat on the back?|Supine|Prone|Sims|Lithotomy
+M|Which position has the patient lying on the abdomen?|Prone|Supine|Fowler|Orthopneic
+M|Which position is often used for giving an enema?|Left Sims position|Right prone position|High Fowler position|Standing position
+M|How often is an immobile patient commonly repositioned to help prevent pressure injury?|At least every 2 hours|Once a day|Every 12 hours|Only when requested
+M|Which area is a common site for pressure injury in a supine patient?|Sacrum|Palm|Forearm muscle|Abdomen
+M|How is a pressure injury with intact skin and non-blanchable redness classified?|Stage 1|Stage 2|Stage 3|Stage 4
+M|What is the best way to identify a patient before giving medication?|Use at least two identifiers, such as name and birth date|Use the room number only|Ask a visitor|Rely on memory
+M|Which is one of the traditional rights of medication administration?|Right dose|Right to guess|Right visitor|Right ward color
+M|How many times is a medication label commonly checked before administration?|Three times|Once|Only after giving it|Not at all
+M|What does the abbreviation PRN mean?|As needed|Before meals|Twice a day|At bedtime
+M|What does the abbreviation NPO mean?|Nothing by mouth|New patient order|No pain observed|Normal pulse only
+M|What does the abbreviation BID mean?|Twice a day|Once a day|Three times a day|Four times a day
+M|What does the abbreviation STAT mean?|Immediately|Every night|After meals|When convenient
+M|Which injection route is given at a 90 degree angle into muscle?|Intramuscular|Intradermal|Sublingual|Topical
+M|Which route is commonly used for tuberculin skin testing?|Intradermal|Intramuscular|Intravenous|Subcutaneous
+M|Where is a sublingual medication placed?|Under the tongue|Inside the cheek|On the skin|In the nose
+M|Which intramuscular site is often recommended for adults because it is away from major nerves and vessels?|Ventrogluteal|Dorsogluteal|Abdomen|Inner wrist
+M|A nurse makes a medication error. What is the first priority?|Assess the patient|Hide the error|Wait until the shift ends|Rewrite the order
+M|Which is the best response to a patient who refuses a medication?|Explore the reason, explain the purpose, then document and report the refusal|Force the patient to take it|Hide it in food without consent|Chart it as given
+M|What does the A in the ABC priority approach stand for?|Airway|Activity|Assessment of diet|Anxiety
+M|In Maslow's hierarchy, which need should usually be met first?|Oxygenation|Self-esteem|Belonging|Self-actualization
+M|Which is a correct body mechanics practice when lifting?|Bend at the knees and keep the load close to the body|Bend at the waist with straight legs|Twist the trunk while lifting|Hold the load far from the body
+M|Which action helps prevent falls?|Keeping the bed low with wheels locked|Leaving the bed at its highest level|Removing the call bell|Keeping the floor wet
+M|In the RACE hospital fire response, what does the letter R stand for?|Rescue|Run|Report|Remain
+M|Which letter sequence describes how to use a fire extinguisher?|PASS: pull, aim, squeeze, sweep|SAPS: sweep, aim, pull, squeeze|PUSH: pull, use, spray, hide|AIM: activate, inspect, move
+M|Which ethical principle means doing no harm?|Nonmaleficence|Autonomy|Justice|Fidelity
+M|Which ethical principle respects a patient's right to decide?|Autonomy|Beneficence|Veracity|Justice
+M|Which ethical principle refers to telling the truth?|Veracity|Fidelity|Justice|Beneficence
+M|Which ethical principle means keeping promises?|Fidelity|Veracity|Autonomy|Nonmaleficence
+M|Who is primarily responsible for explaining a surgical procedure to obtain informed consent?|The physician performing the procedure|The nursing aide|The patient's visitor|The ward clerk
+M|What is the correct way to correct an error in a handwritten patient record?|Draw a single line through it, then initial and date as policy requires|Use correction fluid|Scratch it out completely|Remove the page
+M|What does the SBAR communication tool stand for?|Situation, Background, Assessment, Recommendation|Safety, Breathing, Airway, Rescue|Symptoms, Blood, Activity, Rest|Status, Bed, Action, Report
+M|Which is the most reliable indicator of pain in a patient who can communicate?|The patient's own report|The nurse's guess|The visitor's opinion|The patient's age
+M|Which intake and output item counts as fluid output?|Urine|IV infusion|Oral water|Tube feeding
+M|One fluid ounce is commonly charted as about how many milliliters?|30 mL|5 mL|100 mL|250 mL
+T|Gloves can replace hand hygiene.|False
+T|Vital signs should be interpreted with the patient's baseline in mind.|True
+T|A patient's health information should be kept confidential.|True
+T|Used needles should be recapped using both hands.|False
+T|Informed consent should be given voluntarily.|True
+T|A competent adult may withdraw consent before a procedure.|True
+T|Documentation may be written before care is actually given.|False
+T|Pain is considered an important sign to assess regularly.|True
+T|Raising the head of the bed can help ease breathing.|True
+T|Massaging reddened bony areas is recommended to prevent pressure injury.|False
+T|Medications prepared by another nurse may be given without checking.|False
+T|The nurse should question an unclear or unsafe medication order.|True
+T|Sterile items become unsterile if they touch unsterile items.|True
+T|Discharge planning ideally begins early in the admission.|True
+T|A restraint may be applied for staff convenience.|False
+T|Patient teaching should consider the patient's language and understanding.|True
+T|The diaphragm of the stethoscope is generally better for high-pitched sounds.|True
+T|Cyanosis is a yellow discoloration of the skin.|False
+T|Hypotension means abnormally low blood pressure.|True
+T|Taking an oral temperature right after a hot drink gives the most accurate result.|False
+I|What is the term for yellow discoloration of the skin and eyes?|Jaundice|icterus
+I|What is the term for bluish discoloration of the skin from poor oxygenation?|Cyanosis
+I|What is the term for absence of breathing?|Apnea|apnoea
+I|What is the first step of the nursing process?|Assessment
+I|What instrument is used with a stethoscope to measure blood pressure manually?|Sphygmomanometer
+I|What is the medical term for a nosebleed?|Epistaxis
+I|What is the medical term for fainting?|Syncope
+I|What is the medical term for excessive sweating?|Diaphoresis|hyperhidrosis
+I|What does the abbreviation HS traditionally mean in medication timing? Answer in two or three words.|At bedtime|bedtime|hour of sleep
+I|What is the term for infection acquired in a hospital or health care setting?|Nosocomial infection|nosocomial|healthcare-associated infection|hospital-acquired infection

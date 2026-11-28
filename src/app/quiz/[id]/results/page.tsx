@@ -2,8 +2,8 @@ import { getQuiz } from '@/lib/quiz-store';
 import { notFound } from 'next/navigation';
 import { QuizResults } from '@/components/quiz-results';
 
-export default async function ResultsPage({ params }: { params: { id: string } }) {
-    const quiz = await getQuiz(params.id);
+export default async function ResultsPage({ params }: { params: Promise<{ id: string }> }) {
+    const quiz = await getQuiz((await params).id);
 
     if (!quiz) {
         notFound();

@@ -1,0 +1,104 @@
+@title Civil Service Exam: General Information
+@subject Civil Service Exam
+@tags practice, constitution, RA 6713
+
+M|In what year was the current Constitution of the Philippines ratified?|1987|1935|1973|1986
+M|Which article of the 1987 Constitution is the Bill of Rights?|Article III|Article II|Article IV|Article VI
+M|Which article of the 1987 Constitution covers citizenship?|Article IV|Article III|Article V|Article IX
+M|Which article of the 1987 Constitution covers suffrage?|Article V|Article IV|Article VII|Article XI
+M|Which article covers the Legislative Department?|Article VI|Article VII|Article VIII|Article X
+M|Which article covers the Executive Department?|Article VII|Article VI|Article VIII|Article IX
+M|Which article covers the Judicial Department?|Article VIII|Article VI|Article VII|Article XI
+M|Which article covers the Constitutional Commissions?|Article IX|Article X|Article XI|Article VIII
+M|Which article covers Local Government?|Article X|Article IX|Article XII|Article VI
+M|Which article is about the Accountability of Public Officers?|Article XI|Article IX|Article XIII|Article III
+M|According to the Constitution, in whom does sovereignty reside?|In the people|In the President|In Congress|In the Supreme Court
+M|What kind of state is the Philippines according to Article II?|A democratic and republican State|A federal monarchy|A parliamentary kingdom|A socialist confederation
+M|What does the Philippines renounce as an instrument of national policy?|War|Trade|Diplomacy|Taxation
+M|Which authority is supreme over the military under the Constitution?|Civilian authority|Military authority|Police authority|Judicial police
+M|Which three bodies are the Constitutional Commissions?|Civil Service Commission, Commission on Elections and Commission on Audit|Civil Service Commission, Commission on Human Rights and Commission on Higher Education|Commission on Elections, Commission on Appointments and Commission on Audit|Commission on Audit, Ombudsman and Commission on Appointments
+M|Which body is the central personnel agency of the government?|Civil Service Commission|Commission on Audit|Department of Budget and Management|Commission on Appointments
+M|How many members, including the Chairman, make up the Civil Service Commission?|Three|Five|Seven|Nine
+M|What is the term of office of a Civil Service Commissioner under the Constitution?|Seven years without reappointment|Six years with one reappointment|Three years without limit|Five years with reappointment
+M|How are appointments in the civil service generally made?|According to merit and fitness, as far as practicable by competitive examination|By drawing of lots|By popular vote|By seniority in a political party
+M|Which employees may not be removed or suspended except for cause provided by law?|Officers and employees of the civil service|Only elected officials|Only judges|Only contractual workers
+M|How many Senators compose the Philippine Senate?|24|12|50|100
+M|How long is the term of a Senator?|Six years|Three years|Four years|Nine years
+M|How long is the term of a member of the House of Representatives?|Three years|Six years|Four years|Five years
+M|How many consecutive terms may a Senator serve?|Two|One|Three|Unlimited
+M|How many consecutive terms may a member of the House of Representatives serve?|Three|Two|Four|Unlimited
+M|What is the minimum age to be a Senator on the day of the election?|35|25|30|40
+M|What is the minimum age to be a member of the House of Representatives?|25|21|30|35
+M|What is the minimum age to be President?|40|35|45|50
+M|How long is the term of the President?|Six years|Four years|Five years|Three years
+M|May an elected President be reelected?|No, the President is not eligible for any reelection|Yes, once|Yes, twice|Yes, after Senate approval
+M|Who becomes President if the sitting President dies?|The Vice President|The Senate President|The Speaker of the House|The Chief Justice
+M|Which branch holds the power of the purse?|Legislative|Executive|Judicial|The Constitutional Commissions
+M|Where must appropriation and revenue bills originate?|In the House of Representatives|In the Senate|In the Office of the President|In the Supreme Court
+M|What vote of Congress is needed to override a presidential veto?|Two-thirds of each house|A simple majority of one house|One-half of the Senate|Three-fourths of each house
+M|Who has the sole power to initiate impeachment cases?|The House of Representatives|The Senate|The Supreme Court|The Ombudsman
+M|Who has the sole power to try and decide impeachment cases?|The Senate|The House of Representatives|The Supreme Court|The Sandiganbayan
+M|How many justices compose the Supreme Court, including the Chief Justice?|15|9|11|13
+M|Until what age may a Justice of the Supreme Court serve during good behavior?|70|60|65|75
+M|Which office investigates complaints against public officials as the protector of the people?|Office of the Ombudsman|Commission on Audit|Office of the Solicitor General|Commission on Elections
+M|Which court primarily tries graft cases against high-ranking officials?|Sandiganbayan|Court of Tax Appeals|Municipal Trial Court|Shari'a Circuit Court
+M|Which body examines and audits government revenue and spending?|Commission on Audit|Commission on Elections|Civil Service Commission|Bureau of Internal Revenue
+M|What is the official short title of RA 6713?|Code of Conduct and Ethical Standards for Public Officials and Employees|Anti-Graft and Corrupt Practices Act|Local Government Code|Administrative Code of 1987
+M|Which law is the Anti-Graft and Corrupt Practices Act?|RA 3019|RA 6713|RA 7160|RA 9485
+M|Which law is the Local Government Code of 1991?|RA 7160|RA 6713|RA 3019|RA 8491
+M|Which law is the Ease of Doing Business and Efficient Government Service Delivery Act?|RA 11032|RA 3019|RA 7160|RA 10173
+M|Which law is the Data Privacy Act of 2012?|RA 10173|RA 10175|RA 9262|RA 8792
+M|Which law is the Flag and Heraldic Code of the Philippines?|RA 8491|RA 6713|RA 7160|RA 9003
+M|Which law is the Ecological Solid Waste Management Act?|RA 9003|RA 8749|RA 9275|RA 8491
+M|Which law is the Philippine Clean Air Act?|RA 8749|RA 9003|RA 9275|RA 9147
+M|Which law is the Philippine Clean Water Act?|RA 9275|RA 8749|RA 9003|RA 7586
+M|Under RA 6713, what should always come first for public officials?|Public interest over personal interest|Personal interest over public interest|Party interest over public interest|Family interest over public interest
+M|Which of these is one of the norms of conduct under RA 6713?|Simple living|Personal enrichment|Political partisanship|Exclusive service to friends
+M|What does the norm of political neutrality require?|Serving everyone without discrimination regardless of party|Joining the ruling party|Campaigning during office hours|Serving only one's supporters
+M|When must a new official generally file the first Statement of Assets, Liabilities and Net Worth (SALN)?|Within 30 days after assuming office|Within one year after assuming office|Only upon retirement|Only when under investigation
+M|By what date is the annual SALN generally due?|On or before April 30|On or before January 1|On or before June 30|On or before December 31
+M|When is a SALN due after an official leaves the service?|Within 30 days after separation|Within one year after separation|Within five years|It is not required
+M|What may a public official generally not do with gifts connected to official duties?|Solicit or accept them|Refuse them|Report them|Return them
+M|Under RA 6713, how long after leaving office is a former official barred from practicing their profession before the office they worked in?|One year|One month|Five years|Ten years
+M|What is the national language of the Philippines according to the Constitution?|Filipino|English|Cebuano|Spanish
+M|What are the official languages for communication and instruction under the 1987 Constitution?|Filipino and, until otherwise provided by law, English|English and Spanish|Filipino and Arabic|Tagalog only
+M|What is the capital city of the Philippines?|Manila|Quezon City|Cebu City|Davao City
+M|What is the age requirement to vote?|At least 18 years old|At least 15 years old|At least 21 years old|At least 25 years old
+M|Which right protects a person against testifying against themselves?|Right against self-incrimination|Right to bail|Right to suffrage|Right to property
+M|Which writ protects a person against unlawful detention?|Writ of habeas corpus|Writ of execution|Writ of attachment|Writ of possession
+M|What is required before a search warrant may be issued?|Probable cause determined personally by a judge|A request from any barangay resident|A verbal order from a police officer|An approval from Congress
+M|What is eminent domain?|The State's power to take private property for public use with just compensation|The power to collect taxes|The power to regulate behavior for public welfare|The power to pardon offenders
+M|Which are the three inherent powers of the State?|Police power, eminent domain and taxation|Suffrage, taxation and pardon|Legislation, execution and adjudication|Impeachment, veto and amnesty
+M|What is the basic political unit of local government?|Barangay|Province|City|Region
+M|Who heads a barangay?|Punong Barangay|Municipal Mayor|Provincial Governor|Barangay Tanod
+M|What principle allows each branch of government to limit the others?|Checks and balances|Parliamentary supremacy|Dynastic rule|Martial succession
+M|Which department is mainly responsible for the environment and natural resources?|DENR|DOH|DSWD|DOLE
+T|The 1987 Constitution states that public office is a public trust.|True
+T|The Philippine Senate has the sole power to initiate impeachment cases.|False
+T|No person shall be deprived of life, liberty or property without due process of law.|True
+T|A person may be imprisoned for a debt alone.|False
+T|The right to bail applies to all offenses without any exception.|False
+T|Every person accused of a crime is presumed innocent until the contrary is proved.|True
+T|A law that punishes an act done before the law was passed is allowed.|False
+T|The separation of Church and State shall be inviolable.|True
+T|A religious test is required for the exercise of civil or political rights.|False
+T|The State recognizes the sanctity of family life.|True
+T|The Vice President may be appointed as a member of the Cabinet.|True
+T|The Supreme Court has the power to review the constitutionality of laws.|True
+T|Civil service employees may freely engage in partisan political campaigns.|False
+T|The right of government workers to self-organization is recognized by the Constitution.|True
+T|Under the Constitution, temporary government employees receive no protection of any kind.|False
+T|SALN requirements generally cover the official's spouse and unmarried children below 18 living in the household.|True
+T|Members of Congress serve for life.|False
+T|The Commission on Elections enforces and administers election laws.|True
+I|What is the highest court of the Philippines?|Supreme Court|Supreme Court of the Philippines
+I|What do you call the presidential power to reject a bill passed by Congress?|Veto|veto power
+I|What is the two-chamber lawmaking body of the Philippines called?|Congress|Congress of the Philippines
+I|What does SALN stand for?|Statement of Assets, Liabilities and Net Worth|Statement of Assets Liabilities and Net Worth|Statement of Assets, Liabilities, and Net Worth
+I|What does CSC stand for?|Civil Service Commission
+I|What does COA stand for?|Commission on Audit
+I|What does COMELEC stand for?|Commission on Elections
+I|What is the title of the officer who heads the Office of the Ombudsman?|Ombudsman|Tanodbayan
+I|What is the lower house of the Philippine Congress called?|House of Representatives
+I|What is the title of the presiding officer of the House of Representatives?|Speaker|Speaker of the House|House Speaker
+T|Local governments in the Philippines have no power to create their own sources of revenue.|False

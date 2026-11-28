@@ -5,18 +5,9 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { PenSquare, Wand2, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { AnimatedShapes } from '@/components/animated-shapes';
-import { useToast } from '@/hooks/use-toast';
+import { AI_GENERATION_ENABLED } from '@/lib/features';
 
 export default function Home() {
-  const { toast } = useToast();
-
-  const handleComingSoonClick = () => {
-    toast({
-      title: 'Feature Coming Soon!',
-      description: 'The AI quiz generation feature is currently under development.',
-    });
-  };
-
   return (
     <main className="flex-1 w-full flex items-center justify-center p-4">
       <div className="grid lg:grid-cols-2 items-center gap-16 w-full max-w-6xl mx-auto">
@@ -45,16 +36,28 @@ export default function Home() {
                       </CardContent>
                   </Card>
 
-                  <Card onClick={handleComingSoonClick} className="opacity-50 cursor-pointer">
+                  <Card className={AI_GENERATION_ENABLED ? undefined : 'opacity-50'}>
                       <CardHeader>
                           <Wand2 className="h-8 w-8 mb-4 text-primary" />
                           <CardTitle>Generate with AI</CardTitle>
-                          <CardDescription>Upload a document, and let our AI create a quiz for you in seconds.</CardDescription>
+                          <CardDescription>
+                              {AI_GENERATION_ENABLED
+                                  ? 'Upload a document, and let our AI create a quiz for you in seconds.'
+                                  : 'Temporarily unavailable. Please create your quiz manually for now.'}
+                          </CardDescription>
                       </CardHeader>
                       <CardContent>
-                          <Button disabled>
-                              Generate Quiz <ArrowRight className="ml-2" />
-                          </Button>
+                          {AI_GENERATION_ENABLED ? (
+                              <Button asChild>
+                                  <Link href="/quiz/new/ai">
+                                      Generate Quiz <ArrowRight className="ml-2" />
+                                  </Link>
+                              </Button>
+                          ) : (
+                              <Button disabled>
+                                  Generate Quiz <ArrowRight className="ml-2" />
+                              </Button>
+                          )}
                       </CardContent>
                   </Card>
               </div>
