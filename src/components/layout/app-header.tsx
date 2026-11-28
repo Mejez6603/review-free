@@ -30,7 +30,7 @@ function saveSetting(key: string, value: string) {
   }
 }
 
-export function AppHeader({ readmeContent }: { readmeContent: string }) {
+export function AppHeader() {
   const [theme, setTheme] = useState('light');
   const [volume, setVolume] = useState(DEFAULT_VOLUME);
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -141,7 +141,7 @@ export function AppHeader({ readmeContent }: { readmeContent: string }) {
             </nav>
         </div>
         <div className="flex items-center sm:gap-2 [&>button]:h-9 [&>button]:w-9 sm:[&>button]:h-10 sm:[&>button]:w-10">
-            <AboutButton readmeContent={readmeContent} />
+            <AboutButton />
             <Button variant="ghost" size="icon" onClick={toggleTheme}>
                 <Sun className="h-5 w-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
                 <Moon className="absolute h-5 w-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />

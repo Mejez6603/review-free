@@ -9,6 +9,9 @@ import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { CheckCircle2, XCircle, RefreshCw, Trophy, Loader2 } from 'lucide-react';
 import { ShareQuizButton } from '@/components/quiz/share-quiz-button';
+import { ReportQuestionButton } from '@/components/quiz/report-question-button';
+import { AnswerExplanation } from '@/components/quiz/answer-explanation';
+import { hasRound, ROUND_SIZE } from '@/lib/quiz/round';
 import { cn } from '@/lib/utils';
 import {
   ChartContainer,
@@ -150,6 +153,11 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                                     Retry Missed ({missed.length})
                                 </Button>
                             )}
+                            {hasRound(questions.length) && (
+                                <Button variant="outline" asChild>
+                                    <Link href={`/quiz/${quizId}?mode=round`}>Quick Round ({ROUND_SIZE})</Link>
+                                </Button>
+                            )}
                             <Button variant="secondary" asChild>
                                 <Link href={`/quiz/${quizId}/leaderboard`}>
                                     <Trophy className="mr-2 h-4 w-4" />
@@ -183,6 +191,8 @@ export function QuizResults({ quizId, quizTitle }: QuizResultsProps) {
                                     <AccordionContent className="space-y-2 text-sm pl-10">
                                         <p>Your answer: <span className={cn(isCorrect ? 'text-green-700' : 'text-red-700', 'font-semibold')}>{userAnswerText(q, userAnswer)}</span></p>
                                         {!isCorrect && <p>Correct answer: <span className="font-semibold text-green-700">{correctAnswerText(q)}</span></p>}
+                                        <AnswerExplanation text={q.explanation} />
+                                        <ReportQuestionButton quizId={quizId} quizTitle={quizTitle} question={q} />
                                     </AccordionContent>
                                 </AccordionItem>
                             );

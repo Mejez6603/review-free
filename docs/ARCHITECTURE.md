@@ -27,7 +27,8 @@ Review Free is a Next.js (App Router) application that stores quizzes in Firebas
 | `lib/quiz/` | Quiz rules: data types, validation, scoring, filtering, importing, edit keys |
 | `lib/database/` | Firebase connection and all quiz reading and writing |
 | `lib/documents/` | Reading uploaded documents and upload size limits |
-| `lib/config/` | Feature switches, such as AI generation (currently off) |
+| `lib/config/` | Feature switches, such as AI generation (currently off), and the website name, address and description |
+| `lib/feedback/` | Sending feedback and question reports through Web3Forms |
 | `lib/hooks/` | Shared React hooks |
 | `lib/` (other files) | General helpers |
 | `ai/` | AI quiz generation (disabled for now) |

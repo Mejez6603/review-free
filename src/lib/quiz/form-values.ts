@@ -1,7 +1,7 @@
 // The shape of the quiz editor's fields, and conversion to and from saved quizzes.
 // Tags and alternative answers are typed as plain text in the editor.
 import { z } from 'zod';
-import { MAX_SUBJECT_LENGTH, MAX_TAG_LENGTH, MAX_TAGS, multipleChoiceQuestionSchema, trueFalseQuestionSchema, type QuizData } from '@/lib/quiz/schema';
+import { MAX_EXPLANATION_LENGTH, MAX_SUBJECT_LENGTH, MAX_TAG_LENGTH, MAX_TAGS, multipleChoiceQuestionSchema, trueFalseQuestionSchema, type QuizData } from '@/lib/quiz/schema';
 import type { IdentificationQuestion, Quiz } from '@/lib/quiz/types';
 
 /** "math, Grade 7, math" becomes ["math", "Grade 7"]. */
@@ -28,6 +28,7 @@ export const quizFormSchema = z.object({
     question: z.string().min(1, 'Question is required.'),
     answer: z.string().trim().min(1, 'Answer is required.'),
     alternatives: z.string(),
+    explanation: z.string().max(MAX_EXPLANATION_LENGTH, `Use ${MAX_EXPLANATION_LENGTH} characters or fewer.`).optional(),
   })),
 }).refine(
   data => data.multipleChoiceQuestions.length + data.trueFalseQuestions.length + data.identificationQuestions.length > 0,
@@ -45,10 +46,11 @@ export const emptyQuizForm: QuizFormValues = {
   identificationQuestions: [],
 };
 
-export const toIdentificationField = ({ question, answers }: IdentificationQuestion) => ({
+export const toIdentificationField = ({ question, answers, explanation }: IdentificationQuestion) => ({
   question,
   answer: answers[0] ?? '',
   alternatives: answers.slice(1).join('; '),
+  explanation: explanation ?? '',
 });
 
 export function toFormValues(quiz: Quiz): QuizFormValues {
@@ -70,6 +72,7 @@ export function toQuizData(values: QuizFormValues): QuizData {
     identificationQuestions: values.identificationQuestions.map(q => ({
       question: q.question,
       answers: [q.answer.trim(), ...splitAlternatives(q.alternatives)],
+      explanation: q.explanation,
     })),
   };
 }

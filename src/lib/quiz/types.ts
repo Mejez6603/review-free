@@ -9,13 +9,21 @@ export type QuizEntry = {
     completedAt: Date;
 };
 
-export type IdentificationQuestion = {
+/** Optional on every question: why the answer is correct. */
+type Explained = { explanation?: string };
+
+export type IdentificationQuestion = Explained & {
   question: string;
   /** Accepted answers. The first one is shown as the correct answer. */
   answers: string[];
 };
 
-export type Quiz = GenerateQuizFromFileOutput & {
+export type MultipleChoiceQuestion = GenerateQuizFromFileOutput['multipleChoiceQuestions'][number] & Explained;
+export type TrueFalseQuestion = GenerateQuizFromFileOutput['trueFalseQuestions'][number] & Explained;
+
+export type Quiz = {
+  multipleChoiceQuestions: MultipleChoiceQuestion[];
+  trueFalseQuestions: TrueFalseQuestion[];
   id: string;
   title: string;
   subject: string;
@@ -26,12 +34,9 @@ export type Quiz = GenerateQuizFromFileOutput & {
 };
 
 /** What is needed to create a quiz. Quizzes made by AI have no subject, tags or identification questions. */
-export type QuizContent = GenerateQuizFromFileOutput &
-  { title: string } &
+export type QuizContent =
+  Pick<Quiz, 'title' | 'multipleChoiceQuestions' | 'trueFalseQuestions'> &
   Partial<Pick<Quiz, 'subject' | 'tags' | 'identificationQuestions'>>;
-
-export type MultipleChoiceQuestion = Quiz['multipleChoiceQuestions'][0];
-export type TrueFalseQuestion = Quiz['trueFalseQuestions'][0];
 
 export type Question =
   | (MultipleChoiceQuestion & { type: 'multiple-choice' })

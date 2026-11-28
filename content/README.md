@@ -28,6 +28,16 @@ Then one question per line. Do not use the `|` character inside a question or an
 
 For multiple choice, always put the correct answer first. The choices are reordered automatically.
 
+### Explanations (optional)
+
+To tell players why an answer is correct, end the line with `|Why:` and the explanation (up to 500 characters):
+
+```
+T|The sun rises in the east.|True|Why: Earth spins from west to east.
+```
+
+`Why:` must be the last part of the line. Explanations need the same official-source check as the questions.
+
 ## Naming a new file
 
 Put it in the folder for its exam category and name it after the topic, in lowercase with hyphens, for example `bar-exam/labor-law.txt`. Don't add numbers to the front.

@@ -94,7 +94,8 @@ export function QuestionImportDialog({ onImport }: { onImport: (result: ImportRe
           <DialogTitle>Import Questions</DialogTitle>
           <DialogDescription>
             Use one row per question: Type (MC, TF or ID), Question, Answer. For MC, add the choices in the next columns
-            and give the correct choice&apos;s letter or text. For ID, the next columns are other answers to accept.
+            and give the correct choice&apos;s letter or text. For ID, the next columns are other answers to accept. To explain
+            an answer, add one more cell that starts with &quot;Why:&quot;.
           </DialogDescription>
         </DialogHeader>
 
@@ -140,6 +141,7 @@ export function QuestionImportDialog({ onImport }: { onImport: (result: ImportRe
                   <li key={index} className="break-words">
                     {question.question}
                     <span className="block text-muted-foreground">Answer: {correctAnswerText(question)}</span>
+                    {question.explanation && <span className="block text-muted-foreground">Why: {question.explanation}</span>}
                   </li>
                 ))}
               </ol>

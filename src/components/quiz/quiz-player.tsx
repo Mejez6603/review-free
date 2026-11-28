@@ -5,6 +5,9 @@ import { useState, useMemo, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { correctAnswerText, isCorrectAnswer, missedQuestions, practiceKey } from '@/lib/quiz/scoring';
+import { hasRound, ROUND_SIZE, type QuizMode } from '@/lib/quiz/round';
+import { ReportQuestionButton } from '@/components/quiz/report-question-button';
+import { AnswerExplanation } from '@/components/quiz/answer-explanation';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
@@ -27,8 +30,8 @@ import { Input } from "@/components/ui/input"
 type QuizPlayerProps = {
   quiz: Quiz;
   questions: Question[];
-  /** Retry only missed questions. Nothing is added to the leaderboard. */
-  practice?: boolean;
+  /** Only the full quiz is added to the leaderboard. */
+  mode?: QuizMode;
 };
 
 type SavedProgress = {
@@ -40,7 +43,9 @@ type SavedProgress = {
   revealed: number[];
 };
 
-const progressKey = (quizId: string) => `quiz_progress_${quizId}`;
+// A round is saved apart from the full quiz, so one does not replace the other.
+const progressKey = (quizId: string, mode: QuizMode) =>
+  mode === 'round' ? `quiz_round_${quizId}` : `quiz_progress_${quizId}`;
 
 const shuffle = <T,>(items: T[]): T[] => [...items].sort(() => Math.random() - 0.5);
 
@@ -52,7 +57,9 @@ function readJson<T>(key: string): T | undefined {
   }
 }
 
-export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProps) {
+const pickRound = (questions: Question[]) => shuffle(questions).slice(0, ROUND_SIZE);
+
+export function QuizPlayer({ quiz, questions, mode = 'full' }: QuizPlayerProps) {
   const router = useRouter();
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [userAnswers, setUserAnswers] = useState<UserAnswers>({});
@@ -63,10 +70,11 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
   const [username, setUsername] = useState('');
   const [isUsernamePromptOpen, setIsUsernamePromptOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
-  const [practiceScore, setPracticeScore] = useState<number | null>(null);
+  // The final score of a round or practice. The full quiz has its own results page.
+  const [shortScore, setShortScore] = useState<number | null>(null);
 
   useEffect(() => {
-    if (practice) {
+    if (mode === 'practice') {
       // Only keep saved questions that are still part of the quiz.
       const current = new Set(questions.map(q => JSON.stringify(q)));
       const saved = (readJson<Question[]>(practiceKey(quiz.id)) ?? [])
@@ -80,28 +88,31 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
       return;
     }
 
+    // A round needs no name, because it is not on the leaderboard.
     const storedUsername = localStorage.getItem(`quiz_username_${quiz.id}`);
-    if (storedUsername) {
-      setUsername(storedUsername);
-    } else {
-      setIsUsernamePromptOpen(true);
+    if (mode === 'full') {
+      if (storedUsername) {
+        setUsername(storedUsername);
+      } else {
+        setIsUsernamePromptOpen(true);
+      }
     }
 
-    const progress = readJson<SavedProgress>(progressKey(quiz.id));
-    if (storedUsername && progress && progress.signature === JSON.stringify(questions)) {
+    const progress = readJson<SavedProgress>(progressKey(quiz.id, mode));
+    if ((mode === 'round' || storedUsername) && progress && progress.signature === JSON.stringify(questions)) {
       setShuffledQuestions(progress.questions);
       setCurrentQuestionIndex(progress.index);
       setUserAnswers(progress.answers);
       setRevealedAnswers(new Set(progress.revealed));
     } else {
-      setShuffledQuestions(shuffle(questions));
+      setShuffledQuestions(mode === 'round' ? pickRound(questions) : shuffle(questions));
     }
     setIsLoading(false);
-  }, [quiz.id, questions, practice, router]);
+  }, [quiz.id, questions, mode, router]);
 
   // Remember the attempt so refreshing the page does not lose it.
   useEffect(() => {
-    if (practice || shuffledQuestions.length === 0) return;
+    if (mode === 'practice' || shuffledQuestions.length === 0) return;
     const progress: SavedProgress = {
       signature: JSON.stringify(questions),
       questions: shuffledQuestions,
@@ -109,18 +120,22 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
       answers: userAnswers,
       revealed: [...revealedAnswers],
     };
-    localStorage.setItem(progressKey(quiz.id), JSON.stringify(progress));
-  }, [practice, quiz.id, questions, shuffledQuestions, currentQuestionIndex, userAnswers, revealedAnswers]);
+    localStorage.setItem(progressKey(quiz.id, mode), JSON.stringify(progress));
+  }, [mode, quiz.id, questions, shuffledQuestions, currentQuestionIndex, userAnswers, revealedAnswers]);
 
-  const restartPractice = (nextQuestions: Question[]) => {
-    localStorage.setItem(practiceKey(quiz.id), JSON.stringify(nextQuestions));
-    setShuffledQuestions(shuffle(nextQuestions));
+  const restart = (nextQuestions: Question[]) => {
+    setShuffledQuestions(nextQuestions);
     setCurrentQuestionIndex(0);
     setUserAnswers({});
     setRevealedAnswers(new Set());
-    setPracticeScore(null);
+    setShortScore(null);
   };
 
+  const retryMissed = (missed: Question[]) => {
+    localStorage.setItem(practiceKey(quiz.id), JSON.stringify(missed));
+    if (mode === 'practice') restart(shuffle(missed));
+    else router.push(`/quiz/${quiz.id}?mode=practice`);
+  };
 
   const currentQuestion = useMemo(() => shuffledQuestions[currentQuestionIndex], [currentQuestionIndex, shuffledQuestions]);
 
@@ -166,10 +181,11 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
     } else {
       if (currentQuestionIndex < shuffledQuestions.length - 1) {
         setCurrentQuestionIndex(prev => prev + 1);
-      } else if (practice) {
-        setPracticeScore(shuffledQuestions.length - missedQuestions(shuffledQuestions, userAnswers).length);
+      } else if (mode !== 'full') {
+        if (mode === 'round') localStorage.removeItem(progressKey(quiz.id, mode));
+        setShortScore(shuffledQuestions.length - missedQuestions(shuffledQuestions, userAnswers).length);
       } else {
-        localStorage.removeItem(progressKey(quiz.id));
+        localStorage.removeItem(progressKey(quiz.id, mode));
         localStorage.setItem(`quiz_answers_${quiz.id}`, JSON.stringify(userAnswers));
         localStorage.setItem(`quiz_questions_${quiz.id}`, JSON.stringify(shuffledQuestions));
         router.push(`/quiz/${quiz.id}/results`);
@@ -208,19 +224,25 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
     );
   }
 
-  if (practiceScore !== null) {
+  if (shortScore !== null) {
     const missed = missedQuestions(shuffledQuestions, userAnswers);
+    const label = mode === 'round' ? 'Round' : 'Practice';
     return (
       <Card className="w-full max-w-2xl text-center">
         <CardHeader>
-          <CardTitle className="font-headline">Practice Complete</CardTitle>
+          <CardTitle className="font-headline">{label} Complete</CardTitle>
           <CardDescription>
-            You got {practiceScore} out of {shuffledQuestions.length} right. Practice scores are not added to the leaderboard.
+            You got {shortScore} out of {shuffledQuestions.length} right. {label} scores are not added to the leaderboard.
           </CardDescription>
         </CardHeader>
         <CardFooter className="flex flex-wrap justify-center gap-2">
           {missed.length > 0 && (
-            <Button onClick={() => restartPractice(missed)}>Retry Missed ({missed.length})</Button>
+            <Button onClick={() => retryMissed(missed)}>Retry Missed ({missed.length})</Button>
+          )}
+          {mode === 'round' && (
+            <Button variant={missed.length > 0 ? 'outline' : 'default'} onClick={() => restart(pickRound(questions))}>
+              New Round
+            </Button>
           )}
           <Button variant="secondary" asChild>
             <Link href={`/quiz/${quiz.id}`}>Take Full Quiz</Link>
@@ -256,11 +278,21 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
               }}
             />
           </div>
-          <AlertDialogFooter>
+          <AlertDialogFooter className="gap-2">
+            {hasRound(questions.length) && (
+              <Button variant="outline" asChild>
+                <Link href={`/quiz/${quiz.id}?mode=round`}>Quick Round ({ROUND_SIZE})</Link>
+              </Button>
+            )}
             <AlertDialogAction onClick={handleUsernameSubmit} disabled={!username.trim()}>
-              Start Quiz
+              Start Quiz ({questions.length})
             </AlertDialogAction>
           </AlertDialogFooter>
+          {hasRound(questions.length) && (
+            <p className="text-center text-xs text-muted-foreground sm:text-right">
+              A quick round needs no name and is not on the leaderboard.
+            </p>
+          )}
         </AlertDialogContent>
       </AlertDialog>
 
@@ -269,7 +301,7 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
           <div className="flex justify-between items-start mb-2">
               <div>
                   <CardTitle className="mb-1 font-headline">{quiz.title}</CardTitle>
-                  <CardDescription>{practice && 'Practice: '}Question {currentQuestionIndex + 1} of {shuffledQuestions.length}</CardDescription>
+                  <CardDescription>{mode === 'practice' && 'Practice: '}{mode === 'round' && 'Quick round: '}Question {currentQuestionIndex + 1} of {shuffledQuestions.length}</CardDescription>
               </div>
           </div>
           <Progress value={progress} className="w-full" />
@@ -367,6 +399,10 @@ export function QuizPlayer({ quiz, questions, practice = false }: QuizPlayerProp
               ))}
             </div>
           )}
+          {isAnswerRevealed && <AnswerExplanation text={currentQuestion.explanation} className="mt-4" />}
+          <div className="mt-4 flex justify-end">
+            <ReportQuestionButton key={currentQuestion.question} quizId={quiz.id} quizTitle={quiz.title} question={currentQuestion} />
+          </div>
         </CardContent>
         <CardFooter className="flex justify-between">
           <Button variant="outline" onClick={goToPrevious} disabled={currentQuestionIndex === 0}>

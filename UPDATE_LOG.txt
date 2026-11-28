@@ -2,6 +2,68 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-28 - Link previews, question reports, quick round, explanations
+================================================================
+DESCRIPTION AND README
+  - New website description (no more "turn any document into a quiz").
+  - README rewritten: current features, real clone address, local
+    setup, database rules and deployment. Removed the one-week
+    deletion claim. Acknowledgments kept.
+  - The "Quiz Not Found" page no longer says quizzes last one week.
+
+LINK PREVIEWS
+  - Shared links now have a title, description and picture.
+  - Each quiz link shows the quiz's own title and question count.
+  - The picture is drawn by src/app/opengraph-image.tsx. The website
+    address and description are in src/lib/config/site.ts.
+
+FEEDBACK AND REPORTS
+  - Feedback has optional Name and Email boxes.
+  - New "Report this question" button while taking a quiz and in the
+    results review. Reasons: Wrong answer, Unclear or typo, Other.
+    The email includes the quiz title and link, the question, its
+    choices and the marked answer. Optional details and email.
+  - Both are sent by Web3Forms. Nothing is saved in the database.
+    The access key moved to src/lib/feedback/web3forms.ts.
+
+20-QUESTION QUICK ROUND
+  - Offered on quizzes with more than 20 questions: in the name
+    window and on the results page.
+  - 20 random questions, no name needed, NOT on the leaderboard.
+  - An unfinished round is remembered, separately from the full quiz.
+  - At the end: Retry Missed, New Round or Take Full Quiz.
+
+ANSWER EXPLANATIONS
+  - Optional, up to 500 characters, on every question type.
+  - Shown after an answer is checked and in the results review.
+  - Add them in the quiz editor, or when importing with an extra cell
+    that starts with "Why:". In content/quizzes files, end a line
+    with |Why: explanation
+  - No explanations have been written for the existing quizzes yet.
+    Live quizzes look the same until explanations are added.
+  - No change to firestore.rules; nothing to publish in Firebase.
+
+================================================================
+2026-11-28 - New About window with feedback
+================================================================
+  - Replaced the long About text with two tabs: About and Feedback.
+  - About: six features with icons, Mission, Vision, and a note that
+    the questions are practice questions, not official exam items.
+  - Feedback: Bug / Suggestion / Message, up to 1000 characters.
+    Visitors press "Send feedback" on the website; they do not need
+    their own email. Messages are delivered by Web3Forms
+    (api.web3forms.com) to the address registered with the access key.
+    The receiving address is not shown or written in the code.
+    Includes a hidden spam trap, and sending / sent / failed messages.
+    The website does not save the messages in its database.
+  - Removed the old claims about one-week deletion and the AI text.
+  - New file: src/components/layout/feedback-form.tsx
+  - Changed: about-button.tsx, app-header.tsx, src/app/layout.tsx
+  - To edit the wording, see about-button.tsx (features, mission,
+    vision) and feedback-form.tsx (Web3Forms access key). To change
+    the receiving address, use your Web3Forms account or a new key.
+
+================================================================
 2026-11-28 - Fixed the failed Vercel build
 ================================================================
 Cause: the three hooks files were moved from src/hooks/ to

@@ -13,7 +13,7 @@ export default function NotFound() {
           </div>
           <CardTitle className="mt-4 font-headline">Quiz Not Found</CardTitle>
           <CardDescription>
-            The quiz you are looking for doesn't exist or may have expired. Quizzes are only available for one week.
+            The quiz you are looking for doesn't exist. The link may be wrong, or its creator may have deleted it.
           </CardDescription>
         </CardHeader>
         <CardContent>

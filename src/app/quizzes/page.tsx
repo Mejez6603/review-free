@@ -13,6 +13,8 @@ import { QuizCardActions } from '@/components/quiz/quiz-card-actions';
 
 export const dynamic = 'force-dynamic';
 
+export const metadata = { title: 'Quizzes' };
+
 type QuizzesPageProps = {
     searchParams: Promise<{ q?: string | string[]; subject?: string | string[]; tag?: string | string[] }>;
 };

@@ -10,6 +10,7 @@
  *   M|question|correct choice|wrong|wrong|wrong
  *   T|statement|True or False
  *   I|question|answer|other accepted answer|...
+ * Any line may end with |Why: explanation
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -61,7 +62,11 @@ function readTopic(file: string, problems: string[]): Topic {
     }
 
     const [type, question, ...rest] = line.split('|').map(part => part.trim());
-    if (!question || rest.length === 0 || rest.some(part => !part)) return report('a field is missing or empty');
+    const hasExplanation = rest.length > 0 && /^why:/i.test(rest[rest.length - 1]);
+    const explanation = hasExplanation ? rest.pop()!.replace(/^why:\s*/i, '') : undefined;
+    if (!question || rest.length === 0 || rest.some(part => !part) || explanation === '') return report('a field is missing or empty');
+    if (rest.some(part => /^why:/i.test(part))) return report('"Why:" must be the last field');
+    const explained = explanation ? { explanation } : {};
     if (seen.has(question.toLowerCase())) report('this question appears twice');
     seen.add(question.toLowerCase());
 
@@ -69,12 +74,12 @@ function readTopic(file: string, problems: string[]): Topic {
       if (rest.length !== 4) return report('needs one correct and three wrong choices');
       if (new Set(rest.map(choice => choice.toLowerCase())).size !== 4) report('two choices are the same');
       const options = shuffle(rest, question);
-      quiz.multipleChoiceQuestions.push({ question, options, correctAnswerIndex: options.indexOf(rest[0]) });
+      quiz.multipleChoiceQuestions.push({ question, options, correctAnswerIndex: options.indexOf(rest[0]), ...explained });
     } else if (type === 'T') {
       if (rest.length !== 1 || !['True', 'False'].includes(rest[0])) return report('the answer must be True or False');
-      quiz.trueFalseQuestions.push({ question, correctAnswer: rest[0] === 'True' });
+      quiz.trueFalseQuestions.push({ question, correctAnswer: rest[0] === 'True', ...explained });
     } else if (type === 'I') {
-      quiz.identificationQuestions.push({ question, answers: rest });
+      quiz.identificationQuestions.push({ question, answers: rest, ...explained });
     } else {
       report(`unknown question type "${type}"`);
     }

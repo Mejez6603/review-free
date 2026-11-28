@@ -18,6 +18,7 @@ import type { Quiz } from '@/lib/quiz/types';
 import { emptyQuizForm, quizFormSchema, toFormValues, toIdentificationField, toQuizData, type QuizFormValues } from '@/lib/quiz/form-values';
 import type { ImportResult } from '@/lib/quiz/import-parser';
 import { QuestionImportDialog } from '@/components/quiz-editor/question-import-dialog';
+import { ExplanationField } from '@/components/quiz-editor/explanation-field';
 import { useUnsavedChangesWarning } from '@/lib/hooks/use-unsaved-changes-warning';
 
 const LOCAL_STORAGE_KEY = 'manualQuizFormData';
@@ -264,6 +265,7 @@ export function QuizEditorForm({ initialData, editKey }: QuizEditorFormProps) {
                                 <Trash2 className="mr-2 h-4 w-4"/> Remove Last Option
                             </Button>
                         </div>
+                        <ExplanationField control={control} name={`multipleChoiceQuestions.${index}.explanation`} />
                     </div>
                 ))}
                  <Button type="button" variant="secondary" onClick={() => appendMc({ question: '', options: ['', '', '', ''], correctAnswerIndex: 0 })}>
@@ -317,6 +319,7 @@ export function QuizEditorForm({ initialData, editKey }: QuizEditorFormProps) {
                                 </FormItem>
                             )}
                         />
+                        <ExplanationField control={control} name={`trueFalseQuestions.${index}.explanation`} />
                     </div>
                 ))}
                 <Button type="button" variant="secondary" onClick={() => appendTf({ question: '', correctAnswer: true })}>
@@ -371,9 +374,10 @@ export function QuizEditorForm({ initialData, editKey }: QuizEditorFormProps) {
                                 </FormItem>
                             )}
                         />
+                        <ExplanationField control={control} name={`identificationQuestions.${index}.explanation`} />
                     </div>
                 ))}
-                <Button type="button" variant="secondary" onClick={() => appendId({ question: '', answer: '', alternatives: '' })}>
+                <Button type="button" variant="secondary" onClick={() => appendId({ question: '', answer: '', alternatives: '', explanation: '' })}>
                      <PlusCircle className="mr-2 h-4 w-4"/> Add Identification Question
                 </Button>
             </CardContent>

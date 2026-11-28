@@ -4,16 +4,20 @@
 //   MC (multiple choice): the choices. The answer is the choice's text or its letter (A, B, C...).
 //   TF (true or false):   nothing. The answer is True or False.
 //   ID (identification):  other answers to accept (optional).
+// Any extra cell that starts with "Why:" explains the answer (optional).
 
+import { MAX_EXPLANATION_LENGTH } from '@/lib/quiz/schema';
 import { normalizeAnswer } from '@/lib/quiz/scoring';
 import type { IdentificationQuestion, MultipleChoiceQuestion, TrueFalseQuestion } from '@/lib/quiz/types';
 
 export const MAX_IMPORT_ROWS = 500;
 
+const EXPLANATION_CELL = /^why:\s*/i;
+
 export const TEMPLATE_ROWS: string[][] = [
     ['Type', 'Question', 'Answer', 'Choice A / Other answer', 'Choice B / Other answer', 'Choice C', 'Choice D'],
     ['MC', 'What is the capital of France?', 'B', 'London', 'Paris', 'Rome', 'Madrid'],
-    ['TF', 'The sun rises in the east.', 'True'],
+    ['TF', 'The sun rises in the east.', 'True', 'Why: Earth spins from west to east.'],
     ['ID', 'Who wrote Noli Me Tangere?', 'Jose Rizal', 'Rizal'],
 ];
 
@@ -85,7 +89,7 @@ export function rowsToQuestions(rows: string[][]): ImportResult {
         const row = Array.from(rawRow, cell => (cell ?? '').trim());
         if (row.every(cell => !cell)) continue;
 
-        const [typeText = '', question = '', answer = '', ...extra] = row;
+        const [typeText = '', question = '', answer = '', ...cells] = row;
         if (typeText.toLowerCase() === 'type') continue; // Header row.
 
         const fail = (reason: string) => result.errors.push(`Row ${index + 1}: ${reason}`);
@@ -94,19 +98,27 @@ export function rowsToQuestions(rows: string[][]): ImportResult {
             break;
         }
 
+        // The explanation cell is blanked, not removed, so the choice letters keep their columns.
+        const explanations = cells.filter(cell => EXPLANATION_CELL.test(cell));
+        const extra = cells.map(cell => (EXPLANATION_CELL.test(cell) ? '' : cell));
+        const explanation = explanations[0]?.replace(EXPLANATION_CELL, '');
+        const explained = explanation ? { explanation } : {};
+
         const type = Object.prototype.hasOwnProperty.call(TYPES, typeText.toLowerCase())
             ? TYPES[typeText.toLowerCase()]
             : undefined;
         if (!type) fail(`"${typeText}" is not a question type. Use MC, TF or ID.`);
         else if (!question) fail('The question is empty.');
         else if (!answer) fail('The answer is empty.');
+        else if (explanations.length > 1) fail('Only one "Why:" cell is allowed.');
+        else if (explanation && explanation.length > MAX_EXPLANATION_LENGTH) fail(`The explanation is longer than ${MAX_EXPLANATION_LENGTH} characters.`);
         else if (type === 'tf') {
             const value = normalizeAnswer(answer);
-            if (value === 'true' || value === 't') result.trueFalseQuestions.push({ question, correctAnswer: true });
-            else if (value === 'false' || value === 'f') result.trueFalseQuestions.push({ question, correctAnswer: false });
+            if (value === 'true' || value === 't') result.trueFalseQuestions.push({ question, correctAnswer: true, ...explained });
+            else if (value === 'false' || value === 'f') result.trueFalseQuestions.push({ question, correctAnswer: false, ...explained });
             else fail('The answer must be True or False.');
         } else if (type === 'id') {
-            result.identificationQuestions.push({ question, answers: [answer, ...extra.filter(Boolean)] });
+            result.identificationQuestions.push({ question, answers: [answer, ...extra.filter(Boolean)], ...explained });
         } else {
             const choices = extra.map((text, column) => ({ text, column })).filter(choice => choice.text);
             if (choices.length < 2) {
@@ -121,7 +133,7 @@ export function rowsToQuestions(rows: string[][]): ImportResult {
                 correct = choices.findIndex(choice => choice.column === column);
             }
             if (correct < 0) fail('The answer does not match any choice or choice letter.');
-            else result.multipleChoiceQuestions.push({ question, options: choices.map(c => c.text), correctAnswerIndex: correct });
+            else result.multipleChoiceQuestions.push({ question, options: choices.map(c => c.text), correctAnswerIndex: correct, ...explained });
         }
     }
     return result;
