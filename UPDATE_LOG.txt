@@ -2,6 +2,21 @@ REVIEW FREE - UPDATE LOG
 Newest entries go at the top. Add an entry after every change to the project.
 
 ================================================================
+2026-11-30 - Testing and review checklist
+================================================================
+  - New file: docs/TESTING_CHECKLIST.md
+  - Covers first tests (create, edit, delete, leaderboard,
+    messages), features, devices, quiz content review with the
+    source check status of each quiz, and owner checks.
+  - Update the quiz status list as quizzes are checked.
+  - A read-only check of the live site on this date found no
+    problems in what was checked.
+  - Excel version: docs/Review-Free-Testing-Checklist.xlsx, with
+    drop-down status cells, colors, problem logs and a Summary sheet
+    that counts progress. It was made from the .md checklist but does
+    not update by itself: when one changes, update the other.
+
+================================================================
 2026-11-28 - Added start.bat (Windows)
 ================================================================
   - Double-click start.bat to run the site on this computer. It
